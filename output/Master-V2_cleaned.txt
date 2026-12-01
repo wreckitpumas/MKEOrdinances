@@ -13,8 +13,6 @@ Mayor Cavalier Johnson
 5. Lamont Westmoreland 6. Milele A. Coggs
 7. DiAndre Jackson
 8. JoCasta Zamarripa
-City Attorney Evan Goyke
-Branch 1 Valarie Hill
 CITY OFFICIALS
 2024 to 2028
 Council President Jose G. Perez
@@ -24,9 +22,9 @@ The Common Council
 10. Sharlen P. Moore 11. Peter Burgelis
 12. Jose G. Perez
 13. Scott Spiker
-14. Marina Dimitrijevic 15. Russell W. Stamper, II
-City Clerk: Jim Owczarski
-Deputy: Dana Zelazny
+14. Marina Dimitrijevic 15. Russell W. Stamper, II City Clerk: Jim Owczarski Deputy: Dana Zelazny
+City Attorney Evan Goyke
+Branch 1 Valarie Hill
 City Comptroller Bill Christianson
 City Treasurer
 Spencer Coggs
@@ -4204,7 +4202,6 @@ d. The commissioner may dispose of bins that have been held for 30 days or more 
 10. APPEAL. Appeal of the determination of the commissioner of neighborhood services imposing charges pursuant to this code may be submitted to the administrative review appeals board as provided by s. 320-11. Appeals filed pursuant to this section shall be filed no later than 30 days after the charges are imposed.
 **Enforcement of s. 239-13 is stayed until April 1, 2025.
 [HISTORY ch. 200] For the legislative history of Chapter 200, contact the Municipal Research Library.
-239 -- Accessory Buildings and Structures
 
 # CHAPTER 240: ONE AND TWO FAMILY UNIFORM DWELLING CODE
 
@@ -5312,7 +5309,6 @@ b. Recovery of Costs. Any costs incurred by the commissioner in correcting viola
 c. Citations. In addition to other applicable enforcement procedures and pursuant to the authority of s. 66.0113, Wis. Stats., the commissioner may issue citations pursuant to the citation procedure set forth in s. 50-25 to any person who violates any provision of this section.
 d. Penalties. Any person who violates any provision of this section shall, upon conviction, forfeit not less than $150 per violation per day nor more than $5,000 for each premises found to be in violation, together with the cost of the action.
 [HISTORY ch. 252] For the legislative history of chapter 252, Contact the Municipal Research Library.
-252 -- General Requirements
 
 # CHAPTER 257: APARTMENT BUILDINGS, HOTELS AND ROOMING HOUSES
 
@@ -6406,7 +6402,7 @@ f. Those involving the laying, repairing, replacing or enlarging of an undergrou
 g. Those involving demolition, razing or major repair of any building where soil could be exposed to wind and rain.
 2. REQUIREMENTS. The following requirements shall be met at all sites described in sub. 1 to the maximum extent practicable.
 a. Dewatering. Water pumped from the site shall be treated by temporary sedimentation basins, grit chambers, sand filters, upslope chambers, hydro-cyclons, swirl concentrators or other appropriate controls designed and used to remove particles of 100 microns or greater for the highest dewatering pumping rate. If the water is demonstrated to have no particles greater than 100 microns during dewatering operations, then no control is needed before discharge, except as determined by the department. Water may not be discharged in a manner that causes erosion of the site or receiving channels. This includes truck washout or disposal of spent water.
--591-b. Disposal. All waste and unused building materials, including but not limited to garbage, debris, cleaning wastes wastewater, toxic materials, or hazardous materials, shall be properly disposed and not allowed to be carried by runoff into a receiving channel or storm sewer system.
+b. Disposal. All waste and unused building materials, including but not limited to garbage, debris, cleaning wastes wastewater, toxic materials, or hazardous materials, shall be properly disposed and not allowed to be carried by runoff into a receiving channel or storm sewer system.
 c. Tracking. Each site shall have graveled roads, access drives and parking areas of sufficient width and length to prevent sediment from being tracked onto public or private roadways. Any sediment reaching a public or private road shall be removed immediately by street cleaning, other than flushing.
 d. Drain Inlet Protection. All storm drain inlets shall be protected with a straw bale, frame with filter fabric or equivalent barrier meeting accepted design criteria, standards and specifications.
 e. Site Erosion Control. The following criteria apply to land development or land disturbing activities that result in runoff leaving the site:
@@ -6416,7 +6412,7 @@ e-3. All disturbed ground left inactive for 10 or more days shall be stabilized 
 e-4. Erosion and sediment control practices shall be used to prevent or reduce all of the following:
 e-4-a. The discharge of sediment from disturbed areas into adjacent waters of the state.
 e-4-b. The discharge of sediment from drainage ways that flow off the site.
-76/2016
+-591- 76/2016
 e-4-c. The transport by runoff waters of the state of chemicals, cement and other building compounds and materials on the construction site during the construction period. However, projects that require the placement of these materials in waters of the state, such as constructing bridge footings or BMP installations, are not prohibited by this subdivision.
 e-4-d. The discharge of sediment from erosive flows at outlets and in downstream channels.
 e-4-e. The transport by runoff into waters of the state of untreated wash water from vehicle and wheel washing.
@@ -6509,7 +6505,6 @@ a court action to recover from such person an amount sufficient to compensate th
 
 ### 290-17. Appeals.
 Appeals not covered by s. 200-17 may be submitted to the administrative review appeals board as provided in s. 320-11.
-Erosion Control 290—(HISTORY)
 
 [TABLE history-ch290: LEGISLATIVE HISTORY CHAPTER 290]
 Abbreviations:
@@ -6564,11 +6559,76 @@ cr = created rc = repealed and recreated rp = repealed
 | 290-9-0 | am | 980963 | 12/18/98 | 1/1/99 |
 | 290-9-0 | am | 120914 | 11/8/2012 | 1/1/2013 |
 | 290-9-0 | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-1-0 | am | 080195 | 7/30/2008 | 8/16/2008 |
+| 290-9-1-0 | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-1-a-2 | am | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-1-a-4 | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-1-a-5 | am | 080195 | 7/30/2008 | 8/16/2008 |
+| 290-9-1-c-1 | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-1-c-2 | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-1-c-4 | cr | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-1-c-5 | cr | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-1-c-6 | cr | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-1-d | cr | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-2 | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-3 | am | 980963 | 12/18/98 | 1/1/99 |
+| 290-9-4-a | am | 980963 | 12/18/98 | 1/1/99 |
+| 290-9-4-b | rc | 901764 | 3/26/91 | 4/12/91 |
+| 290-9-4-b | rc | 050386 | 7/26/2005 | 8/12/2005 |
+| 290-9-4-b-0 | am | 912281 | 7/28/92 | 8/14/92 |
+| 290-9-4-b-0 | am | 980963 | 12/18/98 | 1/1/99 |
+| 290-9-4-b-1 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-2 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-3 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-4 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-5 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-6 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-7 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-8 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-9 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-10 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-11 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-12 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-13 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-b-14 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-c | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-9-4-c-1 | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-4-c-3 | am | 980963 | 12/18/98 | 1/1/99 |
+| 290-9-4-c-4 | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-4-c-6 | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-9-4-c-8 | am | 980963 | 12/18/98 | 1/1/99 |
+| 290-9-4-d | cr | 901764 | 3/26/91 | 4/12/91 |
+| 290-9-4-d | am | 980963 | 12/18/98 | 1/1/99 |
+| 290-11-0 | am | 881465 | 11/18/88 | 12/9/88 |
+| 290-11-0 | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-11-1-a | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-11-1-b | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-11-2 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-11-3 | cr | 901764 | 3/26/91 | 4/12/91 |
+| 290-11-3 | am | 912281 | 7/28/92 | 8/14/92 |
+| 290-11-3 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-11-4 | cr | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-13 | rc | 021113 | 2/11/2003 | 2/28/2003 |
+| 290-13-1 | am | 980963 | 12/18/98 | 1/1/99 |
+| 290-13-1 | am | 001458 | 2/27/2001 | 3/16/2001 |
+| 290-13-1 | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-14 | cr | 901764 | 3/26/91 | 4/12/91 |
+| 290-14 | am | 921114 | 11/20/92 | 12/11/92 |
+| 290-15-1 | rc | 901764 | 3/26/91 | 4/12/91 |
+| 290-15-1-a | am | 921114 | 11/20/92 | 12/11/92 |
+| 290-15-1-a | am | 980963 | 12/18/98 | 1/1/99 |
+| 290-15-1-a | am | 160166 | 7/6/2016 | 7/23/2016 |
+| 290-15-1-d | am | 872605 | 5/17/88 | 7/14/88 |
+| 290-15-1-e | am | 921114 | 11/20/92 | 12/11/92 |
+| 290-15-1-f | cr | 910262 | 11/5/91 | 11/22/91 |
+| 290-15-1-f | am | 920519 | 7/28/92 | 8/14/92 |
+| 290-15-1-g | cr | 920519 | 7/28/92 | 8/14/92 |
+| 290-15-2-b | am | 881465 | 11/18/88 | 12/9/88 |
+| 290-15-2-b | am | 980963 | 12/18/98 | 1/1/99 |
+| 290-15-3 | cr | 901764 | 3/26/91 | 4/12/91 |
+| 290-17 | am | 881930 | 3/7/89 3/25/89 |  |
 [/TABLE]
 
-290-—(HISTORY) Erosion Control 290-9-1-0 am 290-9-1-0 am 290-9-1-a-2 am 290-9-1-a-4 am 290-9-1-a-5 am 290-9-1-c-1 am 290-9-1-c-2 am 290-9-1-c-4 cr 290-9-1-c-5 cr 290-9-1-c-6 cr 290-9-1-d cr 290-9-2 am 290-9-3 am 290-9-4-a am 290-9-4-b rc 290-9-4-b rc 290-9-4-b-0 am 290-9-4-b-0 am 290-9-4-b-1 rc 290-9-4-b-2 rc 290-9-4-b-3 rc 290-9-4-b-4 rc 290-9-4-b-5 rc 290-9-4-b-6 rc 290-9-4-b-7 rc 290-9-4-b-8 rc 290-9-4-b-9 rc 290-9-4-b-10 rc 290-9-4-b-11 rc 290-9-4-b-12 rc 290-9-4-b-13 rc 290-9-4-b-14 rc 290-9-4-c rc 290-9-4-c-1 am 290-9-4-c-3 am 290-9-4-c-4 am 290-9-4-c-6 am 290-9-4-c-8 am 290-9-4-d cr 290-9-4-d am 290-11-0 am 290-11-0 am 290-11-1-a rc 290-11-1-b am 290-11-2 rc 290-11-3 cr 290-11-3 am 290-11-3 rc 290-11-4 cr 290-13 rc 290-13-1 am 290-13-1 am 290-13-1 am 080195 7/30/2008 8/16/2008 160166 7/6/2016 7/23/2016 021113 2/11/2003 2/28/2003 160166 7/6/2016 7/23/2016 080195 7/30/2008 8/16/2008 160166 7/6/2016 7/23/2016 160166 7/6/2016 7/23/2016 160166 7/6/2016 7/23/2016 160166 7/6/2016 7/23/2016 160166 7/6/2016 7/23/2016 160166 7/6/2016 7/23/2016 160166 7/6/2016 7/23/2016 980963 12/18/98 1/1/99 980963 12/18/98 1/1/99 901764 3/26/91 4/12/91 050386 7/26/2005 8/12/2005 912281 7/28/92 8/14/92 980963 12/18/98 1/1/99 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 160166 7/6/2016 7/23/2016 980963 12/18/98 1/1/99 160166 7/6/2016 7/23/2016 160166 7/6/2016 7/23/2016 980963 12/18/98 1/1/99 901764 3/26/91 4/12/91 980963 12/18/98 1/1/99 881465 11/18/88 12/9/88 160166 7/6/2016 7/23/2016 021113 2/11/2003 2/28/2003 160166 7/6/2016 7/23/2016 021113 2/11/2003 2/28/2003 901764 3/26/91 4/12/91 912281 7/28/92 8/14/92 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 021113 2/11/2003 2/28/2003 980963 12/18/98 1/1/99 001458 2/27/2001 3/16/2001 160166 7/6/2016 7/23/2016 290-14 cr 290-14 am 290-15-1 rc 290-15-1-a am 290-15-1-a am 290-15-1-a am 290-15-1-d am 290-15-1-e am 290-15-1-f cr 290-15-1-f am 290-15-1-g cr 290-15-2-b am 290-15-2-b am 290-15-3 cr 290-17 am
-Erosion Control 290—(HISTORY)
-901764 3/26/91 4/12/91 921114 11/20/92 12/11/92 901764 3/26/91 4/12/91 921114 11/20/92 12/11/92 980963 12/18/98 1/1/99 160166 7/6/2016 7/23/2016 872605 5/17/88 7/14/88 921114 11/20/92 12/11/92 910262 11/5/91 11/22/91 920519 7/28/92 8/14/92 920519 7/28/92 8/14/92 881465 11/18/88 12/9/88 980963 12/18/98 1/1/99 901764 3/26/91 4/12/91 881930 3/7/89 3/25/89
 
 # CHAPTER 295: ZONING
 

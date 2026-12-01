@@ -6,7 +6,7 @@
  "pages_without_text_layer": [
   2
  ],
- "multi_column_pages": 311,
+ "multi_column_pages": 312,
  "page_map": [
   {
    "page": 1,
@@ -551,1102 +551,1102 @@
   {
    "page": 114,
    "start": 435322,
-   "end": 436668
+   "end": 436669
   },
   {
    "page": 115,
-   "start": 436668,
-   "end": 440895
+   "start": 436669,
+   "end": 440871
   },
   {
    "page": 117,
-   "start": 440895,
-   "end": 444566
+   "start": 440871,
+   "end": 444542
   },
   {
    "page": 118,
-   "start": 444566,
-   "end": 448455
+   "start": 444542,
+   "end": 448431
   },
   {
    "page": 119,
-   "start": 448455,
-   "end": 453322
+   "start": 448431,
+   "end": 453298
   },
   {
    "page": 120,
-   "start": 453322,
-   "end": 454265
+   "start": 453298,
+   "end": 454241
   },
   {
    "page": 121,
-   "start": 454265,
-   "end": 454719
+   "start": 454241,
+   "end": 454695
   },
   {
    "page": 123,
-   "start": 454719,
-   "end": 458896
+   "start": 454695,
+   "end": 458872
   },
   {
    "page": 124,
-   "start": 458896,
-   "end": 463599
+   "start": 458872,
+   "end": 463575
   },
   {
    "page": 125,
-   "start": 463599,
-   "end": 468413
+   "start": 463575,
+   "end": 468389
   },
   {
    "page": 126,
-   "start": 468413,
-   "end": 472653
+   "start": 468389,
+   "end": 472629
   },
   {
    "page": 127,
-   "start": 472653,
-   "end": 477260
+   "start": 472629,
+   "end": 477236
   },
   {
    "page": 128,
-   "start": 477260,
-   "end": 481630
+   "start": 477236,
+   "end": 481606
   },
   {
    "page": 129,
-   "start": 481630,
-   "end": 485988
+   "start": 481606,
+   "end": 485964
   },
   {
    "page": 130,
-   "start": 485988,
-   "end": 490515
+   "start": 485964,
+   "end": 490491
   },
   {
    "page": 131,
-   "start": 490515,
-   "end": 494993
+   "start": 490491,
+   "end": 494969
   },
   {
    "page": 132,
-   "start": 494993,
-   "end": 495016
+   "start": 494969,
+   "end": 494992
   },
   {
    "page": 133,
-   "start": 495016,
-   "end": 499006
+   "start": 494992,
+   "end": 498982
   },
   {
    "page": 134,
-   "start": 499006,
-   "end": 503383
+   "start": 498982,
+   "end": 503359
   },
   {
    "page": 135,
-   "start": 503383,
-   "end": 507969
+   "start": 503359,
+   "end": 507945
   },
   {
    "page": 136,
-   "start": 507969,
-   "end": 512778
+   "start": 507945,
+   "end": 512754
   },
   {
    "page": 137,
-   "start": 512778,
-   "end": 516749
+   "start": 512754,
+   "end": 516725
   },
   {
    "page": 138,
-   "start": 516749,
-   "end": 519949
+   "start": 516725,
+   "end": 519925
   },
   {
    "page": 139,
-   "start": 519949,
-   "end": 524606
+   "start": 519925,
+   "end": 524582
   },
   {
    "page": 140,
-   "start": 524606,
-   "end": 529748
+   "start": 524582,
+   "end": 529724
   },
   {
    "page": 141,
-   "start": 529748,
-   "end": 533923
+   "start": 529724,
+   "end": 533899
   },
   {
    "page": 142,
-   "start": 533923,
-   "end": 536339
+   "start": 533899,
+   "end": 536315
   },
   {
    "page": 143,
-   "start": 536339,
-   "end": 540249
+   "start": 536315,
+   "end": 540225
   },
   {
    "page": 144,
-   "start": 540249,
-   "end": 544680
+   "start": 540225,
+   "end": 544656
   },
   {
    "page": 145,
-   "start": 544680,
-   "end": 551104
+   "start": 544656,
+   "end": 551080
   },
   {
    "page": 146,
-   "start": 551104,
-   "end": 554108
+   "start": 551080,
+   "end": 554084
   },
   {
    "page": 147,
-   "start": 554108,
-   "end": 559057
+   "start": 554084,
+   "end": 559033
   },
   {
    "page": 148,
-   "start": 559057,
-   "end": 564309
+   "start": 559033,
+   "end": 564285
   },
   {
    "page": 149,
-   "start": 564309,
-   "end": 567949
+   "start": 564285,
+   "end": 567925
   },
   {
    "page": 150,
-   "start": 567949,
-   "end": 572962
+   "start": 567925,
+   "end": 572938
   },
   {
    "page": 151,
-   "start": 572962,
-   "end": 575870
+   "start": 572938,
+   "end": 575846
   },
   {
    "page": 152,
-   "start": 575870,
-   "end": 575889
+   "start": 575846,
+   "end": 575865
   },
   {
    "page": 153,
-   "start": 575889,
-   "end": 579729
+   "start": 575865,
+   "end": 579705
   },
   {
    "page": 154,
-   "start": 579729,
-   "end": 583832
+   "start": 579705,
+   "end": 583808
   },
   {
    "page": 155,
-   "start": 583832,
-   "end": 587130
+   "start": 583808,
+   "end": 587107
   },
   {
    "page": 157,
-   "start": 587130,
-   "end": 590062
+   "start": 587107,
+   "end": 589991
   },
   {
    "page": 158,
-   "start": 590062,
-   "end": 594788
+   "start": 589991,
+   "end": 594717
   },
   {
    "page": 159,
-   "start": 594788,
-   "end": 598721
+   "start": 594717,
+   "end": 598650
   },
   {
    "page": 160,
-   "start": 598721,
-   "end": 603008
+   "start": 598650,
+   "end": 602937
   },
   {
    "page": 161,
-   "start": 603008,
-   "end": 608355
+   "start": 602937,
+   "end": 608284
   },
   {
    "page": 162,
-   "start": 608355,
-   "end": 612052
+   "start": 608284,
+   "end": 611981
   },
   {
    "page": 163,
-   "start": 612052,
-   "end": 616154
+   "start": 611981,
+   "end": 616083
   },
   {
    "page": 164,
-   "start": 616154,
-   "end": 620781
+   "start": 616083,
+   "end": 620710
   },
   {
    "page": 165,
-   "start": 620781,
-   "end": 626495
+   "start": 620710,
+   "end": 626424
   },
   {
    "page": 166,
-   "start": 626495,
-   "end": 630772
+   "start": 626424,
+   "end": 630701
   },
   {
    "page": 167,
-   "start": 630772,
-   "end": 634738
+   "start": 630701,
+   "end": 634667
   },
   {
    "page": 168,
-   "start": 634738,
-   "end": 639289
+   "start": 634667,
+   "end": 639218
   },
   {
    "page": 169,
-   "start": 639289,
-   "end": 643795
+   "start": 639218,
+   "end": 643724
   },
   {
    "page": 170,
-   "start": 643795,
-   "end": 648589
+   "start": 643724,
+   "end": 648518
   },
   {
    "page": 171,
-   "start": 648589,
-   "end": 653132
+   "start": 648518,
+   "end": 653061
   },
   {
    "page": 172,
-   "start": 653132,
-   "end": 658273
+   "start": 653061,
+   "end": 658202
   },
   {
    "page": 173,
-   "start": 658273,
-   "end": 662459
+   "start": 658202,
+   "end": 662388
   },
   {
    "page": 174,
-   "start": 662459,
-   "end": 667495
+   "start": 662388,
+   "end": 667424
   },
   {
    "page": 175,
-   "start": 667495,
-   "end": 671620
+   "start": 667424,
+   "end": 671549
   },
   {
    "page": 176,
-   "start": 671620,
-   "end": 676304
+   "start": 671549,
+   "end": 676233
   },
   {
    "page": 177,
-   "start": 676304,
-   "end": 680813
+   "start": 676233,
+   "end": 680742
   },
   {
    "page": 178,
-   "start": 680813,
-   "end": 685349
+   "start": 680742,
+   "end": 685278
   },
   {
    "page": 179,
-   "start": 685349,
-   "end": 690637
+   "start": 685278,
+   "end": 690566
   },
   {
    "page": 180,
-   "start": 690637,
-   "end": 695347
+   "start": 690566,
+   "end": 695276
   },
   {
    "page": 181,
-   "start": 695347,
-   "end": 698641
+   "start": 695276,
+   "end": 698570
   },
   {
    "page": 182,
-   "start": 698641,
-   "end": 703067
+   "start": 698570,
+   "end": 702996
   },
   {
    "page": 183,
-   "start": 703067,
-   "end": 707643
+   "start": 702996,
+   "end": 707572
   },
   {
    "page": 184,
-   "start": 707643,
-   "end": 713317
+   "start": 707572,
+   "end": 713246
   },
   {
    "page": 185,
-   "start": 713317,
-   "end": 717106
+   "start": 713246,
+   "end": 717035
   },
   {
    "page": 186,
-   "start": 717106,
-   "end": 721530
+   "start": 717035,
+   "end": 721459
   },
   {
    "page": 187,
-   "start": 721530,
-   "end": 726100
+   "start": 721459,
+   "end": 726029
   },
   {
    "page": 188,
-   "start": 726100,
-   "end": 731279
+   "start": 726029,
+   "end": 731208
   },
   {
    "page": 189,
-   "start": 731279,
-   "end": 736091
+   "start": 731208,
+   "end": 736020
   },
   {
    "page": 190,
-   "start": 736091,
-   "end": 742971
+   "start": 736020,
+   "end": 742900
   },
   {
    "page": 191,
-   "start": 742971,
-   "end": 745012
+   "start": 742900,
+   "end": 744941
   },
   {
    "page": 192,
-   "start": 745012,
-   "end": 749368
+   "start": 744941,
+   "end": 749297
   },
   {
    "page": 193,
-   "start": 749368,
-   "end": 753900
+   "start": 749297,
+   "end": 753829
   },
   {
    "page": 194,
-   "start": 753900,
-   "end": 758481
+   "start": 753829,
+   "end": 758410
   },
   {
    "page": 195,
-   "start": 758481,
-   "end": 763123
+   "start": 758410,
+   "end": 763052
   },
   {
    "page": 196,
-   "start": 763123,
-   "end": 767851
+   "start": 763052,
+   "end": 767780
   },
   {
    "page": 197,
-   "start": 767851,
-   "end": 772507
+   "start": 767780,
+   "end": 772436
   },
   {
    "page": 198,
-   "start": 772507,
-   "end": 778294
+   "start": 772436,
+   "end": 778223
   },
   {
    "page": 199,
-   "start": 778294,
-   "end": 782381
+   "start": 778223,
+   "end": 782310
   },
   {
    "page": 200,
-   "start": 782381,
-   "end": 787170
+   "start": 782310,
+   "end": 787099
   },
   {
    "page": 201,
-   "start": 787170,
-   "end": 790446
+   "start": 787099,
+   "end": 790375
   },
   {
    "page": 202,
-   "start": 790446,
-   "end": 794951
+   "start": 790375,
+   "end": 794880
   },
   {
    "page": 203,
-   "start": 794951,
-   "end": 799767
+   "start": 794880,
+   "end": 799696
   },
   {
    "page": 204,
-   "start": 799767,
-   "end": 804303
+   "start": 799696,
+   "end": 804232
   },
   {
    "page": 205,
-   "start": 804303,
-   "end": 808485
+   "start": 804232,
+   "end": 808414
   },
   {
    "page": 206,
-   "start": 808485,
-   "end": 815807
+   "start": 808414,
+   "end": 815736
   },
   {
    "page": 207,
-   "start": 815807,
-   "end": 820439
+   "start": 815736,
+   "end": 820368
   },
   {
    "page": 208,
-   "start": 820439,
-   "end": 822555
+   "start": 820368,
+   "end": 822484
   },
   {
    "page": 209,
-   "start": 822555,
-   "end": 827106
+   "start": 822484,
+   "end": 827035
   },
   {
    "page": 210,
-   "start": 827106,
-   "end": 828008
+   "start": 827035,
+   "end": 827938
   },
   {
    "page": 211,
-   "start": 828008,
-   "end": 830673
+   "start": 827938,
+   "end": 830570
   },
   {
    "page": 212,
-   "start": 830673,
-   "end": 834764
+   "start": 830570,
+   "end": 834661
   },
   {
    "page": 213,
-   "start": 834764,
-   "end": 840063
+   "start": 834661,
+   "end": 839960
   },
   {
    "page": 214,
-   "start": 840063,
-   "end": 844814
+   "start": 839960,
+   "end": 844711
   },
   {
    "page": 215,
-   "start": 844814,
-   "end": 849344
+   "start": 844711,
+   "end": 849241
   },
   {
    "page": 216,
-   "start": 849344,
-   "end": 854026
+   "start": 849241,
+   "end": 853923
   },
   {
    "page": 217,
-   "start": 854026,
-   "end": 858694
+   "start": 853923,
+   "end": 858591
   },
   {
    "page": 218,
-   "start": 858694,
-   "end": 863498
+   "start": 858591,
+   "end": 863395
   },
   {
    "page": 219,
-   "start": 863498,
-   "end": 868589
+   "start": 863395,
+   "end": 868486
   },
   {
    "page": 220,
-   "start": 868589,
-   "end": 873345
+   "start": 868486,
+   "end": 873242
   },
   {
    "page": 221,
-   "start": 873345,
-   "end": 877932
+   "start": 873242,
+   "end": 877829
   },
   {
    "page": 222,
-   "start": 877932,
-   "end": 882426
+   "start": 877829,
+   "end": 882323
   },
   {
    "page": 223,
-   "start": 882426,
-   "end": 882475
+   "start": 882323,
+   "end": 882349
   },
   {
    "page": 225,
-   "start": 882475,
-   "end": 887403
+   "start": 882349,
+   "end": 887277
   },
   {
    "page": 226,
-   "start": 887403,
-   "end": 891663
+   "start": 887277,
+   "end": 891537
   },
   {
    "page": 227,
-   "start": 891663,
-   "end": 896741
+   "start": 891537,
+   "end": 896615
   },
   {
    "page": 228,
-   "start": 896741,
-   "end": 901591
+   "start": 896615,
+   "end": 901465
   },
   {
    "page": 229,
-   "start": 901591,
-   "end": 905520
+   "start": 901465,
+   "end": 905394
   },
   {
    "page": 230,
-   "start": 905520,
-   "end": 910255
+   "start": 905394,
+   "end": 910129
   },
   {
    "page": 231,
-   "start": 910255,
-   "end": 914674
+   "start": 910129,
+   "end": 914548
   },
   {
    "page": 232,
-   "start": 914674,
-   "end": 919470
+   "start": 914548,
+   "end": 919344
   },
   {
    "page": 233,
-   "start": 919470,
-   "end": 923737
+   "start": 919344,
+   "end": 923611
   },
   {
    "page": 234,
-   "start": 923737,
-   "end": 928332
+   "start": 923611,
+   "end": 928206
   },
   {
    "page": 235,
-   "start": 928332,
-   "end": 933093
+   "start": 928206,
+   "end": 932967
   },
   {
    "page": 236,
-   "start": 933093,
-   "end": 938247
+   "start": 932967,
+   "end": 938121
   },
   {
    "page": 237,
-   "start": 938247,
-   "end": 942991
+   "start": 938121,
+   "end": 942865
   },
   {
    "page": 238,
-   "start": 942991,
-   "end": 947009
+   "start": 942865,
+   "end": 946883
   },
   {
    "page": 239,
-   "start": 947009,
-   "end": 952407
+   "start": 946883,
+   "end": 952281
   },
   {
    "page": 240,
-   "start": 952407,
-   "end": 955950
+   "start": 952281,
+   "end": 955824
   },
   {
    "page": 241,
-   "start": 955950,
-   "end": 960648
+   "start": 955824,
+   "end": 960522
   },
   {
    "page": 242,
-   "start": 960648,
-   "end": 965339
+   "start": 960522,
+   "end": 965213
   },
   {
    "page": 243,
-   "start": 965339,
-   "end": 969870
+   "start": 965213,
+   "end": 969744
   },
   {
    "page": 244,
-   "start": 969870,
-   "end": 974676
+   "start": 969744,
+   "end": 974550
   },
   {
    "page": 245,
-   "start": 974676,
-   "end": 979396
+   "start": 974550,
+   "end": 979270
   },
   {
    "page": 246,
-   "start": 979396,
-   "end": 984349
+   "start": 979270,
+   "end": 984223
   },
   {
    "page": 247,
-   "start": 984349,
-   "end": 988679
+   "start": 984223,
+   "end": 988553
   },
   {
    "page": 248,
-   "start": 988679,
-   "end": 992782
+   "start": 988553,
+   "end": 992656
   },
   {
    "page": 249,
-   "start": 992782,
-   "end": 998074
+   "start": 992656,
+   "end": 997948
   },
   {
    "page": 250,
-   "start": 998074,
-   "end": 1002531
+   "start": 997948,
+   "end": 1002405
   },
   {
    "page": 251,
-   "start": 1002531,
-   "end": 1007280
+   "start": 1002405,
+   "end": 1007154
   },
   {
    "page": 252,
-   "start": 1007280,
-   "end": 1011583
+   "start": 1007154,
+   "end": 1011457
   },
   {
    "page": 253,
-   "start": 1011583,
-   "end": 1016150
+   "start": 1011457,
+   "end": 1016024
   },
   {
    "page": 254,
-   "start": 1016150,
-   "end": 1020629
+   "start": 1016024,
+   "end": 1020503
   },
   {
    "page": 255,
-   "start": 1020629,
-   "end": 1025159
+   "start": 1020503,
+   "end": 1025033
   },
   {
    "page": 256,
-   "start": 1025159,
-   "end": 1030546
+   "start": 1025033,
+   "end": 1030420
   },
   {
    "page": 257,
-   "start": 1030546,
-   "end": 1035125
+   "start": 1030420,
+   "end": 1034999
   },
   {
    "page": 258,
-   "start": 1035125,
-   "end": 1039093
+   "start": 1034999,
+   "end": 1038967
   },
   {
    "page": 259,
-   "start": 1039093,
-   "end": 1044387
+   "start": 1038967,
+   "end": 1044261
   },
   {
    "page": 260,
-   "start": 1044387,
-   "end": 1048765
+   "start": 1044261,
+   "end": 1048639
   },
   {
    "page": 261,
-   "start": 1048765,
-   "end": 1053716
+   "start": 1048639,
+   "end": 1053590
   },
   {
    "page": 262,
-   "start": 1053716,
-   "end": 1056857
+   "start": 1053590,
+   "end": 1056731
   },
   {
    "page": 263,
-   "start": 1056857,
-   "end": 1059401
+   "start": 1056731,
+   "end": 1059275
   },
   {
    "page": 265,
-   "start": 1059401,
-   "end": 1063426
+   "start": 1059275,
+   "end": 1063300
   },
   {
    "page": 266,
-   "start": 1063426,
-   "end": 1073582
+   "start": 1063300,
+   "end": 1073456
   },
   {
    "page": 268,
-   "start": 1073582,
-   "end": 1078296
+   "start": 1073456,
+   "end": 1078170
   },
   {
    "page": 269,
-   "start": 1078296,
-   "end": 1084176
+   "start": 1078170,
+   "end": 1084050
   },
   {
    "page": 270,
-   "start": 1084176,
-   "end": 1087656
+   "start": 1084050,
+   "end": 1087530
   },
   {
    "page": 271,
-   "start": 1087656,
-   "end": 1091965
+   "start": 1087530,
+   "end": 1091858
   },
   {
    "page": 272,
-   "start": 1091965,
-   "end": 1097007
+   "start": 1091858,
+   "end": 1096900
   },
   {
    "page": 273,
-   "start": 1097007,
-   "end": 1104823
+   "start": 1096900,
+   "end": 1104716
   },
   {
    "page": 274,
-   "start": 1104823,
-   "end": 1107944
+   "start": 1104716,
+   "end": 1107837
   },
   {
    "page": 275,
-   "start": 1107944,
-   "end": 1114326
+   "start": 1107837,
+   "end": 1114219
   },
   {
    "page": 276,
-   "start": 1114326,
-   "end": 1119338
+   "start": 1114219,
+   "end": 1119231
   },
   {
    "page": 277,
-   "start": 1119338,
-   "end": 1122960
+   "start": 1119231,
+   "end": 1122853
   },
   {
    "page": 278,
-   "start": 1122960,
-   "end": 1129118
+   "start": 1122853,
+   "end": 1129011
   },
   {
    "page": 279,
-   "start": 1129118,
-   "end": 1133406
+   "start": 1129011,
+   "end": 1133299
   },
   {
    "page": 280,
-   "start": 1133406,
-   "end": 1139611
+   "start": 1133299,
+   "end": 1139504
   },
   {
    "page": 281,
-   "start": 1139611,
-   "end": 1145012
+   "start": 1139504,
+   "end": 1144905
   },
   {
    "page": 282,
-   "start": 1145012,
-   "end": 1153593
+   "start": 1144905,
+   "end": 1153486
   },
   {
    "page": 284,
-   "start": 1153593,
-   "end": 1161582
+   "start": 1153486,
+   "end": 1161475
   },
   {
    "page": 285,
-   "start": 1161582,
-   "end": 1164552
+   "start": 1161475,
+   "end": 1164445
   },
   {
    "page": 286,
-   "start": 1164552,
-   "end": 1169128
+   "start": 1164445,
+   "end": 1169021
   },
   {
    "page": 287,
-   "start": 1169128,
-   "end": 1173466
+   "start": 1169021,
+   "end": 1173359
   },
   {
    "page": 288,
-   "start": 1173466,
-   "end": 1178524
+   "start": 1173359,
+   "end": 1178417
   },
   {
    "page": 289,
-   "start": 1178524,
-   "end": 1182123
+   "start": 1178417,
+   "end": 1182016
   },
   {
    "page": 290,
-   "start": 1182123,
-   "end": 1186768
+   "start": 1182016,
+   "end": 1186661
   },
   {
    "page": 291,
-   "start": 1186768,
-   "end": 1190673
+   "start": 1186661,
+   "end": 1190566
   },
   {
    "page": 292,
-   "start": 1190673,
-   "end": 1195666
+   "start": 1190566,
+   "end": 1195559
   },
   {
    "page": 293,
-   "start": 1195666,
-   "end": 1200648
+   "start": 1195559,
+   "end": 1200541
   },
   {
    "page": 294,
-   "start": 1200648,
-   "end": 1205782
+   "start": 1200541,
+   "end": 1205675
   },
   {
    "page": 295,
-   "start": 1205782,
-   "end": 1210392
+   "start": 1205675,
+   "end": 1210285
   },
   {
    "page": 296,
-   "start": 1210392,
-   "end": 1216469
+   "start": 1210285,
+   "end": 1216362
   },
   {
    "page": 297,
-   "start": 1216469,
-   "end": 1220243
+   "start": 1216362,
+   "end": 1220136
   },
   {
    "page": 298,
-   "start": 1220243,
-   "end": 1222631
+   "start": 1220136,
+   "end": 1222524
   },
   {
    "page": 299,
-   "start": 1222631,
-   "end": 1228238
+   "start": 1222524,
+   "end": 1228131
   },
   {
    "page": 300,
-   "start": 1228238,
-   "end": 1231858
+   "start": 1228131,
+   "end": 1231751
   },
   {
    "page": 301,
-   "start": 1231858,
-   "end": 1236859
+   "start": 1231751,
+   "end": 1236752
   },
   {
    "page": 302,
-   "start": 1236859,
-   "end": 1241597
+   "start": 1236752,
+   "end": 1241490
   },
   {
    "page": 303,
-   "start": 1241597,
-   "end": 1247113
+   "start": 1241490,
+   "end": 1247006
   },
   {
    "page": 304,
-   "start": 1247113,
-   "end": 1251124
+   "start": 1247006,
+   "end": 1251017
   },
   {
    "page": 305,
-   "start": 1251124,
-   "end": 1255914
+   "start": 1251017,
+   "end": 1255807
   },
   {
    "page": 306,
-   "start": 1255914,
-   "end": 1261149
+   "start": 1255807,
+   "end": 1261042
   },
   {
    "page": 307,
-   "start": 1261149,
-   "end": 1265928
+   "start": 1261042,
+   "end": 1265821
   },
   {
    "page": 308,
-   "start": 1265928,
-   "end": 1270724
+   "start": 1265821,
+   "end": 1270617
   },
   {
    "page": 309,
-   "start": 1270724,
-   "end": 1276230
+   "start": 1270617,
+   "end": 1276123
   },
   {
    "page": 310,
-   "start": 1276230,
-   "end": 1279605
+   "start": 1276123,
+   "end": 1279498
   },
   {
    "page": 311,
-   "start": 1279605,
-   "end": 1283712
+   "start": 1279498,
+   "end": 1283605
   },
   {
    "page": 312,
-   "start": 1283712,
-   "end": 1287785
+   "start": 1283605,
+   "end": 1287678
   },
   {
    "page": 313,
-   "start": 1287785,
-   "end": 1292144
+   "start": 1287678,
+   "end": 1292037
   },
   {
    "page": 314,
-   "start": 1292144,
-   "end": 1296372
+   "start": 1292037,
+   "end": 1296265
   },
   {
    "page": 315,
-   "start": 1296372,
-   "end": 1300758
+   "start": 1296265,
+   "end": 1300651
   },
   {
    "page": 317,
-   "start": 1300758,
-   "end": 1305912
+   "start": 1300651,
+   "end": 1305805
   },
   {
    "page": 318,
-   "start": 1305912,
-   "end": 1311726
+   "start": 1305805,
+   "end": 1311619
   },
   {
    "page": 319,
-   "start": 1311726,
-   "end": 1315882
+   "start": 1311619,
+   "end": 1315775
   },
   {
    "page": 320,
-   "start": 1315882,
-   "end": 1321086
+   "start": 1315775,
+   "end": 1320979
   },
   {
    "page": 321,
-   "start": 1321086,
-   "end": 1325508
+   "start": 1320979,
+   "end": 1325401
   },
   {
    "page": 322,
-   "start": 1325508,
-   "end": 1330474
+   "start": 1325401,
+   "end": 1330367
   },
   {
    "page": 323,
-   "start": 1330474,
-   "end": 1334420
+   "start": 1330367,
+   "end": 1334313
   },
   {
    "page": 324,
-   "start": 1334420,
-   "end": 1338995
+   "start": 1334313,
+   "end": 1338888
   },
   {
    "page": 325,
-   "start": 1338995,
-   "end": 1344150
+   "start": 1338888,
+   "end": 1344043
   },
   {
    "page": 326,
-   "start": 1344150,
-   "end": 1348985
+   "start": 1344043,
+   "end": 1348878
   },
   {
    "page": 327,
-   "start": 1348985,
-   "end": 1353791
+   "start": 1348878,
+   "end": 1353684
   },
   {
    "page": 328,
-   "start": 1353791,
-   "end": 1358562
+   "start": 1353684,
+   "end": 1358455
   },
   {
    "page": 329,
-   "start": 1358562,
-   "end": 1363202
+   "start": 1358455,
+   "end": 1363095
   },
   {
    "page": 330,
-   "start": 1363202,
-   "end": 1368017
+   "start": 1363095,
+   "end": 1367910
   },
   {
    "page": 331,
-   "start": 1368017,
-   "end": 1373079
+   "start": 1367910,
+   "end": 1372972
   },
   {
    "page": 332,
-   "start": 1373079,
-   "end": 1377701
+   "start": 1372972,
+   "end": 1377594
   },
   {
    "page": 333,
-   "start": 1377701,
-   "end": 1382488
+   "start": 1377594,
+   "end": 1382381
   },
   {
    "page": 334,
-   "start": 1382488,
-   "end": 1387067
+   "start": 1382381,
+   "end": 1386960
   },
   {
    "page": 335,
-   "start": 1387067,
-   "end": 1391710
+   "start": 1386960,
+   "end": 1391603
   },
   {
    "page": 336,
-   "start": 1391710,
-   "end": 1395279
+   "start": 1391603,
+   "end": 1395172
   },
   {
    "page": 337,
-   "start": 1395279,
-   "end": 1399678
+   "start": 1395172,
+   "end": 1399571
   },
   {
    "page": 338,
-   "start": 1399678,
-   "end": 1404323
+   "start": 1399571,
+   "end": 1404216
   },
   {
    "page": 339,
-   "start": 1404323,
-   "end": 1409098
+   "start": 1404216,
+   "end": 1408991
   },
   {
    "page": 340,
-   "start": 1409098,
-   "end": 1413793
+   "start": 1408991,
+   "end": 1413686
   },
   {
    "page": 341,
-   "start": 1413793,
-   "end": 1418571
+   "start": 1413686,
+   "end": 1418464
   }
  ],
  "headings": [
@@ -3417,751 +3417,751 @@
   {
    "level": 1,
    "text": "CHAPTER 17: COMMISSIONER OF HEALTH",
-   "offset": 440895,
+   "offset": 440871,
    "page": 117
   },
   {
    "level": 3,
    "text": "17-01. Definitions.",
-   "offset": 441989,
+   "offset": 441965,
    "page": 117
   },
   {
    "level": 3,
    "text": "17-02. Transfer of Duties.",
-   "offset": 442315,
+   "offset": 442291,
    "page": 117
   },
   {
    "level": 3,
    "text": "17-03. Commissioner: Salary.",
-   "offset": 442599,
+   "offset": 442575,
    "page": 117
   },
   {
    "level": 3,
    "text": "17-04. Commissioner: to Appoint Employes.",
-   "offset": 442768,
+   "offset": 442744,
    "page": 117
   },
   {
    "level": 3,
    "text": "17-04.5. Commissioner: to Designate a Special Deputy.",
-   "offset": 443268,
+   "offset": 443244,
    "page": 117
   },
   {
    "level": 3,
    "text": "17-05. Commissioner: Funds.",
-   "offset": 444006,
+   "offset": 443982,
    "page": 117
   },
   {
    "level": 3,
    "text": "17-06. Commissioner: Duties and Authority to Preserve Public Health.",
-   "offset": 444566,
+   "offset": 444542,
    "page": 118
   },
   {
    "level": 3,
    "text": "17-07. Commissioner: Duties Defined.",
-   "offset": 444905,
+   "offset": 444881,
    "page": 118
   },
   {
    "level": 3,
    "text": "17-08. Commissioner: Authority to Enter and Examine.",
-   "offset": 445168,
+   "offset": 445144,
    "page": 118
   },
   {
    "level": 3,
    "text": "17-09. Commissioner: Police and Others to Aid.",
-   "offset": 445897,
+   "offset": 445873,
    "page": 118
   },
   {
    "level": 3,
    "text": "17-10. Measures to Preserve Public Health.",
-   "offset": 446468,
+   "offset": 446444,
    "page": 118
   },
   {
    "level": 3,
    "text": "17-11. Penalty for Refusal to Obey Orders.",
-   "offset": 447233,
+   "offset": 447209,
    "page": 118
   },
   {
    "level": 3,
    "text": "17-12. Abatement of Nuisances.",
-   "offset": 447610,
+   "offset": 447586,
    "page": 118
   },
   {
    "level": 3,
    "text": "17-13. Discontinuance of Business Detrimental to Public Health; Penalty.",
-   "offset": 449039,
+   "offset": 449015,
    "page": 119
   },
   {
    "level": 3,
    "text": "17-14. Authority to Protect Public Health; Exclusion from School or Work.",
-   "offset": 450300,
+   "offset": 450276,
    "page": 119
   },
   {
    "level": 3,
    "text": "17-15. Contaminated Articles.",
-   "offset": 450781,
+   "offset": 450757,
    "page": 119
   },
   {
    "level": 3,
    "text": "17-16. Power to Isolate and Quarantine.",
-   "offset": 451281,
+   "offset": 451257,
    "page": 119
   },
   {
    "level": 3,
    "text": "17-17. Temporary Control of Facilities.",
-   "offset": 451952,
+   "offset": 451928,
    "page": 119
   },
   {
    "level": 3,
    "text": "17-18. Power to Provide Place for Those with Contagious Diseases.",
-   "offset": 452259,
+   "offset": 452235,
    "page": 119
   },
   {
    "level": 3,
    "text": "17-19. Reports of Health Hazards.",
-   "offset": 453322,
+   "offset": 453298,
    "page": 120
   },
   {
    "level": 3,
    "text": "17-20. Noxious Matters in Streams.",
-   "offset": 453841,
+   "offset": 453817,
    "page": 120
   },
   {
    "level": 1,
    "text": "CHAPTER 18: BUDGET AND TAX LEVY",
-   "offset": 454719,
+   "offset": 454695,
    "page": 123
   },
   {
    "level": 3,
    "text": "18-01. Control of City Funds.",
-   "offset": 455076,
+   "offset": 455052,
    "page": 123
   },
   {
    "level": 3,
    "text": "18-02. Definitions.",
-   "offset": 458586,
+   "offset": 458562,
    "page": 123
   },
   {
    "level": 3,
    "text": "18-03. Budget Estimates.",
-   "offset": 462399,
+   "offset": 462375,
    "page": 124
   },
   {
    "level": 3,
    "text": "18-04. Budget Development.",
-   "offset": 466662,
+   "offset": 466638,
    "page": 125
   },
   {
    "level": 3,
    "text": "18-05. Adoption of Budget.",
-   "offset": 471736,
+   "offset": 471712,
    "page": 126
   },
   {
    "level": 3,
    "text": "18-06. Expenditures.",
-   "offset": 476451,
+   "offset": 476427,
    "page": 127
   },
   {
    "level": 3,
    "text": "18-08. Selection of Depository.",
-   "offset": 484918,
+   "offset": 484894,
    "page": 129
   },
   {
    "level": 3,
    "text": "18-10. Division of Budget and Management Analysis.",
-   "offset": 485988,
+   "offset": 485964,
    "page": 130
   },
   {
    "level": 1,
    "text": "CHAPTER 19: TAXATION AND ASSESSMENT",
-   "offset": 495016,
+   "offset": 494992,
    "page": 133
   },
   {
    "level": 3,
    "text": "19-01. Assessment of Property.",
-   "offset": 496388,
+   "offset": 496364,
    "page": 133
   },
   {
    "level": 3,
    "text": "19-03. Assessment Records.",
-   "offset": 497454,
+   "offset": 497430,
    "page": 133
   },
   {
    "level": 3,
    "text": "19-04. Records of Plats and Complaints.",
-   "offset": 498421,
+   "offset": 498397,
    "page": 133
   },
   {
    "level": 3,
    "text": "19-06. Assessment Procedures.",
-   "offset": 499104,
+   "offset": 499080,
    "page": 134
   },
   {
    "level": 3,
    "text": "19-07. Tax Roll.",
-   "offset": 499852,
+   "offset": 499828,
    "page": 134
   },
   {
    "level": 3,
    "text": "19-08. Common Council to Apportion Tax Levy.",
-   "offset": 500922,
+   "offset": 500898,
    "page": 134
   },
   {
    "level": 3,
    "text": "19-09. Comparison of Tax Rolls and Assessment.",
-   "offset": 502169,
+   "offset": 502145,
    "page": 134
   },
   {
    "level": 3,
    "text": "19-10. Remittance of Taxes.",
-   "offset": 503481,
+   "offset": 503457,
    "page": 135
   },
   {
    "level": 3,
    "text": "19-11. Taxes a Lien on Property.",
-   "offset": 504929,
+   "offset": 504905,
    "page": 135
   },
   {
    "level": 3,
    "text": "19-12. Special Assessments.",
-   "offset": 506269,
+   "offset": 506245,
    "page": 135
   },
   {
    "level": 3,
    "text": "19-13. Notice of Taxes Due.",
-   "offset": 507033,
+   "offset": 507009,
    "page": 135
   },
   {
    "level": 3,
    "text": "19-14. Prepayment of Taxes.",
-   "offset": 507969,
+   "offset": 507945,
    "page": 136
   },
   {
    "level": 3,
    "text": "19-15. Installment Payments.",
-   "offset": 508674,
+   "offset": 508650,
    "page": 136
   },
   {
    "level": 3,
    "text": "19-16. Personal Property Taxes Payable in Installments.",
-   "offset": 511158,
+   "offset": 511134,
    "page": 136
   },
   {
    "level": 3,
    "text": "19-17. Real Estate Sale by Treasurer.",
-   "offset": 512857,
+   "offset": 512833,
    "page": 137
   },
   {
    "level": 3,
    "text": "19-18. Certificates of Sale.",
-   "offset": 514656,
+   "offset": 514632,
    "page": 137
   },
   {
    "level": 3,
    "text": "19-19. Sale to City.",
-   "offset": 515729,
+   "offset": 515705,
    "page": 137
   },
   {
    "level": 3,
    "text": "19-20. Redemption of Part of Parcel Sold for Taxes.",
-   "offset": 516749,
+   "offset": 516725,
    "page": 138
   },
   {
    "level": 3,
    "text": "19-21. Sale After Injunction.",
-   "offset": 520504,
+   "offset": 520480,
    "page": 139
   },
   {
    "level": 3,
    "text": "19-23. Redemption Period.",
-   "offset": 522120,
+   "offset": 522096,
    "page": 139
   },
   {
    "level": 3,
    "text": "19-24. Tax Deeds.",
-   "offset": 523255,
+   "offset": 523231,
    "page": 139
   },
   {
    "level": 3,
    "text": "19-25. Sale to City.",
-   "offset": 523727,
+   "offset": 523703,
    "page": 139
   },
   {
    "level": 3,
    "text": "19-26. Tax Deeds to City.",
-   "offset": 524606,
+   "offset": 524582,
    "page": 140
   },
   {
    "level": 3,
    "text": "19-27. Sale of Tax Certificates.",
-   "offset": 525440,
+   "offset": 525416,
    "page": 140
   },
   {
    "level": 3,
    "text": "19-28. Assessment of Omitted Real Estate.",
-   "offset": 527395,
+   "offset": 527371,
    "page": 140
   },
   {
    "level": 3,
    "text": "19-29. Duties of Treasurer.",
-   "offset": 529179,
+   "offset": 529155,
    "page": 140
   },
   {
    "level": 3,
    "text": "19-30. Redemption from Subsequent Purchaser.",
-   "offset": 529748,
+   "offset": 529724,
    "page": 141
   },
   {
    "level": 3,
    "text": "19-31. Taxes or Deeds not to be Set Aside Until Taxes are Paid.",
-   "offset": 530577,
+   "offset": 530553,
    "page": 141
   },
   {
    "level": 3,
    "text": "19-32. Validity of Tax and Assessment.",
-   "offset": 531245,
+   "offset": 531221,
    "page": 141
   },
   {
    "level": 3,
    "text": "19-33. Fees.",
-   "offset": 531710,
+   "offset": 531686,
    "page": 141
   },
   {
    "level": 3,
    "text": "19-34. State, County and School Taxes.",
-   "offset": 533006,
+   "offset": 532982,
    "page": 141
   },
   {
    "level": 3,
    "text": "19-35. Collection of State, County and School Taxes.",
-   "offset": 533923,
+   "offset": 533899,
    "page": 142
   },
   {
    "level": 3,
    "text": "19-36. Collection by Districts.",
-   "offset": 534383,
+   "offset": 534359,
    "page": 142
   },
   {
    "level": 3,
    "text": "19-37. Bound Tax Rolls.",
-   "offset": 535173,
+   "offset": 535149,
    "page": 142
   },
   {
    "level": 1,
    "text": "CHAPTER 20: MISCELLANEOUS PROVISIONS",
-   "offset": 536339,
+   "offset": 536315,
    "page": 143
   },
   {
    "level": 3,
    "text": "20-01. Nuisances.",
-   "offset": 537407,
+   "offset": 537383,
    "page": 143
   },
   {
    "level": 3,
    "text": "20-02. Superlighting Districts.",
-   "offset": 537995,
+   "offset": 537971,
    "page": 143
   },
   {
    "level": 3,
    "text": "20-04. State Submerged Lands, Strip Ceded.",
-   "offset": 548327,
+   "offset": 548303,
    "page": 145
   },
   {
    "level": 3,
    "text": "20-045. State Lands Ceded for Filling and Utilizing for Harbor Purposes.",
-   "offset": 554108,
+   "offset": 554084,
    "page": 147
   },
   {
    "level": 3,
    "text": "20-05. Bonds for Breakwaters.",
-   "offset": 557958,
+   "offset": 557934,
    "page": 147
   },
   {
    "level": 3,
    "text": "20-06. Lands Ceded to United States.",
-   "offset": 559057,
+   "offset": 559033,
    "page": 148
   },
   {
    "level": 3,
    "text": "20-065. State Lands Ceded for Purpose of Utilizing in Aid of Navigation.",
-   "offset": 562089,
+   "offset": 562065,
    "page": 148
   },
   {
    "level": 3,
    "text": "20-07. Title to Certain Submerged Lands.",
-   "offset": 562292,
+   "offset": 562268,
    "page": 148
   },
   {
    "level": 3,
    "text": "20-08. Power to Cede Submerged Lands to County.",
-   "offset": 565246,
+   "offset": 565222,
    "page": 149
   },
   {
    "level": 3,
    "text": "20-09. Submerged State Lands Ceded.",
-   "offset": 565886,
+   "offset": 565862,
    "page": 149
   },
   {
    "level": 3,
    "text": "20-10. Public Parks or Grounds Exempt from Taxation.",
-   "offset": 567038,
+   "offset": 567014,
    "page": 149
   },
   {
    "level": 3,
    "text": "20-11. Ordinances Continued in Effect; Actions not Abated.",
-   "offset": 567617,
+   "offset": 567593,
    "page": 149
   },
   {
    "level": 3,
    "text": "20-12. Ordinances, Violation of; Judgment and Procedure.",
-   "offset": 568206,
+   "offset": 568182,
    "page": 150
   },
   {
    "level": 3,
    "text": "20-13. Charter Not Affected by General Law Except When So Expressed.",
-   "offset": 569309,
+   "offset": 569285,
    "page": 150
   },
   {
    "level": 3,
    "text": "20-15. General Charter Law Provisions.",
-   "offset": 569652,
+   "offset": 569628,
    "page": 150
   },
   {
    "level": 3,
    "text": "20-16. Proceedings in Which the City is a Party.",
-   "offset": 570900,
+   "offset": 570876,
    "page": 150
   },
   {
    "level": 3,
    "text": "20-17. City not Liable for Certain Defects in Public Street.",
-   "offset": 571232,
+   "offset": 571208,
    "page": 150
   },
   {
    "level": 3,
    "text": "20-18. Fire Department Relief Association.",
-   "offset": 572962,
+   "offset": 572938,
    "page": 151
   },
   {
    "level": 3,
    "text": "20-19. Police Relief Association.",
-   "offset": 575332,
+   "offset": 575308,
    "page": 151
   },
   {
    "level": 1,
    "text": "CHAPTER 22: POLICE AND FIRE DEPARTMENTS",
-   "offset": 575889,
+   "offset": 575865,
    "page": 153
   },
   {
    "level": 3,
    "text": "22-03. Police Force.",
-   "offset": 576359,
+   "offset": 576335,
    "page": 153
   },
   {
    "level": 3,
    "text": "22-04. Witness Fees.",
-   "offset": 578145,
+   "offset": 578121,
    "page": 153
   },
   {
    "level": 3,
    "text": "22-05. Police Detail.",
-   "offset": 578818,
+   "offset": 578794,
    "page": 153
   },
   {
    "level": 3,
    "text": "22-06. Rewards.",
-   "offset": 579103,
+   "offset": 579079,
    "page": 153
   },
   {
    "level": 3,
    "text": "22-07. Police Powers of City Officers.",
-   "offset": 579729,
+   "offset": 579705,
    "page": 154
   },
   {
    "level": 3,
    "text": "22-08. Police; Powers and Duties.",
-   "offset": 580303,
+   "offset": 580279,
    "page": 154
   },
   {
    "level": 3,
    "text": "22-09. Authority Within the County.",
-   "offset": 581308,
+   "offset": 581284,
    "page": 154
   },
   {
    "level": 3,
    "text": "22-10. Charges Against Subordinates.",
-   "offset": 583461,
+   "offset": 583437,
    "page": 154
   },
   {
    "level": 3,
    "text": "22-13. Fire Chief; Deputies.",
-   "offset": 584090,
+   "offset": 584066,
    "page": 155
   },
   {
    "level": 3,
    "text": "22-14. Fire Department Organization.",
-   "offset": 585846,
+   "offset": 585822,
    "page": 155
   },
   {
    "level": 3,
    "text": "22-15. Fire Department Personnel.",
-   "offset": 586381,
+   "offset": 586357,
    "page": 155
   },
   {
    "level": 1,
    "text": "CHAPTER 34: FIREFIGHTERS’ ANNUITY AND BENEFIT FUND",
-   "offset": 587178,
+   "offset": 587107,
    "page": 157
   },
   {
    "level": 3,
    "text": "34-01. Firefighters’ Annuity and Benefit Fund.",
-   "offset": 590062,
+   "offset": 589991,
    "page": 158
   },
   {
    "level": 3,
    "text": "34-02. Member of Fund Becoming County Employee; Procedure.",
-   "offset": 817183,
+   "offset": 817112,
    "page": 207
   },
   {
    "level": 3,
    "text": "34-04. Certain Payments by City Into Fund.",
-   "offset": 820439,
+   "offset": 820368,
    "page": 208
   },
   {
    "level": 3,
    "text": "34-05. Retirement Board, Composition and Election of Members.",
-   "offset": 822555,
+   "offset": 822484,
    "page": 209
   },
   {
    "level": 3,
    "text": "34-06. Annuity Contracts.",
-   "offset": 823544,
+   "offset": 823473,
    "page": 209
   },
   {
    "level": 1,
    "text": "CHAPTER 35: POLICEMEN'S ANNUITY AND BENEFIT FUND",
-   "offset": 828041,
+   "offset": 827938,
    "page": 211
   },
   {
    "level": 3,
    "text": "35-01. Policemen's Annuity and Benefit Fund.",
-   "offset": 830673,
+   "offset": 830570,
    "page": 212
   },
   {
    "level": 3,
    "text": "35-04. Certain Payments by City to Fund.",
-   "offset": 1056857,
+   "offset": 1056731,
    "page": 263
   },
   {
    "level": 1,
    "text": "CHAPTER 36: EMPLOYES' RETIREMENT SYSTEM",
-   "offset": 1059401,
+   "offset": 1059275,
    "page": 265
   },
   {
    "level": 3,
    "text": "36-01. Purpose.",
-   "offset": 1060128,
+   "offset": 1060002,
    "page": 265
   },
   {
    "level": 3,
    "text": "36-02. Definitions.",
-   "offset": 1061114,
+   "offset": 1060988,
    "page": 265
   },
   {
    "level": 3,
    "text": "36-02.5. Tax Code Compliance.",
-   "offset": 1088212,
+   "offset": 1088086,
    "page": 271
   },
   {
    "level": 3,
    "text": "36-03. Membership.",
-   "offset": 1089714,
+   "offset": 1089588,
    "page": 271
   },
   {
    "level": 3,
    "text": "36-04. Creditable Service.",
-   "offset": 1096161,
+   "offset": 1096054,
    "page": 272
   },
   {
    "level": 3,
    "text": "36-05. Benefits.",
-   "offset": 1120782,
+   "offset": 1120675,
    "page": 277
   },
   {
    "level": 3,
    "text": "36-055. Election of Survivorship Benefits.",
-   "offset": 1288421,
+   "offset": 1288314,
    "page": 313
   },
   {
    "level": 3,
    "text": "36-06. Coordinated Plan.",
-   "offset": 1291039,
+   "offset": 1290932,
    "page": 313
   },
   {
    "level": 3,
    "text": "36-07. Re-examination of Disability Beneficiaries.",
-   "offset": 1303760,
+   "offset": 1303653,
    "page": 317
   },
   {
    "level": 3,
    "text": "36-08. Method of Financing.",
-   "offset": 1308949,
+   "offset": 1308842,
    "page": 318
   },
   {
    "level": 3,
    "text": "36-09. Management of Funds.",
-   "offset": 1347597,
+   "offset": 1347490,
    "page": 326
   },
   {
    "level": 3,
    "text": "36-10. Exemption from Taxation, Execution and Assignment.",
-   "offset": 1362087,
+   "offset": 1361980,
    "page": 329
   },
   {
    "level": 3,
    "text": "36-11. Protection Against Fraud and Elimination of Errors.",
-   "offset": 1370951,
+   "offset": 1370844,
    "page": 331
   },
   {
    "level": 3,
    "text": "36-12. Limitations on Payment of Benefit.",
-   "offset": 1371940,
+   "offset": 1371833,
    "page": 331
   },
   {
    "level": 3,
    "text": "36-13. Contractual Benefits; Miscellaneous Provisions.",
-   "offset": 1374118,
+   "offset": 1374011,
    "page": 332
   },
   {
    "level": 3,
    "text": "36-14. Home Rule.",
-   "offset": 1395279,
+   "offset": 1395172,
    "page": 337
   },
   {
    "level": 3,
    "text": "36-15. Administration.",
-   "offset": 1397807,
+   "offset": 1397700,
    "page": 337
   }
  ],
@@ -6960,7 +6960,7 @@
    "id": "17-01",
    "heading": "17-01. Definitions.",
    "level": 3,
-   "offset": 441989,
+   "offset": 441965,
    "page": 117,
    "chapter": "17",
    "history_notes": 0,
@@ -6970,7 +6970,7 @@
    "id": "17-02",
    "heading": "17-02. Transfer of Duties.",
    "level": 3,
-   "offset": 442315,
+   "offset": 442291,
    "page": 117,
    "chapter": "17",
    "history_notes": 0,
@@ -6980,7 +6980,7 @@
    "id": "17-03",
    "heading": "17-03. Commissioner: Salary.",
    "level": 3,
-   "offset": 442599,
+   "offset": 442575,
    "page": 117,
    "chapter": "17",
    "history_notes": 0,
@@ -6990,7 +6990,7 @@
    "id": "17-04",
    "heading": "17-04. Commissioner: to Appoint Employes.",
    "level": 3,
-   "offset": 442768,
+   "offset": 442744,
    "page": 117,
    "chapter": "17",
    "history_notes": 0,
@@ -7000,7 +7000,7 @@
    "id": "17-04.5",
    "heading": "17-04.5. Commissioner: to Designate a Special Deputy.",
    "level": 3,
-   "offset": 443268,
+   "offset": 443244,
    "page": 117,
    "chapter": "17",
    "history_notes": 0,
@@ -7010,7 +7010,7 @@
    "id": "17-05",
    "heading": "17-05. Commissioner: Funds.",
    "level": 3,
-   "offset": 444006,
+   "offset": 443982,
    "page": 117,
    "chapter": "17",
    "history_notes": 0,
@@ -7020,7 +7020,7 @@
    "id": "17-06",
    "heading": "17-06. Commissioner: Duties and Authority to Preserve Public Health.",
    "level": 3,
-   "offset": 444566,
+   "offset": 444542,
    "page": 118,
    "chapter": "17",
    "history_notes": 0,
@@ -7030,7 +7030,7 @@
    "id": "17-07",
    "heading": "17-07. Commissioner: Duties Defined.",
    "level": 3,
-   "offset": 444905,
+   "offset": 444881,
    "page": 118,
    "chapter": "17",
    "history_notes": 0,
@@ -7040,7 +7040,7 @@
    "id": "17-08",
    "heading": "17-08. Commissioner: Authority to Enter and Examine.",
    "level": 3,
-   "offset": 445168,
+   "offset": 445144,
    "page": 118,
    "chapter": "17",
    "history_notes": 0,
@@ -7050,7 +7050,7 @@
    "id": "17-09",
    "heading": "17-09. Commissioner: Police and Others to Aid.",
    "level": 3,
-   "offset": 445897,
+   "offset": 445873,
    "page": 118,
    "chapter": "17",
    "history_notes": 0,
@@ -7060,7 +7060,7 @@
    "id": "17-10",
    "heading": "17-10. Measures to Preserve Public Health.",
    "level": 3,
-   "offset": 446468,
+   "offset": 446444,
    "page": 118,
    "chapter": "17",
    "history_notes": 0,
@@ -7070,7 +7070,7 @@
    "id": "17-11",
    "heading": "17-11. Penalty for Refusal to Obey Orders.",
    "level": 3,
-   "offset": 447233,
+   "offset": 447209,
    "page": 118,
    "chapter": "17",
    "history_notes": 0,
@@ -7080,7 +7080,7 @@
    "id": "17-12",
    "heading": "17-12. Abatement of Nuisances.",
    "level": 3,
-   "offset": 447610,
+   "offset": 447586,
    "page": 118,
    "chapter": "17",
    "history_notes": 0,
@@ -7090,7 +7090,7 @@
    "id": "17-13",
    "heading": "17-13. Discontinuance of Business Detrimental to Public Health; Penalty.",
    "level": 3,
-   "offset": 449039,
+   "offset": 449015,
    "page": 119,
    "chapter": "17",
    "history_notes": 0,
@@ -7100,7 +7100,7 @@
    "id": "17-14",
    "heading": "17-14. Authority to Protect Public Health; Exclusion from School or Work.",
    "level": 3,
-   "offset": 450300,
+   "offset": 450276,
    "page": 119,
    "chapter": "17",
    "history_notes": 0,
@@ -7110,7 +7110,7 @@
    "id": "17-15",
    "heading": "17-15. Contaminated Articles.",
    "level": 3,
-   "offset": 450781,
+   "offset": 450757,
    "page": 119,
    "chapter": "17",
    "history_notes": 0,
@@ -7120,7 +7120,7 @@
    "id": "17-16",
    "heading": "17-16. Power to Isolate and Quarantine.",
    "level": 3,
-   "offset": 451281,
+   "offset": 451257,
    "page": 119,
    "chapter": "17",
    "history_notes": 0,
@@ -7130,7 +7130,7 @@
    "id": "17-17",
    "heading": "17-17. Temporary Control of Facilities.",
    "level": 3,
-   "offset": 451952,
+   "offset": 451928,
    "page": 119,
    "chapter": "17",
    "history_notes": 0,
@@ -7140,7 +7140,7 @@
    "id": "17-18",
    "heading": "17-18. Power to Provide Place for Those with Contagious Diseases.",
    "level": 3,
-   "offset": 452259,
+   "offset": 452235,
    "page": 119,
    "chapter": "17",
    "history_notes": 0,
@@ -7150,7 +7150,7 @@
    "id": "17-19",
    "heading": "17-19. Reports of Health Hazards.",
    "level": 3,
-   "offset": 453322,
+   "offset": 453298,
    "page": 120,
    "chapter": "17",
    "history_notes": 0,
@@ -7160,7 +7160,7 @@
    "id": "17-20",
    "heading": "17-20. Noxious Matters in Streams.",
    "level": 3,
-   "offset": 453841,
+   "offset": 453817,
    "page": 120,
    "chapter": "17",
    "history_notes": 0,
@@ -7170,7 +7170,7 @@
    "id": "18-01",
    "heading": "18-01. Control of City Funds.",
    "level": 3,
-   "offset": 455076,
+   "offset": 455052,
    "page": 123,
    "chapter": "18",
    "history_notes": 1,
@@ -7180,7 +7180,7 @@
    "id": "18-02",
    "heading": "18-02. Definitions.",
    "level": 3,
-   "offset": 458586,
+   "offset": 458562,
    "page": 123,
    "chapter": "18",
    "history_notes": 1,
@@ -7190,7 +7190,7 @@
    "id": "18-03",
    "heading": "18-03. Budget Estimates.",
    "level": 3,
-   "offset": 462399,
+   "offset": 462375,
    "page": 124,
    "chapter": "18",
    "history_notes": 1,
@@ -7200,7 +7200,7 @@
    "id": "18-04",
    "heading": "18-04. Budget Development.",
    "level": 3,
-   "offset": 466662,
+   "offset": 466638,
    "page": 125,
    "chapter": "18",
    "history_notes": 1,
@@ -7210,7 +7210,7 @@
    "id": "18-05",
    "heading": "18-05. Adoption of Budget.",
    "level": 3,
-   "offset": 471736,
+   "offset": 471712,
    "page": 126,
    "chapter": "18",
    "history_notes": 1,
@@ -7220,7 +7220,7 @@
    "id": "18-06",
    "heading": "18-06. Expenditures.",
    "level": 3,
-   "offset": 476451,
+   "offset": 476427,
    "page": 127,
    "chapter": "18",
    "history_notes": 1,
@@ -7230,7 +7230,7 @@
    "id": "18-08",
    "heading": "18-08. Selection of Depository.",
    "level": 3,
-   "offset": 484918,
+   "offset": 484894,
    "page": 129,
    "chapter": "18",
    "history_notes": 1,
@@ -7240,7 +7240,7 @@
    "id": "18-10",
    "heading": "18-10. Division of Budget and Management Analysis.",
    "level": 3,
-   "offset": 485988,
+   "offset": 485964,
    "page": 130,
    "chapter": "18",
    "history_notes": 1,
@@ -7250,7 +7250,7 @@
    "id": "19-01",
    "heading": "19-01. Assessment of Property.",
    "level": 3,
-   "offset": 496388,
+   "offset": 496364,
    "page": 133,
    "chapter": "19",
    "history_notes": 1,
@@ -7260,7 +7260,7 @@
    "id": "19-03",
    "heading": "19-03. Assessment Records.",
    "level": 3,
-   "offset": 497454,
+   "offset": 497430,
    "page": 133,
    "chapter": "19",
    "history_notes": 1,
@@ -7270,7 +7270,7 @@
    "id": "19-04",
    "heading": "19-04. Records of Plats and Complaints.",
    "level": 3,
-   "offset": 498421,
+   "offset": 498397,
    "page": 133,
    "chapter": "19",
    "history_notes": 1,
@@ -7280,7 +7280,7 @@
    "id": "19-06",
    "heading": "19-06. Assessment Procedures.",
    "level": 3,
-   "offset": 499104,
+   "offset": 499080,
    "page": 134,
    "chapter": "19",
    "history_notes": 1,
@@ -7290,7 +7290,7 @@
    "id": "19-07",
    "heading": "19-07. Tax Roll.",
    "level": 3,
-   "offset": 499852,
+   "offset": 499828,
    "page": 134,
    "chapter": "19",
    "history_notes": 1,
@@ -7300,7 +7300,7 @@
    "id": "19-08",
    "heading": "19-08. Common Council to Apportion Tax Levy.",
    "level": 3,
-   "offset": 500922,
+   "offset": 500898,
    "page": 134,
    "chapter": "19",
    "history_notes": 1,
@@ -7310,7 +7310,7 @@
    "id": "19-09",
    "heading": "19-09. Comparison of Tax Rolls and Assessment.",
    "level": 3,
-   "offset": 502169,
+   "offset": 502145,
    "page": 134,
    "chapter": "19",
    "history_notes": 1,
@@ -7320,7 +7320,7 @@
    "id": "19-10",
    "heading": "19-10. Remittance of Taxes.",
    "level": 3,
-   "offset": 503481,
+   "offset": 503457,
    "page": 135,
    "chapter": "19",
    "history_notes": 1,
@@ -7330,7 +7330,7 @@
    "id": "19-11",
    "heading": "19-11. Taxes a Lien on Property.",
    "level": 3,
-   "offset": 504929,
+   "offset": 504905,
    "page": 135,
    "chapter": "19",
    "history_notes": 1,
@@ -7340,7 +7340,7 @@
    "id": "19-12",
    "heading": "19-12. Special Assessments.",
    "level": 3,
-   "offset": 506269,
+   "offset": 506245,
    "page": 135,
    "chapter": "19",
    "history_notes": 1,
@@ -7350,7 +7350,7 @@
    "id": "19-13",
    "heading": "19-13. Notice of Taxes Due.",
    "level": 3,
-   "offset": 507033,
+   "offset": 507009,
    "page": 135,
    "chapter": "19",
    "history_notes": 1,
@@ -7360,7 +7360,7 @@
    "id": "19-14",
    "heading": "19-14. Prepayment of Taxes.",
    "level": 3,
-   "offset": 507969,
+   "offset": 507945,
    "page": 136,
    "chapter": "19",
    "history_notes": 1,
@@ -7370,7 +7370,7 @@
    "id": "19-15",
    "heading": "19-15. Installment Payments.",
    "level": 3,
-   "offset": 508674,
+   "offset": 508650,
    "page": 136,
    "chapter": "19",
    "history_notes": 1,
@@ -7380,7 +7380,7 @@
    "id": "19-16",
    "heading": "19-16. Personal Property Taxes Payable in Installments.",
    "level": 3,
-   "offset": 511158,
+   "offset": 511134,
    "page": 136,
    "chapter": "19",
    "history_notes": 1,
@@ -7390,7 +7390,7 @@
    "id": "19-17",
    "heading": "19-17. Real Estate Sale by Treasurer.",
    "level": 3,
-   "offset": 512857,
+   "offset": 512833,
    "page": 137,
    "chapter": "19",
    "history_notes": 2,
@@ -7400,7 +7400,7 @@
    "id": "19-18",
    "heading": "19-18. Certificates of Sale.",
    "level": 3,
-   "offset": 514656,
+   "offset": 514632,
    "page": 137,
    "chapter": "19",
    "history_notes": 1,
@@ -7410,7 +7410,7 @@
    "id": "19-19",
    "heading": "19-19. Sale to City.",
    "level": 3,
-   "offset": 515729,
+   "offset": 515705,
    "page": 137,
    "chapter": "19",
    "history_notes": 1,
@@ -7420,7 +7420,7 @@
    "id": "19-20",
    "heading": "19-20. Redemption of Part of Parcel Sold for Taxes.",
    "level": 3,
-   "offset": 516749,
+   "offset": 516725,
    "page": 138,
    "chapter": "19",
    "history_notes": 1,
@@ -7430,7 +7430,7 @@
    "id": "19-21",
    "heading": "19-21. Sale After Injunction.",
    "level": 3,
-   "offset": 520504,
+   "offset": 520480,
    "page": 139,
    "chapter": "19",
    "history_notes": 1,
@@ -7440,7 +7440,7 @@
    "id": "19-23",
    "heading": "19-23. Redemption Period.",
    "level": 3,
-   "offset": 522120,
+   "offset": 522096,
    "page": 139,
    "chapter": "19",
    "history_notes": 1,
@@ -7450,7 +7450,7 @@
    "id": "19-24",
    "heading": "19-24. Tax Deeds.",
    "level": 3,
-   "offset": 523255,
+   "offset": 523231,
    "page": 139,
    "chapter": "19",
    "history_notes": 1,
@@ -7460,7 +7460,7 @@
    "id": "19-25",
    "heading": "19-25. Sale to City.",
    "level": 3,
-   "offset": 523727,
+   "offset": 523703,
    "page": 139,
    "chapter": "19",
    "history_notes": 1,
@@ -7470,7 +7470,7 @@
    "id": "19-26",
    "heading": "19-26. Tax Deeds to City.",
    "level": 3,
-   "offset": 524606,
+   "offset": 524582,
    "page": 140,
    "chapter": "19",
    "history_notes": 1,
@@ -7480,7 +7480,7 @@
    "id": "19-27",
    "heading": "19-27. Sale of Tax Certificates.",
    "level": 3,
-   "offset": 525440,
+   "offset": 525416,
    "page": 140,
    "chapter": "19",
    "history_notes": 1,
@@ -7490,7 +7490,7 @@
    "id": "19-28",
    "heading": "19-28. Assessment of Omitted Real Estate.",
    "level": 3,
-   "offset": 527395,
+   "offset": 527371,
    "page": 140,
    "chapter": "19",
    "history_notes": 1,
@@ -7500,7 +7500,7 @@
    "id": "19-29",
    "heading": "19-29. Duties of Treasurer.",
    "level": 3,
-   "offset": 529179,
+   "offset": 529155,
    "page": 140,
    "chapter": "19",
    "history_notes": 1,
@@ -7510,7 +7510,7 @@
    "id": "19-30",
    "heading": "19-30. Redemption from Subsequent Purchaser.",
    "level": 3,
-   "offset": 529748,
+   "offset": 529724,
    "page": 141,
    "chapter": "19",
    "history_notes": 1,
@@ -7520,7 +7520,7 @@
    "id": "19-31",
    "heading": "19-31. Taxes or Deeds not to be Set Aside Until Taxes are Paid.",
    "level": 3,
-   "offset": 530577,
+   "offset": 530553,
    "page": 141,
    "chapter": "19",
    "history_notes": 1,
@@ -7530,7 +7530,7 @@
    "id": "19-32",
    "heading": "19-32. Validity of Tax and Assessment.",
    "level": 3,
-   "offset": 531245,
+   "offset": 531221,
    "page": 141,
    "chapter": "19",
    "history_notes": 1,
@@ -7540,7 +7540,7 @@
    "id": "19-33",
    "heading": "19-33. Fees.",
    "level": 3,
-   "offset": 531710,
+   "offset": 531686,
    "page": 141,
    "chapter": "19",
    "history_notes": 1,
@@ -7550,7 +7550,7 @@
    "id": "19-34",
    "heading": "19-34. State, County and School Taxes.",
    "level": 3,
-   "offset": 533006,
+   "offset": 532982,
    "page": 141,
    "chapter": "19",
    "history_notes": 1,
@@ -7560,7 +7560,7 @@
    "id": "19-35",
    "heading": "19-35. Collection of State, County and School Taxes.",
    "level": 3,
-   "offset": 533923,
+   "offset": 533899,
    "page": 142,
    "chapter": "19",
    "history_notes": 1,
@@ -7570,7 +7570,7 @@
    "id": "19-36",
    "heading": "19-36. Collection by Districts.",
    "level": 3,
-   "offset": 534383,
+   "offset": 534359,
    "page": 142,
    "chapter": "19",
    "history_notes": 1,
@@ -7580,7 +7580,7 @@
    "id": "19-37",
    "heading": "19-37. Bound Tax Rolls.",
    "level": 3,
-   "offset": 535173,
+   "offset": 535149,
    "page": 142,
    "chapter": "19",
    "history_notes": 1,
@@ -7590,7 +7590,7 @@
    "id": "20-01",
    "heading": "20-01. Nuisances.",
    "level": 3,
-   "offset": 537407,
+   "offset": 537383,
    "page": 143,
    "chapter": "20",
    "history_notes": 1,
@@ -7600,7 +7600,7 @@
    "id": "20-02",
    "heading": "20-02. Superlighting Districts.",
    "level": 3,
-   "offset": 537995,
+   "offset": 537971,
    "page": 143,
    "chapter": "20",
    "history_notes": 0,
@@ -7610,7 +7610,7 @@
    "id": "20-04",
    "heading": "20-04. State Submerged Lands, Strip Ceded.",
    "level": 3,
-   "offset": 548327,
+   "offset": 548303,
    "page": 145,
    "chapter": "20",
    "history_notes": 3,
@@ -7620,7 +7620,7 @@
    "id": "20-045",
    "heading": "20-045. State Lands Ceded for Filling and Utilizing for Harbor Purposes.",
    "level": 3,
-   "offset": 554108,
+   "offset": 554084,
    "page": 147,
    "chapter": "20",
    "history_notes": 2,
@@ -7630,7 +7630,7 @@
    "id": "20-05",
    "heading": "20-05. Bonds for Breakwaters.",
    "level": 3,
-   "offset": 557958,
+   "offset": 557934,
    "page": 147,
    "chapter": "20",
    "history_notes": 1,
@@ -7640,7 +7640,7 @@
    "id": "20-06",
    "heading": "20-06. Lands Ceded to United States.",
    "level": 3,
-   "offset": 559057,
+   "offset": 559033,
    "page": 148,
    "chapter": "20",
    "history_notes": 1,
@@ -7650,7 +7650,7 @@
    "id": "20-065",
    "heading": "20-065. State Lands Ceded for Purpose of Utilizing in Aid of Navigation.",
    "level": 3,
-   "offset": 562089,
+   "offset": 562065,
    "page": 148,
    "chapter": "20",
    "history_notes": 0,
@@ -7660,7 +7660,7 @@
    "id": "20-07",
    "heading": "20-07. Title to Certain Submerged Lands.",
    "level": 3,
-   "offset": 562292,
+   "offset": 562268,
    "page": 148,
    "chapter": "20",
    "history_notes": 2,
@@ -7670,7 +7670,7 @@
    "id": "20-08",
    "heading": "20-08. Power to Cede Submerged Lands to County.",
    "level": 3,
-   "offset": 565246,
+   "offset": 565222,
    "page": 149,
    "chapter": "20",
    "history_notes": 1,
@@ -7680,7 +7680,7 @@
    "id": "20-09",
    "heading": "20-09. Submerged State Lands Ceded.",
    "level": 3,
-   "offset": 565886,
+   "offset": 565862,
    "page": 149,
    "chapter": "20",
    "history_notes": 1,
@@ -7690,7 +7690,7 @@
    "id": "20-10",
    "heading": "20-10. Public Parks or Grounds Exempt from Taxation.",
    "level": 3,
-   "offset": 567038,
+   "offset": 567014,
    "page": 149,
    "chapter": "20",
    "history_notes": 1,
@@ -7700,7 +7700,7 @@
    "id": "20-11",
    "heading": "20-11. Ordinances Continued in Effect; Actions not Abated.",
    "level": 3,
-   "offset": 567617,
+   "offset": 567593,
    "page": 149,
    "chapter": "20",
    "history_notes": 0,
@@ -7710,7 +7710,7 @@
    "id": "20-12",
    "heading": "20-12. Ordinances, Violation of; Judgment and Procedure.",
    "level": 3,
-   "offset": 568206,
+   "offset": 568182,
    "page": 150,
    "chapter": "20",
    "history_notes": 1,
@@ -7720,7 +7720,7 @@
    "id": "20-13",
    "heading": "20-13. Charter Not Affected by General Law Except When So Expressed.",
    "level": 3,
-   "offset": 569309,
+   "offset": 569285,
    "page": 150,
    "chapter": "20",
    "history_notes": 1,
@@ -7730,7 +7730,7 @@
    "id": "20-15",
    "heading": "20-15. General Charter Law Provisions.",
    "level": 3,
-   "offset": 569652,
+   "offset": 569628,
    "page": 150,
    "chapter": "20",
    "history_notes": 1,
@@ -7740,7 +7740,7 @@
    "id": "20-16",
    "heading": "20-16. Proceedings in Which the City is a Party.",
    "level": 3,
-   "offset": 570900,
+   "offset": 570876,
    "page": 150,
    "chapter": "20",
    "history_notes": 1,
@@ -7750,7 +7750,7 @@
    "id": "20-17",
    "heading": "20-17. City not Liable for Certain Defects in Public Street.",
    "level": 3,
-   "offset": 571232,
+   "offset": 571208,
    "page": 150,
    "chapter": "20",
    "history_notes": 2,
@@ -7760,7 +7760,7 @@
    "id": "20-18",
    "heading": "20-18. Fire Department Relief Association.",
    "level": 3,
-   "offset": 572962,
+   "offset": 572938,
    "page": 151,
    "chapter": "20",
    "history_notes": 1,
@@ -7770,7 +7770,7 @@
    "id": "20-19",
    "heading": "20-19. Police Relief Association.",
    "level": 3,
-   "offset": 575332,
+   "offset": 575308,
    "page": 151,
    "chapter": "20",
    "history_notes": 1,
@@ -7780,7 +7780,7 @@
    "id": "22-03",
    "heading": "22-03. Police Force.",
    "level": 3,
-   "offset": 576359,
+   "offset": 576335,
    "page": 153,
    "chapter": "22",
    "history_notes": 1,
@@ -7790,7 +7790,7 @@
    "id": "22-04",
    "heading": "22-04. Witness Fees.",
    "level": 3,
-   "offset": 578145,
+   "offset": 578121,
    "page": 153,
    "chapter": "22",
    "history_notes": 1,
@@ -7800,7 +7800,7 @@
    "id": "22-05",
    "heading": "22-05. Police Detail.",
    "level": 3,
-   "offset": 578818,
+   "offset": 578794,
    "page": 153,
    "chapter": "22",
    "history_notes": 1,
@@ -7810,7 +7810,7 @@
    "id": "22-06",
    "heading": "22-06. Rewards.",
    "level": 3,
-   "offset": 579103,
+   "offset": 579079,
    "page": 153,
    "chapter": "22",
    "history_notes": 1,
@@ -7820,7 +7820,7 @@
    "id": "22-07",
    "heading": "22-07. Police Powers of City Officers.",
    "level": 3,
-   "offset": 579729,
+   "offset": 579705,
    "page": 154,
    "chapter": "22",
    "history_notes": 0,
@@ -7830,7 +7830,7 @@
    "id": "22-08",
    "heading": "22-08. Police; Powers and Duties.",
    "level": 3,
-   "offset": 580303,
+   "offset": 580279,
    "page": 154,
    "chapter": "22",
    "history_notes": 1,
@@ -7840,7 +7840,7 @@
    "id": "22-09",
    "heading": "22-09. Authority Within the County.",
    "level": 3,
-   "offset": 581308,
+   "offset": 581284,
    "page": 154,
    "chapter": "22",
    "history_notes": 2,
@@ -7850,7 +7850,7 @@
    "id": "22-10",
    "heading": "22-10. Charges Against Subordinates.",
    "level": 3,
-   "offset": 583461,
+   "offset": 583437,
    "page": 154,
    "chapter": "22",
    "history_notes": 0,
@@ -7860,7 +7860,7 @@
    "id": "22-13",
    "heading": "22-13. Fire Chief; Deputies.",
    "level": 3,
-   "offset": 584090,
+   "offset": 584066,
    "page": 155,
    "chapter": "22",
    "history_notes": 1,
@@ -7870,7 +7870,7 @@
    "id": "22-14",
    "heading": "22-14. Fire Department Organization.",
    "level": 3,
-   "offset": 585846,
+   "offset": 585822,
    "page": 155,
    "chapter": "22",
    "history_notes": 1,
@@ -7880,7 +7880,7 @@
    "id": "22-15",
    "heading": "22-15. Fire Department Personnel.",
    "level": 3,
-   "offset": 586381,
+   "offset": 586357,
    "page": 155,
    "chapter": "22",
    "history_notes": 1,
@@ -7890,7 +7890,7 @@
    "id": "34-01",
    "heading": "34-01. Firefighters’ Annuity and Benefit Fund.",
    "level": 3,
-   "offset": 590062,
+   "offset": 589991,
    "page": 158,
    "chapter": "34",
    "history_notes": 27,
@@ -7900,7 +7900,7 @@
    "id": "34-02",
    "heading": "34-02. Member of Fund Becoming County Employee; Procedure.",
    "level": 3,
-   "offset": 817183,
+   "offset": 817112,
    "page": 207,
    "chapter": "34",
    "history_notes": 1,
@@ -7910,7 +7910,7 @@
    "id": "34-04",
    "heading": "34-04. Certain Payments by City Into Fund.",
    "level": 3,
-   "offset": 820439,
+   "offset": 820368,
    "page": 208,
    "chapter": "34",
    "history_notes": 0,
@@ -7920,7 +7920,7 @@
    "id": "34-05",
    "heading": "34-05. Retirement Board, Composition and Election of Members.",
    "level": 3,
-   "offset": 822555,
+   "offset": 822484,
    "page": 209,
    "chapter": "34",
    "history_notes": 0,
@@ -7930,7 +7930,7 @@
    "id": "34-06",
    "heading": "34-06. Annuity Contracts.",
    "level": 3,
-   "offset": 823544,
+   "offset": 823473,
    "page": 209,
    "chapter": "34",
    "history_notes": 1,
@@ -7940,7 +7940,7 @@
    "id": "35-01",
    "heading": "35-01. Policemen's Annuity and Benefit Fund.",
    "level": 3,
-   "offset": 830673,
+   "offset": 830570,
    "page": 212,
    "chapter": "35",
    "history_notes": 20,
@@ -7950,7 +7950,7 @@
    "id": "35-04",
    "heading": "35-04. Certain Payments by City to Fund.",
    "level": 3,
-   "offset": 1056857,
+   "offset": 1056731,
    "page": 263,
    "chapter": "35",
    "history_notes": 0,
@@ -7960,7 +7960,7 @@
    "id": "36-01",
    "heading": "36-01. Purpose.",
    "level": 3,
-   "offset": 1060128,
+   "offset": 1060002,
    "page": 265,
    "chapter": "36",
    "history_notes": 0,
@@ -7970,7 +7970,7 @@
    "id": "36-02",
    "heading": "36-02. Definitions.",
    "level": 3,
-   "offset": 1061114,
+   "offset": 1060988,
    "page": 265,
    "chapter": "36",
    "history_notes": 30,
@@ -7980,7 +7980,7 @@
    "id": "36-02.5",
    "heading": "36-02.5. Tax Code Compliance.",
    "level": 3,
-   "offset": 1088212,
+   "offset": 1088086,
    "page": 271,
    "chapter": "36",
    "history_notes": 0,
@@ -7990,17 +7990,17 @@
    "id": "36-03",
    "heading": "36-03. Membership.",
    "level": 3,
-   "offset": 1089714,
+   "offset": 1089588,
    "page": 271,
    "chapter": "36",
-   "history_notes": 3,
+   "history_notes": 4,
    "covered_by_chapter_history": false
   },
   {
    "id": "36-04",
    "heading": "36-04. Creditable Service.",
    "level": 3,
-   "offset": 1096161,
+   "offset": 1096054,
    "page": 272,
    "chapter": "36",
    "history_notes": 1,
@@ -8010,7 +8010,7 @@
    "id": "36-05",
    "heading": "36-05. Benefits.",
    "level": 3,
-   "offset": 1120782,
+   "offset": 1120675,
    "page": 277,
    "chapter": "36",
    "history_notes": 5,
@@ -8020,7 +8020,7 @@
    "id": "36-055",
    "heading": "36-055. Election of Survivorship Benefits.",
    "level": 3,
-   "offset": 1288421,
+   "offset": 1288314,
    "page": 313,
    "chapter": "36",
    "history_notes": 0,
@@ -8030,7 +8030,7 @@
    "id": "36-06",
    "heading": "36-06. Coordinated Plan.",
    "level": 3,
-   "offset": 1291039,
+   "offset": 1290932,
    "page": 313,
    "chapter": "36",
    "history_notes": 7,
@@ -8040,7 +8040,7 @@
    "id": "36-07",
    "heading": "36-07. Re-examination of Disability Beneficiaries.",
    "level": 3,
-   "offset": 1303760,
+   "offset": 1303653,
    "page": 317,
    "chapter": "36",
    "history_notes": 3,
@@ -8050,7 +8050,7 @@
    "id": "36-08",
    "heading": "36-08. Method of Financing.",
    "level": 3,
-   "offset": 1308949,
+   "offset": 1308842,
    "page": 318,
    "chapter": "36",
    "history_notes": 4,
@@ -8060,7 +8060,7 @@
    "id": "36-09",
    "heading": "36-09. Management of Funds.",
    "level": 3,
-   "offset": 1347597,
+   "offset": 1347490,
    "page": 326,
    "chapter": "36",
    "history_notes": 0,
@@ -8070,7 +8070,7 @@
    "id": "36-10",
    "heading": "36-10. Exemption from Taxation, Execution and Assignment.",
    "level": 3,
-   "offset": 1362087,
+   "offset": 1361980,
    "page": 329,
    "chapter": "36",
    "history_notes": 0,
@@ -8080,7 +8080,7 @@
    "id": "36-11",
    "heading": "36-11. Protection Against Fraud and Elimination of Errors.",
    "level": 3,
-   "offset": 1370951,
+   "offset": 1370844,
    "page": 331,
    "chapter": "36",
    "history_notes": 0,
@@ -8090,7 +8090,7 @@
    "id": "36-12",
    "heading": "36-12. Limitations on Payment of Benefit.",
    "level": 3,
-   "offset": 1371940,
+   "offset": 1371833,
    "page": 331,
    "chapter": "36",
    "history_notes": 0,
@@ -8100,7 +8100,7 @@
    "id": "36-13",
    "heading": "36-13. Contractual Benefits; Miscellaneous Provisions.",
    "level": 3,
-   "offset": 1374118,
+   "offset": 1374011,
    "page": 332,
    "chapter": "36",
    "history_notes": 0,
@@ -8110,7 +8110,7 @@
    "id": "36-14",
    "heading": "36-14. Home Rule.",
    "level": 3,
-   "offset": 1395279,
+   "offset": 1395172,
    "page": 337,
    "chapter": "36",
    "history_notes": 0,
@@ -8120,7 +8120,7 @@
    "id": "36-15",
    "heading": "36-15. Administration.",
    "level": 3,
-   "offset": 1397807,
+   "offset": 1397700,
    "page": 337,
    "chapter": "36",
    "history_notes": 7,
@@ -9238,931 +9238,936 @@
   },
   {
    "chapter": "16",
-   "offset": 436693,
+   "offset": 436669,
    "page": 115,
    "kind": "table",
    "table": "history-ch16"
   },
   {
    "chapter": "17",
-   "offset": 454265,
+   "offset": 454241,
    "page": 121,
    "kind": "table",
    "table": "history-ch17"
   },
   {
    "section": "18-01",
-   "offset": 458331,
+   "offset": 458307,
    "page": 123
   },
   {
    "section": "18-02",
-   "offset": 462066,
+   "offset": 462042,
    "page": 124
   },
   {
    "section": "18-03",
-   "offset": 465532,
+   "offset": 465508,
    "page": 125
   },
   {
    "section": "18-04",
-   "offset": 471144,
+   "offset": 471120,
    "page": 126
   },
   {
    "section": "18-05",
-   "offset": 476040,
+   "offset": 476016,
    "page": 127
   },
   {
    "section": "18-06",
-   "offset": 484662,
+   "offset": 484638,
    "page": 129
   },
   {
    "section": "18-08",
-   "offset": 485826,
+   "offset": 485802,
    "page": 129
   },
   {
    "section": "18-10",
-   "offset": 492841,
+   "offset": 492817,
    "page": 131
   },
   {
    "section": "19-01",
-   "offset": 497397,
+   "offset": 497373,
    "page": 133
   },
   {
    "section": "19-03",
-   "offset": 498323,
+   "offset": 498299,
    "page": 133
   },
   {
    "section": "19-04",
-   "offset": 499006,
+   "offset": 498982,
    "page": 134
   },
   {
    "section": "19-06",
-   "offset": 499806,
+   "offset": 499782,
    "page": 134
   },
   {
    "section": "19-07",
-   "offset": 500824,
+   "offset": 500800,
    "page": 134
   },
   {
    "section": "19-08",
-   "offset": 502072,
+   "offset": 502048,
    "page": 134
   },
   {
    "section": "19-09",
-   "offset": 503383,
+   "offset": 503359,
    "page": 135
   },
   {
    "section": "19-10",
-   "offset": 504833,
+   "offset": 504809,
    "page": 135
   },
   {
    "section": "19-11",
-   "offset": 506032,
+   "offset": 506008,
    "page": 135
   },
   {
    "section": "19-12",
-   "offset": 506917,
+   "offset": 506893,
    "page": 135
   },
   {
    "section": "19-13",
-   "offset": 507873,
+   "offset": 507849,
    "page": 135
   },
   {
    "section": "19-14",
-   "offset": 508579,
+   "offset": 508555,
    "page": 136
   },
   {
    "section": "19-15",
-   "offset": 510745,
+   "offset": 510721,
    "page": 136
   },
   {
    "section": "19-16",
-   "offset": 512682,
+   "offset": 512658,
    "page": 136
   },
   {
    "section": "19-17",
-   "offset": 513995,
+   "offset": 513971,
    "page": 137
   },
   {
    "section": "19-17",
-   "offset": 514598,
+   "offset": 514574,
    "page": 137
   },
   {
    "section": "19-18",
-   "offset": 515639,
+   "offset": 515615,
    "page": 137
   },
   {
    "section": "19-19",
-   "offset": 516659,
+   "offset": 516635,
    "page": 137
   },
   {
    "section": "19-20",
-   "offset": 520238,
+   "offset": 520214,
    "page": 139
   },
   {
    "section": "19-21",
-   "offset": 522029,
+   "offset": 522005,
    "page": 139
   },
   {
    "section": "19-23",
-   "offset": 523163,
+   "offset": 523139,
    "page": 139
   },
   {
    "section": "19-24",
-   "offset": 523669,
+   "offset": 523645,
    "page": 139
   },
   {
    "section": "19-25",
-   "offset": 524548,
+   "offset": 524524,
    "page": 139
   },
   {
    "section": "19-26",
-   "offset": 525349,
+   "offset": 525325,
    "page": 140
   },
   {
    "section": "19-27",
-   "offset": 527300,
+   "offset": 527276,
    "page": 140
   },
   {
    "section": "19-28",
-   "offset": 529085,
+   "offset": 529061,
    "page": 140
   },
   {
    "section": "19-29",
-   "offset": 529690,
+   "offset": 529666,
    "page": 140
   },
   {
    "section": "19-30",
-   "offset": 530519,
+   "offset": 530495,
    "page": 141
   },
   {
    "section": "19-31",
-   "offset": 531187,
+   "offset": 531163,
    "page": 141
   },
   {
    "section": "19-32",
-   "offset": 531661,
+   "offset": 531637,
    "page": 141
   },
   {
    "section": "19-33",
-   "offset": 532948,
+   "offset": 532924,
    "page": 141
   },
   {
    "section": "19-34",
-   "offset": 533825,
+   "offset": 533801,
    "page": 141
   },
   {
    "section": "19-35",
-   "offset": 534325,
+   "offset": 534301,
    "page": 142
   },
   {
    "section": "19-36",
-   "offset": 535127,
+   "offset": 535103,
    "page": 142
   },
   {
    "section": "19-37",
-   "offset": 536241,
+   "offset": 536217,
    "page": 142
   },
   {
    "section": "20-01",
-   "offset": 537862,
+   "offset": 537838,
    "page": 143
   },
   {
    "section": "20-04",
-   "offset": 551059,
+   "offset": 551035,
    "page": 145
   },
   {
    "section": "20-04",
-   "offset": 552373,
+   "offset": 552349,
    "page": 146
   },
   {
    "section": "20-04",
-   "offset": 554062,
+   "offset": 554038,
    "page": 146
   },
   {
    "section": "20-045",
-   "offset": 556227,
+   "offset": 556203,
    "page": 147
   },
   {
    "section": "20-045",
-   "offset": 557911,
+   "offset": 557887,
    "page": 147
   },
   {
    "section": "20-05",
-   "offset": 559011,
+   "offset": 558987,
    "page": 147
   },
   {
    "section": "20-06",
-   "offset": 562018,
+   "offset": 561994,
    "page": 148
   },
   {
    "section": "20-07",
-   "offset": 564264,
+   "offset": 564240,
    "page": 148
   },
   {
    "section": "20-07",
-   "offset": 565200,
+   "offset": 565176,
    "page": 149
   },
   {
    "section": "20-08",
-   "offset": 565840,
+   "offset": 565816,
    "page": 149
   },
   {
    "section": "20-09",
-   "offset": 566968,
+   "offset": 566944,
    "page": 149
   },
   {
    "section": "20-10",
-   "offset": 567572,
+   "offset": 567548,
    "page": 149
   },
   {
    "section": "20-12",
-   "offset": 569263,
+   "offset": 569239,
    "page": 150
   },
   {
    "section": "20-13",
-   "offset": 569594,
+   "offset": 569570,
    "page": 150
   },
   {
    "section": "20-15",
-   "offset": 570857,
+   "offset": 570833,
    "page": 150
   },
   {
    "section": "20-16",
-   "offset": 571175,
+   "offset": 571151,
    "page": 150
   },
   {
    "section": "20-17",
-   "offset": 572017,
+   "offset": 571993,
    "page": 150
   },
   {
    "section": "20-17",
-   "offset": 572915,
+   "offset": 572891,
    "page": 150
   },
   {
    "section": "20-18",
-   "offset": 575047,
+   "offset": 575023,
    "page": 151
   },
   {
    "section": "20-19",
-   "offset": 575481,
+   "offset": 575457,
    "page": 151
   },
   {
    "section": "22-03",
-   "offset": 578088,
+   "offset": 578064,
    "page": 153
   },
   {
    "section": "22-04",
-   "offset": 578762,
+   "offset": 578738,
    "page": 153
   },
   {
    "section": "22-05",
-   "offset": 579046,
+   "offset": 579022,
    "page": 153
   },
   {
    "section": "22-06",
-   "offset": 579673,
+   "offset": 579649,
    "page": 153
   },
   {
    "section": "22-08",
-   "offset": 581250,
+   "offset": 581226,
    "page": 154
   },
   {
    "section": "22-09",
-   "offset": 582459,
+   "offset": 582435,
    "page": 154
   },
   {
    "section": "22-09",
-   "offset": 583365,
+   "offset": 583341,
    "page": 154
   },
   {
    "section": "22-13",
-   "offset": 585695,
+   "offset": 585671,
    "page": 155
   },
   {
    "section": "22-14",
-   "offset": 586237,
+   "offset": 586213,
    "page": 155
   },
   {
    "section": "22-15",
-   "offset": 587085,
+   "offset": 587061,
    "page": 155
   },
   {
    "section": "34-01",
-   "offset": 617137,
+   "offset": 617066,
    "page": 164
   },
   {
    "section": "34-01",
-   "offset": 617538,
+   "offset": 617467,
    "page": 164
   },
   {
    "section": "34-01",
-   "offset": 618744,
+   "offset": 618673,
    "page": 164
   },
   {
    "section": "34-01",
-   "offset": 619358,
+   "offset": 619287,
    "page": 164
   },
   {
    "section": "34-01",
-   "offset": 621649,
+   "offset": 621578,
    "page": 165
   },
   {
    "section": "34-01",
-   "offset": 623195,
+   "offset": 623124,
    "page": 165
   },
   {
    "section": "34-01",
-   "offset": 631153,
+   "offset": 631082,
    "page": 167
   },
   {
    "section": "34-01",
-   "offset": 634693,
+   "offset": 634622,
    "page": 167
   },
   {
    "section": "34-01",
-   "offset": 641930,
+   "offset": 641859,
    "page": 169
   },
   {
    "section": "34-01",
-   "offset": 718586,
+   "offset": 718515,
    "page": 186
   },
   {
    "section": "34-01",
-   "offset": 733334,
+   "offset": 733263,
    "page": 189
   },
   {
    "section": "34-01",
-   "offset": 750767,
+   "offset": 750696,
    "page": 193
   },
   {
    "section": "34-01",
-   "offset": 760167,
+   "offset": 760096,
    "page": 195
   },
   {
    "section": "34-01",
-   "offset": 776628,
+   "offset": 776557,
    "page": 198
   },
   {
    "section": "34-01",
-   "offset": 778633,
+   "offset": 778562,
    "page": 199
   },
   {
    "section": "34-01",
-   "offset": 783626,
+   "offset": 783555,
    "page": 200
   },
   {
    "section": "34-01",
-   "offset": 793288,
+   "offset": 793217,
    "page": 202
   },
   {
    "section": "34-01",
-   "offset": 798716,
+   "offset": 798645,
    "page": 203
   },
   {
    "section": "34-01",
-   "offset": 806619,
+   "offset": 806548,
    "page": 205
   },
   {
    "section": "34-01",
-   "offset": 807323,
+   "offset": 807252,
    "page": 205
   },
   {
    "section": "34-01",
-   "offset": 808440,
+   "offset": 808369,
    "page": 205
   },
   {
    "section": "34-01",
-   "offset": 808851,
+   "offset": 808780,
    "page": 206
   },
   {
    "section": "34-01",
-   "offset": 809735,
+   "offset": 809664,
    "page": 206
   },
   {
    "section": "34-01",
-   "offset": 810212,
+   "offset": 810141,
    "page": 206
   },
   {
    "section": "34-01",
-   "offset": 815728,
+   "offset": 815657,
    "page": 206
   },
   {
    "section": "34-01",
-   "offset": 816186,
+   "offset": 816115,
    "page": 207
   },
   {
    "section": "34-01",
-   "offset": 817104,
+   "offset": 817033,
    "page": 207
   },
   {
    "section": "34-02",
-   "offset": 820393,
+   "offset": 820322,
    "page": 207
   },
   {
    "section": "34-06",
-   "offset": 827772,
+   "offset": 827701,
    "page": 210
   },
   {
    "section": "35-01",
-   "offset": 841704,
+   "offset": 841601,
    "page": 214
   },
   {
    "section": "35-01",
-   "offset": 850293,
+   "offset": 850190,
    "page": 216
   },
   {
    "section": "35-01",
-   "offset": 856355,
+   "offset": 856252,
    "page": 217
   },
   {
    "section": "35-01",
-   "offset": 865572,
+   "offset": 865469,
    "page": 219
   },
   {
    "section": "35-01",
-   "offset": 867585,
+   "offset": 867482,
    "page": 219
   },
   {
    "section": "35-01",
-   "offset": 870174,
+   "offset": 870071,
    "page": 220
   },
   {
    "section": "35-01",
-   "offset": 871697,
+   "offset": 871594,
    "page": 220
   },
   {
    "section": "35-01",
-   "offset": 879489,
+   "offset": 879386,
    "page": 222
   },
   {
    "section": "35-01",
-   "offset": 883023,
+   "offset": 882897,
    "page": 225
   },
   {
    "section": "35-01",
-   "offset": 889944,
+   "offset": 889818,
    "page": 226
   },
   {
    "section": "35-01",
-   "offset": 975065,
+   "offset": 974939,
    "page": 245
   },
   {
    "section": "35-01",
-   "offset": 990393,
+   "offset": 990267,
    "page": 248
   },
   {
    "section": "35-01",
-   "offset": 993506,
+   "offset": 993380,
    "page": 249
   },
   {
    "section": "35-01",
-   "offset": 999726,
+   "offset": 999600,
    "page": 250
   },
   {
    "section": "35-01",
-   "offset": 1016104,
+   "offset": 1015978,
    "page": 253
   },
   {
    "section": "35-01",
-   "offset": 1018120,
+   "offset": 1017994,
    "page": 254
   },
   {
    "section": "35-01",
-   "offset": 1023183,
+   "offset": 1023057,
    "page": 255
   },
   {
    "section": "35-01",
-   "offset": 1033530,
+   "offset": 1033404,
    "page": 257
   },
   {
    "section": "35-01",
-   "offset": 1045547,
+   "offset": 1045421,
    "page": 260
   },
   {
    "section": "35-01",
-   "offset": 1056811,
+   "offset": 1056685,
    "page": 262
   },
   {
    "section": "36-02",
-   "offset": 1061662,
+   "offset": 1061536,
    "page": 265
   },
   {
    "section": "36-02",
-   "offset": 1062393,
+   "offset": 1062267,
    "page": 265
   },
   {
    "section": "36-02",
-   "offset": 1062682,
+   "offset": 1062556,
    "page": 265
   },
   {
    "section": "36-02",
-   "offset": 1062865,
+   "offset": 1062739,
    "page": 265
   },
   {
    "section": "36-02",
-   "offset": 1063089,
+   "offset": 1062963,
    "page": 265
   },
   {
    "section": "36-02",
-   "offset": 1063344,
+   "offset": 1063218,
    "page": 265
   },
   {
    "section": "36-02",
-   "offset": 1063765,
+   "offset": 1063639,
    "page": 266
   },
   {
    "section": "36-02",
-   "offset": 1063959,
+   "offset": 1063833,
    "page": 266
   },
   {
    "section": "36-02",
-   "offset": 1064140,
+   "offset": 1064014,
    "page": 266
   },
   {
    "section": "36-02",
-   "offset": 1064279,
+   "offset": 1064153,
    "page": 266
   },
   {
    "section": "36-02",
-   "offset": 1065323,
+   "offset": 1065197,
    "page": 266
   },
   {
    "section": "36-02",
-   "offset": 1065651,
+   "offset": 1065525,
    "page": 266
   },
   {
    "section": "36-02",
-   "offset": 1065798,
+   "offset": 1065672,
    "page": 266
   },
   {
    "section": "36-02",
-   "offset": 1066035,
+   "offset": 1065909,
    "page": 266
   },
   {
    "section": "36-02",
-   "offset": 1066271,
+   "offset": 1066145,
    "page": 266
   },
   {
    "section": "36-02",
-   "offset": 1066451,
+   "offset": 1066325,
    "page": 266
   },
   {
    "section": "36-02",
-   "offset": 1066678,
+   "offset": 1066552,
    "page": 266
   },
   {
    "section": "36-02",
-   "offset": 1078153,
+   "offset": 1078027,
    "page": 268
   },
   {
    "section": "36-02",
-   "offset": 1078509,
+   "offset": 1078383,
    "page": 269
   },
   {
    "section": "36-02",
-   "offset": 1079361,
+   "offset": 1079235,
    "page": 269
   },
   {
    "section": "36-02",
-   "offset": 1080170,
+   "offset": 1080044,
    "page": 269
   },
   {
    "section": "36-02",
-   "offset": 1080656,
+   "offset": 1080530,
    "page": 269
   },
   {
    "section": "36-02",
-   "offset": 1081865,
+   "offset": 1081739,
    "page": 269
   },
   {
    "section": "36-02",
-   "offset": 1083572,
+   "offset": 1083446,
    "page": 269
   },
   {
    "section": "36-02",
-   "offset": 1084310,
+   "offset": 1084184,
    "page": 270
   },
   {
    "section": "36-02",
-   "offset": 1084771,
+   "offset": 1084645,
    "page": 270
   },
   {
    "section": "36-02",
-   "offset": 1085528,
+   "offset": 1085402,
    "page": 270
   },
   {
    "section": "36-02",
-   "offset": 1086377,
+   "offset": 1086251,
    "page": 270
   },
   {
    "section": "36-02",
-   "offset": 1086516,
+   "offset": 1086390,
    "page": 270
   },
   {
    "section": "36-02",
-   "offset": 1088002,
+   "offset": 1087876,
    "page": 271
   },
   {
    "section": "36-03",
-   "offset": 1093043,
+   "offset": 1091176,
+   "page": 271
+  },
+  {
+   "section": "36-03",
+   "offset": 1092936,
    "page": 272
   },
   {
    "section": "36-03",
-   "offset": 1094522,
+   "offset": 1094415,
    "page": 272
   },
   {
    "section": "36-03",
-   "offset": 1096078,
+   "offset": 1095971,
    "page": 272
   },
   {
    "section": "36-04",
-   "offset": 1115051,
+   "offset": 1114944,
    "page": 276
   },
   {
    "section": "36-05",
-   "offset": 1125465,
+   "offset": 1125358,
    "page": 278
   },
   {
    "section": "36-05",
-   "offset": 1270647,
+   "offset": 1270540,
    "page": 308
   },
   {
    "section": "36-05",
-   "offset": 1273408,
+   "offset": 1273301,
    "page": 309
   },
   {
    "section": "36-05",
-   "offset": 1286293,
+   "offset": 1286186,
    "page": 312
   },
   {
    "section": "36-05",
-   "offset": 1288337,
+   "offset": 1288230,
    "page": 313
   },
   {
    "section": "36-06",
-   "offset": 1291430,
+   "offset": 1291323,
    "page": 313
   },
   {
    "section": "36-06",
-   "offset": 1292068,
+   "offset": 1291961,
    "page": 313
   },
   {
    "section": "36-06",
-   "offset": 1294134,
+   "offset": 1294027,
    "page": 314
   },
   {
    "section": "36-06",
-   "offset": 1296524,
+   "offset": 1296417,
    "page": 315
   },
   {
    "section": "36-06",
-   "offset": 1296944,
+   "offset": 1296837,
    "page": 315
   },
   {
    "section": "36-06",
-   "offset": 1299520,
+   "offset": 1299413,
    "page": 315
   },
   {
    "section": "36-06",
-   "offset": 1303681,
+   "offset": 1303574,
    "page": 317
   },
   {
    "section": "36-07",
-   "offset": 1304995,
+   "offset": 1304888,
    "page": 317
   },
   {
    "section": "36-07",
-   "offset": 1306277,
+   "offset": 1306170,
    "page": 318
   },
   {
    "section": "36-07",
-   "offset": 1308550,
+   "offset": 1308443,
    "page": 318
   },
   {
    "section": "36-08",
-   "offset": 1315882,
+   "offset": 1315775,
    "page": 320
   },
   {
    "section": "36-08",
-   "offset": 1316965,
+   "offset": 1316858,
    "page": 320
   },
   {
    "section": "36-08",
-   "offset": 1344256,
+   "offset": 1344149,
    "page": 326
   },
   {
    "section": "36-08",
-   "offset": 1347453,
+   "offset": 1347346,
    "page": 326
   },
   {
    "section": "36-15",
-   "offset": 1405123,
+   "offset": 1405016,
    "page": 339
   },
   {
    "section": "36-15",
-   "offset": 1406600,
+   "offset": 1406493,
    "page": 339
   },
   {
    "section": "36-15",
-   "offset": 1407833,
+   "offset": 1407726,
    "page": 339
   },
   {
    "section": "36-15",
-   "offset": 1411577,
+   "offset": 1411470,
    "page": 340
   },
   {
    "section": "36-15",
-   "offset": 1413203,
+   "offset": 1413096,
    "page": 340
   },
   {
    "section": "36-15",
-   "offset": 1418150,
+   "offset": 1418043,
    "page": 341
   },
   {
    "section": "36-15",
-   "offset": 1418494,
+   "offset": 1418387,
    "page": 341
   }
  ],
@@ -10677,7 +10682,7 @@
     115,
     116
    ],
-   "offset": 436693,
+   "offset": 436669,
    "method": "deterministic",
    "fidelity": "pass",
    "fidelity_detail": "all tokens match the text layer",
@@ -10700,7 +10705,7 @@
    "pages": [
     117
    ],
-   "offset": 440933,
+   "offset": 440909,
    "method": "deterministic",
    "fidelity": "pass",
    "fidelity_detail": "all tokens match the text layer",
@@ -10726,7 +10731,7 @@
    "pages": [
     121
    ],
-   "offset": 454265,
+   "offset": 454241,
    "method": "deterministic",
    "fidelity": "pass",
    "fidelity_detail": "all tokens match the text layer",
@@ -10749,7 +10754,7 @@
    "pages": [
     123
    ],
-   "offset": 454754,
+   "offset": 454730,
    "method": "deterministic",
    "fidelity": "pass",
    "fidelity_detail": "all tokens match the text layer",
@@ -10772,7 +10777,7 @@
    "pages": [
     133
    ],
-   "offset": 495055,
+   "offset": 495031,
    "method": "deterministic",
    "fidelity": "pass",
    "fidelity_detail": "all tokens match the text layer",
@@ -10795,7 +10800,7 @@
    "pages": [
     143
    ],
-   "offset": 536379,
+   "offset": 536355,
    "method": "deterministic",
    "fidelity": "pass",
    "fidelity_detail": "all tokens match the text layer",
@@ -10818,7 +10823,7 @@
    "pages": [
     153
    ],
-   "offset": 575932,
+   "offset": 575908,
    "method": "deterministic",
    "fidelity": "pass",
    "fidelity_detail": "all tokens match the text layer",
@@ -10842,7 +10847,7 @@
     157,
     158
    ],
-   "offset": 587232,
+   "offset": 587161,
    "method": "deterministic",
    "fidelity": "pass",
    "fidelity_detail": "all tokens match the text layer",
@@ -10866,7 +10871,7 @@
     211,
     212
    ],
-   "offset": 828093,
+   "offset": 827990,
    "method": "deterministic",
    "fidelity": "pass",
    "fidelity_detail": "all tokens match the text layer",
@@ -10889,7 +10894,7 @@
    "pages": [
     265
    ],
-   "offset": 1059444,
+   "offset": 1059318,
    "method": "deterministic",
    "fidelity": "pass",
    "fidelity_detail": "all tokens match the text layer",
@@ -10915,7 +10920,7 @@
    "pages": [
     116
    ],
-   "offset": 436693,
+   "offset": 436669,
    "method": "deterministic",
    "fidelity": "fail",
    "fidelity_detail": "tokens not in text layer: Action, CHAPTER, Effective, File, HISTORY, LEGISLATIVE, Passed, Section",
@@ -10932,7 +10937,7 @@
   "hyphen_kept": 30,
   "hyphen_uncertain": 13,
   "dot_leaders_collapsed": 32,
-  "output_chars": 1418571
+  "output_chars": 1418464
  },
  "removed_running_text": {
   "footer:-#- #/#/#": 150,
@@ -11036,6 +11041,7 @@
   "header:#-#-# Purchasing": 1,
   "header:Purchasing #-#-#": 1,
   "header:#-# Purchasing": 1,
+  "header:Purchasing #—(HISTORY)": 1,
   "header:#--(HISTORY) Purchasing": 1,
   "header:Commissioner of Health #-#": 1,
   "header:Commissioner Of Health #-#": 1,
@@ -11051,6 +11057,7 @@
   "header:#-# Police And Fire Departments": 1,
   "header:#-- Police And Fire Departments": 1,
   "placeholder:[Pages 138 to 140 are blank]": 1,
+  "header:Firefighters’ Annuity And Benefit Fund (Table)": 1,
   "header:#-#-#-b Firefighters’ Annuity And Benefit Fund": 1,
   "header:#-#-#-f Firefighters’ Annuity And Benefit Fund": 1,
   "header:#-#-#-c Firefighters’ Annuity And Benefit Fund": 1,
@@ -11065,8 +11072,10 @@
   "footer:#/#/# -#j-": 1,
   "footer:-#k- #/#/#": 1,
   "footer:#/#/# -#L-": 1,
+  "header:Policemen's Annuity #- (Table)": 1,
   "header:#-# Policemen's Annuity": 1,
   "header:Policemen's Annuity #--": 1,
+  "header:#—Policemen’s Annuity": 1,
   "header:Policemen's Annuity #-#-#-e": 1,
   "header:#-#-#-b Policemen's Annuity": 1,
   "header:Policemen's Annuity #-#-#.#": 1,
@@ -11104,9 +11113,9 @@
  "checks": {
   "completeness": {
    "text_layer_alnum_chars": 1126825,
-   "removed_running_text_chars": 12881,
-   "expected_chars": 1113944,
-   "output_chars": 1113944,
+   "removed_running_text_chars": 12981,
+   "expected_chars": 1113844,
+   "output_chars": 1113844,
    "lost_chars": 0,
    "extra_chars": 0,
    "lost_sample": {},
@@ -11204,10 +11213,6 @@
   ]
  },
  "warnings": [
-  "p115: text in header zone kept (no pattern match): 'Purchasing 16—(HISTORY)'",
-  "p157: text in header zone kept (no pattern match): 'Firefighters’ Annuity And Benefit Fund (Table)'",
-  "p211: text in header zone kept (no pattern match): \"Policemen's Annuity 35- (Table)\"",
-  "p224: text in header zone kept (no pattern match): '35—Policemen’s Annuity'",
   "p25: history note before 'CHAPTER 4: COMMON COUNCIL' has unbalanced parentheses",
   "p52: history line under s. 7-065 names 9-02-2",
   "p52: history line under s. 7-065 names 9-02-2",
@@ -11703,7 +11708,7 @@
   "coverage_threshold": 0.98,
   "removed_counts": {
    "footer": 343,
-   "header": 349,
+   "header": 353,
    "placeholder": 7
   },
   "suspicious_removals": 0

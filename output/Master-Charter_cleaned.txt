@@ -10,20 +10,19 @@ Mayor Cavalier Johnson
 5. Lamont Westmoreland 6. Milele A. Coggs
 7. DiAndre Jackson
 8. JoCasta Zamarripa
-City Attorney Evan Goyke
-Branch 1 Valarie Hill
 CITY OFFICIALS
 2024 to 2028
 Council President Jose G. Perez
 The Common Council
 (By Aldermanic District)
 9. Larresa Taylor
-10. Sharlen P. Moore 11. Peter Burgelis
+10. Sharlen P. Moore
+11. Peter Burgelis
 12. Jose G. Perez
 13. Scott Spiker
-14. Marina Dimitrijevic 15. Russell W. Stamper, II
-City Clerk: Jim Owczarski
-Deputy: Dana Zelazny
+14. Marina Dimitrijevic 15. Russell W. Stamper, II City Clerk: Jim Owczarski Deputy: Dana Zelazny
+City Attorney Evan Goyke
+Branch 1 Valarie Hill
 City Comptroller Bill Christianson
 City Treasurer
 Spencer Coggs
@@ -1028,7 +1027,7 @@ cr = created rc = repealed and recreated rp = repealed
 | 6-21 | cr | 55-960 | 7/26/55 | 10/4/55 |
 [/TABLE]
 
-6-21-2 am 100324 7/27/2010 10/12/2010 6-22 am 75-1310 10/21/75 1/6/76 6-23 cr 55-960 7/26/55 10/4/55 6-23-1 am 100324 7/27/2010 10/12/2010 6-23-2 am 100324 7/27/2010 10/12/2010 6-27 am 100324 7/27/2010 10/12/2010 6-29 am 100324 7/27/2010 10/12/2010 6-33-1 am 100324 7/27/2010 10/12/2010 6-37 am 100324 7/27/2010 10/12/2010 6-41 am 100324 7/27/2010 10/12/2010 6-43 am 100324 7/27/2010 10/12/2010
+6-21-2 am 100324 6-22 am 75-1310 6-23 cr 55-960 6-23-1 am 100324 6-23-2 am 100324 6-27 am 100324 6-29 am 100324 6-33-1 am 100324 6-37 am 100324 6-41 am 100324 6-43 am 100324 7/27/2010 10/12/2010 10/21/75 1/6/76 7/26/55 10/4/55 7/27/2010 10/12/2010 7/27/2010 10/12/2010 7/27/2010 10/12/2010 7/27/2010 10/12/2010 7/27/2010 10/12/2010 7/27/2010 10/12/2010 7/27/2010 10/12/2010 7/27/2010 10/12/2010
 
 # CHAPTER 7: COMMISSIONER OF PUBLIC WORKS
 
@@ -2215,7 +2214,6 @@ b. The purchasing director shall, unless contrary to federal, state or local law
 ### 16-07. Other Purchasing Authority.
 1. COMMISSIONER OF PUBLIC WORKS. The commissioner of public works shall have full power and authority over contracts for public works as provided in ch. 7, including those contracts where materials, supplies or equipment are furnished by the contractor as part of the contract.
 2. COMMISSIONER OF NEIGHBORHOOD SERVICES. The commissioner of neighborhood services shall have full power and authority to provided and contract for the demolition of any building or structure or part thereof being razed pursuant to the Wisconsin statutes, or for the abatement of nuisances in accordance with applicable city code provisions as provided in chs. 7 and 8.
-Purchasing 16—(HISTORY)
 
 [TABLE history-ch16: LEGISLATIVE HISTORY CHAPTER 16]
 Abbreviations:
@@ -3068,7 +3066,6 @@ The common council shall have power to purchase fire engines and other fire appa
 ### 22-15. Fire Department Personnel.
 In addition to the officers and men now authorized to be employed in the fire department of the city of Milwaukee, including the assistant superintendent of fire-alarm telegraph, the superintendent of machinery and apparatus and the secretary now appointed and employed under ordinances of said city; and which several officers last named are hereby constituted and confirmed as officers of the department; there may also be appointed hereafter by the chief, with the approval of the board of fire and police commissioners, as provided by law, a third assistant engineer, a chief operator of fire-alarm telegraph and two assistant operators of fire-alarm telegraph.
 [HISTORY s. 22-15] (S. 1, Ch. 336, L. 1887.)
-Firefighters’ Annuity And Benefit Fund (Table)
 
 # CHAPTER 34: FIREFIGHTERS’ ANNUITY AND BENEFIT FUND
 
@@ -3475,7 +3472,6 @@ Notwithstanding any other provisions of ch. 423 of the laws of 1923, as amended,
 [HISTORY s. 34-06] (HISTORY: 34-06 cr. Ch. Ord. 524, File #83-332, July 12, 1983.
 [HISTORY s. 34-06] 34-06 rc. Ch. Ord. 540, File #84-512, July 27, 1984.
 [HISTORY s. 34-06] 34-06-1 am. File #871526, Jan. 26, 1988; eff. April 12, 1988.)
-Policemen's Annuity 35- (Table)
 
 # CHAPTER 35: POLICEMEN'S ANNUITY AND BENEFIT FUND
 
@@ -3598,7 +3594,7 @@ c. Each deduction from the salary of any present employe for age and service ann
 a. As soon as possible, the retirement board shall ascertain the amounts which have been deducted from the salary of each present employe and applied to any policemen's pension fund, or any firemen's pension fund, or any public-school teacher's annuity and retirement fund, each and all of them in operation, by authority of law, in such city at the time when this section shall have come into effect in such city, and also all other amounts paid into such fund according to law by any such present employe before the first day in the month of January of the first year after the year in which this section shall come into effect in such city. Each such present employe shall be credited in his account in the annuity and benefit fund herein provided for with an amount equal to the aggregate of all such amounts deducted from his salary and otherwise paid by him, with interest on such amounts at the rate of four percent per annum from the dates when such amounts shall have been deducted, or paid, to the first day in the month of January of the first year after the year in which this section shall come into effect in such city.
 b. As soon as possible, the retirement board shall ascertain the term of service rendered prior to the first day in the month of January of the first year after the year in which this section shall come into effect in such city, by each present employe, and each such present employe shall be credited in his account with an amount equal to nine percent of his annual salary as it shall be on the first day in the month of January of the first year after the year in which this section shall come into effect in such city, for a period of time equal to that of such service rendered before the first day in the month of January of the first year after the year in which this section shall come into effect in such city, with interest thereon at the rate of four per cent per annum to the first day in the month of January of the first year after the year in which this section shall come into effect in such city, upon the assumption that one-twelfth of nine percent of such annual salary was due at the end of each month of such service.
 c. Each amount to the credit of any present employe for prior service annuity purposes under the foregoing provisions of this subsection shall be improved to the credit of such present employe by interest at the rate of four percent per annum during the time thereafter that such present employe shall be in the service until the age and service annuity and the prior service annuity of such employe shall be fixed as stated in subsection 28 of this section. (S. 1, Sub. 20, Intro., a, b and c, Ch. 589. L. 1921.)
-[Pages 195 and 196 blank] 35—Policemen’s Annuity
+[Pages 195 and 196 blank]
 21. WIDOW'S ANNUITY, FUTURE AND PRESENT EMPLOYES. Annuity to be known as "Widow's Annuity" shall be provided for widows of future entrants and of present employes. Subject to the provisions of subsections 41 and 61, any such annuity shall be a life annuity, and payments thereof shall be made throughout the life of the annuitant from and after the date when the event upon which payment of such annuity shall depend shall occur. Any such annuity shall be computed and paid in accordance with the provisions relating to "Annuity" in subsection 13.
 [HISTORY s. 35-01] (S. 9, Ch. 439, L. 1947.)
 22. WIDOW'S ANNUITY, FUTURE ENTRANTS. To provide widow's annuities for widows of future entrants, contributions to the annuity and benefit fund herein provided for shall be made by each male future entrant and by the city as follows:
@@ -4017,7 +4013,8 @@ a. Any employee who is entitled to and who elected membership at the time of the
 b. Any person who becomes an employee after January 1, 1938, and who is eligible under the provisions of this act and who shall satisfy the following conditions:
 b-1. Who is a full time employee; or b-2. Who is a part-time employee who is eligible for membership under rules and regulations adopted by the board; or
 b-3. Elected officials who have evidenced their intention to join the system.
-[NOTE: Notwithstanding the provisions of subd. 1, any employee of the city or a city agency as defined in s. 36-02, who became eligible for membership in the employes' retirement system as a result of part-time employment in calendar years prior to 1988, but was not enrolled as a member of the employes' retirement system during such years may file a written election not to become a member of the employes' retirement system within 60 days after February 8, 1990. Such election shall be on a form approved by the annuity and pension board and shall constitute a waiver of all present and prospective benefits which would otherwise inure to the employee by virtue of his or her membership in the employes' retirement system. If such employee becomes a member by virtue of service from and after January 1, 1988, such employee shall not be given prior service credit or service as an employee prior to January 1, 1988. (File #881377, Nov. 17, 1989; eff. Feb. 8, 1990.)
+[NOTE: Notwithstanding the provisions of subd. 1, any employee of the city or a city agency as defined in s. 36-02, who became eligible for membership in the employes' retirement system as a result of part-time employment in calendar years prior to 1988, but was not enrolled as a member of the employes' retirement system during such years may file a written election not to become a member of the employes' retirement system within 60 days after February 8, 1990. Such election shall be on a form approved by the annuity and pension board and shall constitute a waiver of all present and prospective benefits which would otherwise inure to the employee by virtue of his or her membership in the employes' retirement system. If such employee becomes a member by virtue of service from and after January 1, 1988, such employee shall not be given prior service credit or service as an employee prior to January 1, 1988.
+[HISTORY s. 36-03] (File #881377, Nov. 17, 1989; eff. Feb. 8, 1990.)
 2. WAIVER OF MEMBERSHIP. Any person who filed with the board a written election not to become a member which shall constitute a waiver of all present and prospective benefits which would otherwise inure to him by his participation in the system, may later become a member provided he passes such medical examination as the board may require. If such employee becomes a member within one year after the effective date of establishment of the retirement system, he shall be eligible for prior service credit, but if he does not become a member within such period, he shall not be eligible for prior service credit.
 3. DENIAL OF MEMBERSHIP. The board may, in its discretion, admit to membership any employee or class of employees whose compensation is only partly paid by the city or who are serving on a temporary basis, which the board considers eligible under the provisions of this act.
 4. REPORT OF CITY OFFICIALS. It shall be the duty of the head of each department or agency of the city government employing persons who are members or are entitled to become members to submit to the board such statements as the board shall require, of the name, title, compensation, duties, date of birth and length of service of each such person employed by such department or agency.

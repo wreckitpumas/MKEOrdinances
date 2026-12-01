@@ -410,6 +410,7 @@ p200	header	ok	80-75 Nuisances
 p200	footer	ok	3/3/2020 -250-
 p201	header	ok	Nuisances 80-75-2-b
 p201	footer	ok	-250a- 12/17/2024
+p202	header	ok	80--Nuisances
 p202	footer	ok	12/17/2024 -250b-
 p202	placeholder	ok	[This page is blank.]
 p203	header	ok	Nuisances 80-90
@@ -417,7 +418,9 @@ p203	footer	ok	-250c- 10/15/2019
 p204	header	ok	80 - Nuisances
 p204	footer	ok	10/15/2019 -250d-
 p204	placeholder	ok	[This page is blank.]
+p205	header	ok	License and Permit Fees 81 - (Table)
 p205	footer	ok	-251- 11/7/2025
+p206	header	ok	81 - (Table) License and Permit Fees
 p206	footer	ok	11/7/2025 -252-
 p207	header	ok	License and Permit Fees 81-01
 p207	footer	ok	-253- 1/20/2026
@@ -554,6 +557,7 @@ p270	header	ok	88-1-4 Closing Out Sales
 p270	footer	ok	6/7/94 -342-
 p271	header	ok	Closing Out Sales 88-1-6
 p271	footer	ok	-343- 4/22/2014
+p272	header	ok	88—(HISTORY) Closing Out Sales
 p272	footer	ok	4/22/2014 -344-
 p273	header	ok	Escorts and Escort Services 89-1
 p273	footer	ok	-345- 6/14/2016
@@ -677,6 +681,7 @@ p330	header	ok	92-33-9-d Mobile and Secondhand Sales
 p330	footer	ok	10/15/2019 -408-
 p331	header	ok	Mobile and Secondhand Sales 92-35
 p331	footer	ok	-409- 11/26/2024
+p332	header	ok	92 -- Mobile and Secondhand Sales
 p332	footer	ok	11/26/2024 -410-
 p332	placeholder	ok	[This page is blank]
 p333	header	ok	Mobile and Secondhand Sales 92-41
@@ -685,6 +690,7 @@ p334	header	ok	92-47 Mobile and Secondhand Sales
 p334	footer	ok	11/26/2024 -412-
 p335	header	ok	Mobile and Secondhand Sales 92-55
 p335	footer	ok	-412a- 11/26/2024
+p336	header	ok	92 -- Mobile and Secondhand Sales
 p336	footer	ok	11/26/2024 -412b-
 p336	placeholder	ok	[This page is blank.]
 p337	header	ok	Recycling, Salvaging and Towing Regulations 93-1
@@ -701,6 +707,7 @@ p342	header	ok	93-23 Recycling, Salvaging and Towing Regulations
 p342	footer	ok	11/26/2024 -418-
 p343	header	ok	Recycling, Salvaging and Towing Regulations 93-27
 p343	footer	ok	-418a- 11/26/2024
+p344	header	ok	93 -- Recycling, Salvaging and Towing Regulations
 p344	footer	ok	11/26/2024 -418b-
 p344	placeholder	ok	[This page is blank.]
 p345	header	ok	Recycling, Salvaging and Towing Regulations 93-41
@@ -768,12 +775,14 @@ p371	header	ok	Video Services Systems 99-11
 p371	footer	ok	-467- 7/30/2008
 p372	header	ok	99-11-5-b Video Services Systems
 p372	footer	ok	-468- 7/30/2008
+p373	header	ok	Video Services Systems 99 -- (HISTORY)
 p373	footer	ok	-469- 7/30/2008
 p374	header	ok	99-(HISTORY) Video Services Systems
 p374	footer	ok	7/30/2008 -470-
+p375	header	ok	Video Services Systems 99 - (HISTORY)
 p375	footer	ok	-471- 1/22/2014
+p376	header	ok	99 - (HISTORY) Video Services Systems
 p376	footer	ok	1/22/2014 -472-
-p376	placeholder	ok	[Pages 472 to 480 are blank]
 p377	header	ok	Public Passenger Vehicle Regulations 100-1
 p377	footer	ok	-481- 2/6/2018
 p378	header	ok	100-3-6.7 Public Passenger Vehicle Regulations
@@ -936,6 +945,7 @@ p454	header	ok	102-- Bicycles and Snowmobiles
 p454	footer	ok	2/9/2010 -560-
 p455	header	ok	Bicycles and Snowmobiles 102-21
 p455	footer	ok	-561- 6/1/2022
+p456	header	ok	102 -- Bicycles and Snowmobiles
 p456	footer	ok	6/1/2022 -562-
 p456	placeholder	ok	Pages 562-572 are blank.
 p457	header	ok	Fire Safety 104-1
@@ -1087,8 +1097,10 @@ p528	header	ok	107-13-3 Gambling, Amusement Machines, Etc.
 p528	footer	ok	11/27/2018 -634-
 p529	header	ok	Gambling, Amusement Machines, Etc. 107-13-4
 p529	footer	ok	-635- 11/27/2018
+p530	header	ok	107-Gambling, Amusement Machines, Etc.
 p530	footer	ok	11/27/2018 -636-
 p530	placeholder	ok	[This page blank]
+p531	header	ok	Gambling, Amusement Machines, Etc. 107—(HISTORY)
 p531	footer	ok	-636a- 11/27/2018
 p532	header	ok	107-(HISTORY) Gambling, Amusement Machines, Etc.
 p532	footer	ok	11/27/2018 -636b-
@@ -1295,6 +1307,7 @@ p615	footer	ok	-785- 11/5/2010
 p616	header	ok	118-2-4 Milwaukee Harbor, River And Bridges
 p616	footer	ok	11/5/2010 -786-
 p617	header	ok	Milwaukee Harbor, River And Bridges 118-3
+p617	footer	ok	-787- 11/5//2010
 p618	header	ok	118-3.2 Milwaukee Harbor, River And Bridges
 p618	footer	ok	11/5/2010 -788-
 p619	header	ok	Milwaukee Harbor, River And Bridges 118-4-4

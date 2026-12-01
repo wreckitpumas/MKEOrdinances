@@ -12,20 +12,19 @@ Mayor Cavalier Johnson
 5. Lamont Westmoreland 6. Milele A. Coggs
 7. DiAndre Jackson
 8. JoCasta Zamarripa
-City Attorney Evan Goyke
-Branch 1 Valarie Hill
 CITY OFFICIALS
 2024 to 2028
 Council President Jose G. Perez
 The Common Council
 (By Aldermanic District)
 9. Larresa Taylor
-10. Sharlen P. Moore 11. Peter Burgelis
+10. Sharlen P. Moore
+11. Peter Burgelis
 12. Jose G. Perez
 13. Scott P. Spiker
-14. Marina Dimitrijevic 15. Russell W. Stamper, II
-City Clerk: Jim Owczarski
-Deputy: Dana Zelazny
+14. Marina Dimitrijevic 15. Russell W. Stamper, II City Clerk: Jim Owczarski Deputy: Dana Zelazny
+City Attorney Evan Goyke
+Branch 1 Valarie Hill
 City Comptroller Bill Christianson
 City Treasurer
 Spencer Coggs
@@ -2759,7 +2758,6 @@ The executive director may designate as a special deputy executive director a co
 ### 315-2. Deposit Schedule
 1. TEMPORARY DEPOSIT AMOUNTS. The municipal court may set temporary deposit amounts until the official municipal court non-traffic deposit schedule is approved by the common council.
 2. DEPOSIT SCHEDULE TO BE UPDATED ANNUALLY. The municipal court shall submit an official municipal court non-traffic deposit schedule to the common council for approval at least once every calendar year.
-315—(HISTORY) Municipal Court
 
 [TABLE history-ch315: LEGISLATIVE HISTORY CHAPTER 315]
 Abbreviations:
@@ -2837,7 +2835,6 @@ cr = created rc = repealed and recreated rp = repealed
 | 316-5-3 | am | 070140 | 5/8/2007 | 5/25/2007 |
 [/TABLE]
 
-316–Housing Trust Fund
 
 # CHAPTER 320: BOARDS, COMMISSIONS AND COMMITTEES
 
@@ -4067,7 +4064,6 @@ The director shall provide an annual report in the first 6 months of each calend
 ### 345-3. Deputy Director.
 The community wellness and safety director may appoint a deputy, for whose acts he or she shall be responsible. Such deputy, after taking the oath of office required to be taken by his or her principal, may perform all the duties imposed by law or the ordinances of the city, on said principal; and shall likewise be subject to the same liabilities and penalties.
 [HISTORY ch. 345] For the legislative history of chapter 345, contact the Municipal Research Library.
-Employee Relations and Benefits 350- (Table)
 
 # CHAPTER 350: EMPLOYEE REGULATIONS AND BENEFITS
 
@@ -4105,32 +4101,56 @@ Employee Relations and Benefits 350- (Table)
 | 350-116 | Uniform and Clothing Allowance: General Provisions Fire Department: Uniform and Clothing Allowance Police Department: Uniform and Clothing Allowance Department of Public Works; Clothing Allowance Safety Shoe Allowance Safety Glasses Allowance |
 | SUBCHAPTER 6 | SALARIES AND WAGES Salaries of Mayor and Members of the Common Council Rules of Uniformity of Compensation for Similar Service Prohibition of Additional Compensation Advancement from Grade to Grade Biweekly Payment of Salaries and Wages Payroll Procedure Salary Changes to be Referred to the Finance and Personnel Committee Mandatory Unpaid Furloughs |
 | SUBCHAPTER 7 | FIRE AND POLICE EMPLOYEES |
-| 350-131 | Holiday Premium Pay 350-201 |
+| 350-131 | Holiday Premium Pay |
 | 350-132 | Certification Pay |
-| 350-133 | Variable Shift Assignment Pay 350-203 |
+| 350-133 | Variable Shift Assignment Pay |
 | 350-134 | Interpreter/Translator Pay |
-| 350-135 | Automobile Usage for Nonrepresented, Noncivilian 350-204 Police Department Management 350-205 Employees 350-206 |
-| 350-137 | Police Educational Program 350-207 |
-| 350-143 | Fire Department Hours of Work 350-209 |
-| 350-145 | Fire Department Holiday 350-210 Compensation |
-| 350-147 | Fire Company and Battalion 350-211 Staffing 350-213 |
-| 350-149 | Fire Department: Educational Program 350-215 |
-| 350-151 | Fire Department: Special Unit Pay 350-217 |
-| 350-152 | Fire Department: Special Emergency Medical Technician 350-219 Pay |
-| 35-152.5 | Fire Department: Special CPR Pay 350-221 |
-| 350-153 | Former Town of Lake Firemen's 350-223 Pension Fund |
-| 350-155 | Outside Employment 350-229 |
-| 350-163 | Policemen and Firemen Duty 350-231 Disability |
-| 350-165 | Physical Examination of 350-233 Applicants |
-| 350-235 |  |
-| SUBCHAPTER 8 | 350-237 TRANSPORTATION AND TRAVEL 350-239 |
-| 350-242 |  |
-| 350-181 | Authorized Travel Regulations and Procedures 350-243 |
-| 350-183 | Private Transportation Reimbursement 350-244 |
+| 350-135 | Automobile Usage for Nonrepresented, Noncivilian Police Department Management Employees |
+| 350-137 | Police Educational Program |
+| 350-143 | Fire Department Hours of Work |
+| 350-145 | Fire Department Holiday Compensation |
+| 350-147 | Fire Company and Battalion Staffing |
+| 350-149 | Fire Department: Educational Program |
+| 350-151 | Fire Department: Special Unit Pay |
+| 350-152 | Fire Department: Special Emergency Medical Technician Pay |
+| 35-152.5 | Fire Department: Special CPR Pay |
+| 350-153 | Former Town of Lake Firemen's Pension Fund |
+| 350-155 | Outside Employment |
+| 350-163 | Policemen and Firemen Duty Disability |
+| 350-165 | Physical Examination of Applicants |
+| SUBCHAPTER 8 | TRANSPORTATION AND TRAVEL |
+| 350-181 | Authorized Travel Regulations and Procedures |
+| 350-183 | Private Transportation Reimbursement |
 | 350-185 | Automobile Reimbursement Withholding Taxes |
-| 350-187 | Odometer Readings of 350-245 City Automobiles |
-| 350-188 | Parking 350-247 |
-| SUBCHAPTER 9 | GENERAL REGULATIONS Appointment and Duties of Employees Diversity, Equal Employment Opportunity and Affirmative Action Direct Deposit for City Employees Flexible Spending Account Tuition Benefits; All Employees Bonds for Officers and Employees Hours of Labor of City Employees Severe Weather Emergency Policy Political Activity Prohibited Defense of City Officials and Employees Photographs of Property Refusal to Pay Judgment; Employee to be Discharged Participation in Governmental, Professional, Technical and Community Organizations Identification Badges Civil Service in City Attorney's Office Rotative Employment System Application of Specifications for Personnel Service Extent of Application for Specifications for Personnel Service Request for New Positions Exclusion from Benefits Promotion from Grade to Grade Nature of Employee Relations And Benefits Relocation Expense Reimbursement Relocation Expense Reimbursement for Nursery Manager Domestic Partnership Registration Fraud, Waste and Abuse Hotline |
+| 350-187 | Odometer Readings of City Automobiles |
+| 350-188 | Parking |
+| SUBCHAPTER 9 | GENERAL REGULATIONS |
+| 350-201 | Appointment and Duties of Employees |
+| 350-203 | Diversity, Equal Employment Opportunity and Affirmative Action |
+| 350-204 | Direct Deposit for City Employees |
+| 350-205 | Flexible Spending Account |
+| 350-206 | Tuition Benefits; All Employees |
+| 350-207 | Bonds for Officers and Employees |
+| 350-209 | Hours of Labor of City Employees |
+| 350-210 | Severe Weather Emergency Policy |
+| 350-211 | Political Activity Prohibited |
+| 350-213 | Defense of City Officials and Employees |
+| 350-215 | Photographs of Property |
+| 350-217 | Refusal to Pay Judgment; Employee to be Discharged |
+| 350-219 | Participation in Governmental, Professional, Technical and Community Organizations |
+| 350-221 | Identification Badges |
+| 350-223 | Civil Service in City Attorney's Office |
+| 350-229 | Rotative Employment System |
+| 350-231 | Application of Specifications for Personnel Service |
+| 350-233 | Extent of Application for Specifications for Personnel Service |
+| 350-235 | Request for New Positions |
+| 350-237 | Exclusion from Benefits |
+| 350-239 | Promotion from Grade to Grade |
+| 350-242 | Nature of Employee Relations And Benefits |
+| 350-243 | Relocation Expense Reimbursement |
+| 350-244 | Relocation Expense Reimbursement for Nursery Manager |
+| 350-245 | Domestic Partnership Registration |
+| 350-247 | Fraud, Waste and Abuse Hotline |
 [/TABLE]
 
 
@@ -4392,7 +4412,6 @@ d. Limited-benefit employee, family coverage: $18.75.
 ### 350-34.5. Voluntary Benefits.
 1. The department of employee relations shall administer all voluntary benefit programs authorized by the common council for employees. The department of employee relations is authorized to enter into contracts on behalf of the city for the purchase of voluntary benefits for eligible employees as determined by the department of employee relations. Employees are responsible for paying 100% of the premium costs for voluntary benefit programs.
 [HISTORY ch. 350] For the legislative history of Chapter 350 contact the Municipal Research Library.
-350 -- Employee Regulations And Benefits
 This page blank.
 
 ## SUBCHAPTER 3: LEAVES OF ABSENCE
@@ -5591,7 +5610,6 @@ The manager of the office of African American affairs shall coordinate the activ
 ### 375-9. Annual Report.
 The manager of the office of African American affairs shall submit an annual written report of its activities under this section to the common council and the mayor.
 [HISTORY ch. 375] For legislative history of chapter 375, contact the Municipal Research Library.
-375 -- Office Of African American Affairs
 This page is blank.
 
 # CHAPTER 380: OFFICE OF VETERANS’ AFFAIRS
@@ -5691,7 +5709,6 @@ The director shall coordinate the activities of the department of compliance and
 ### 385-9. Annual Report.
 The director shall submit an annual written report of the activities of the department of compliance and engagement to the common council and the mayor.
 [HISTORY ch. 385] For the legislative history of chapter 385, contact the Municipal Research Library.
-385 – Department of Compliance and Engagement
 
 # CHAPTER 390: DEPARTMENT OF EMERGENCY COMMUNICATIONS
 

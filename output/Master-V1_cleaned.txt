@@ -11,20 +11,19 @@ Mayor Cavalier Johnson
 5. Lamont Westmoreland 6. Milele A. Coggs
 7. DiAndre Jackson
 8. JoCasta Zamarripa
-City Attorney Evan Goyke
-Branch 1 Valarie Hill
 CITY OFFICIALS
 2024 to 2028
 Council President Jose G. Perez
 The Common Council
 (By Aldermanic District)
 9. Larresa Taylor
-10. Sharlen P. Moore 11. Peter Burgelis
+10. Sharlen P. Moore
+11. Peter Burgelis
 12. Jose G. Perez
 13. Scott Spiker
-14. Marina Dimitrijevic 15. Russell W. Stamper, II
-City Clerk: Jim Owczarski
-Deputy: Dana Zelazny
+14. Marina Dimitrijevic 15. Russell W. Stamper, II City Clerk: Jim Owczarski Deputy: Dana Zelazny
+City Attorney Evan Goyke
+Branch 1 Valarie Hill
 City Comptroller Bill Christianson
 City Treasurer
 Spencer Coggs
@@ -1007,7 +1006,9 @@ cr = created rc = repealed and recreated rp = repealed
 [/TABLE]
 
 
-[TABLE toc-ch63-2: TABLE]
+# CHAPTER 64: CAMPGROUNDS
+
+[TABLE toc-ch64: TABLE]
 |  |  |
 | --- | --- |
 | 64-1 | Adoption of State Code |
@@ -1017,14 +1018,13 @@ cr = created rc = repealed and recreated rp = repealed
 
 
 ### 64-1. Adoption of State Code.
-
-# CHAPTER 64: CAMPGROUNDS
+Except as otherwise provided in this chapter, the city of Milwaukee adopts ch. ATCP 79, Wis. Adm. Code, as amended. The city also adopts ch. 254, Wis. Stats.
 
 ### 64-3. Definition.
 In this chapter, "department" means the health department or any department to which health department functions or duties under this chapter have been delegated pursuant to a memorandum of understanding.
 
 ### 64-5. Enforcement.
-The department shall Except as enforce the provisions of this chapter where otherwise provided in this chapter, the city of applicable. Milwaukee adopts ch. ATCP 79, Wis. Adm. Code, as amended. The city also adopts ch. 254, Wis. Stats.
+The department shall enforce the provisions of this chapter where applicable.
 [HISTORY ch. 64] For the legislative history of Chapter 64, contact the Municipal Research Library.
 
 # CHAPTER 66: TOXIC AND HAZARDOUS SUBSTANCES
@@ -3762,7 +3762,9 @@ e. Whenever a special charge is assessed under this subsection, a landlord may r
 3. CITATIONS. In addition to other applicable enforcement procedures and pursuant to the authority of s. 66.0113, Wis. Stats., the commissioners of public works and neighborhood services or their designees may issue citations pursuant to the citation procedure as set forth in s. 50-25 to any person who violates any provision of this subchapter.
 [HISTORY ch. 79] For the legislative history of chapter 79, contact the Municipal Research Library.
 
-[TABLE toc-ch79-2: TABLE]
+# CHAPTER 80: NUISANCES
+
+[TABLE toc-ch80: TABLE]
 |  |  |
 | --- | --- |
 | SUBCHAPTER 1 | NUISANCES |
@@ -3798,14 +3800,6 @@ e. Whenever a special charge is assessed under this subsection, a landlord may r
 | 80-61 | Enforcement |
 | 80-62 | Excessive Noise and Vibration Declared a Nuisance |
 | 80-62.5. | Ultrasonic Repellent Devices Prohibited |
-[/TABLE]
-
-
-# CHAPTER 80: NUISANCES
-
-[TABLE toc-ch80: (untitled)]
-|  |  |
-| --- | --- |
 | 80-63 | Excessive Noise Prohibited |
 | 80-64 | Criteria to Determine Excessive Noise |
 | 80-65 | Method of Measuring Noise |
@@ -4365,7 +4359,6 @@ d. The police department may dispose of any impounded sound-producing device or,
 b. The police department may impound a vehicle for not more than 5 working days to permit the police department or its agent to remove a radio, electric sound amplification device or other sound-producing device if the vehicle is owned by the person charged with the violation and the sound-producing device may not be easily removed from the vehicle. Upon removal of the sound-producing device, an impounded vehicle shall be returned to its owner upon payment of the reasonable costs of impounding the vehicle and removing the sound-producing device.
 c. The seized sound-producing device shall remain in the custody of the police and the city attorney shall institute forfeiture proceedings. If the sound-producing device is sold by the police department, all proceeds of the sale shall be retained by the city. In all other respects, the seized sound-producing device shall be treated in substantially the manner provided in ss. 973.075(3) and 973.076, Wis. Stats., for property realized through the commission of any crime.
 d. The police department may, following the procedure for an abandoned vehicle under s. 342.40, Wis. Stats., dispose of any impounded vehicle which has remained unclaimed for a period of 90 days after disposition of the forfeiture action.
-80--Nuisances
 
 ## SUBCHAPTER 3: PENALTIES
 
@@ -4397,7 +4390,6 @@ A B
 ### 80-91. Penalties For Violations in Cruising Areas.
 Any person violating the provisions of ss. 80-63 and 80-65 between the hours of 8:00 p.m. and 5:00 a.m. on a street designated as a cruising area under s. 101-20.5 including the land within the street lines whether or not improved, shall be liable upon conviction to a forfeiture of not less than $250 nor more than $1,000 and, upon default, shall be imprisoned in the county jail or house of correction not less than 10 days nor more than 40 days.
 [HISTORY ch. 80] For the legislative history of chapter 80, contact the Municipal Research Library.
-License and Permit Fees 81 - (Table)
 
 # CHAPTER 81: LICENSE AND PERMIT FEES
 Table
@@ -4474,13 +4466,6 @@ Table
 | 81-55.3 | Food Operation – Public Health Plan Review and Site Evaluation |
 | 81-55.5 | Food Operation – Exempt Establishments Requiring Registration |
 | 81-56 | Food Dealer’s License, Temporary and Seasonal |
-[/TABLE]
-
-81 - (Table) License and Permit Fees
-
-[TABLE toc-ch81-2: (untitled)]
-|  |  |
-| --- | --- |
 | 81-56.3 | Food Peddler Licenses |
 | 81-57 | Franchise |
 | 81-59 | Harbor Island Fee |
@@ -5559,10 +5544,12 @@ b. The fee for each timing device license shall be $30.
 1. SCALES TO BE CHECKED. All itinerant peddlers and hawkers and all transient merchants shall, before making any use of any weights, scales, measures or weighing or measuring devices, cause the same to be taken to the office of the sealer of weights and measures and have the same adjusted and sealed annually with the seal for the year during which the same is to be used.
 2. TO NOTIFY SEALER. Any person, firm or corporation who shall acquire or have in his or its possession, after this chapter shall take effect and be in force, any scales or weighing instruments or nonportable measures or measuring devices to be used in the sale or purchase of any article or thing for hire shall notify the sealer of weights and measures at his office that he has the same, giving a general description thereof, and the street and number of the place where same may be found. It shall be the duty of the sealer to acknowledge in writing forthwith the receipt of any such notice.
 3. DEVICE SEALED. Any person, firm or corporation who shall acquire or have in his or its possession, after this chapter shall take effect and be in force, any portable measures or measuring devices to be used in the sale or purchase of any article or thing, or for hire, shall cause the same to be taken to the office of the sealer of weights and measures and shall not use the same until sealed by said sealer.
-4. MOVING TO NEW LOCATION. Any person, firm or corporation who shall have in his or its possession any weighing or measuring device previously sealed and who shall move his or its place of business to a new location shall, at least 48 hours before using the said weighing or measuring devices at said new place of business, notify the sealer of weights and measures of his or its new business location. (File #46389, March 9, 1931.)
+4. MOVING TO NEW LOCATION. Any person, firm or corporation who shall have in his or its possession any weighing or measuring device previously sealed and who shall move his or its place of business to a new location shall, at least 48 hours before using the said weighing or measuring devices at said new place of business, notify the sealer of weights and measures of his or its new business location.
+[HISTORY s. 82-1] (File #46389, March 9, 1931.)
 
 ### 82-2. Use of False Weights and Measures; Penalty.
-Any person who, by himself or by his servant or agent, or as the servant or agent of another, shall use or retain in his possession any false weight or measure or any weight or measure or weighing or measuring device to be used in the buying or selling of any commodity or thing which has not been sealed by the sealer of weights and measures according to this chapter, or any person who, by himself or by his servant or agent, or as the servant or agent of another, shall use, with or without an intent to defraud, in the buying or selling of any commodity or thing any false, defective or inaccurate weighing or measuring device; or any person who, by himself or by his servant or agent, or as the servant or agent of another, shall, with or without an intent to defraud, sell or offer or expose for sale, or keep for the purpose of sale a lesser quantity of any commodity than the quantity he represents it to be; or who shall in the purchase or offer of purchase of any commodity or thing represent such commodity or thing to be of a lesser quantity than its true quantity; or who, by himself or by his servant or agent or as the servant or agent of another, shall use any false weight or measure in buying or selling any commodity or thing, or shall sell or offer for exchange for sale, or keep for the purpose of sale, any commodity in manner contrary to law or this chapter; or any person who, by himself or by his servant or agent, or as the servant or agent for another, shall sell or offer to sell or have in his possession for the purpose of selling, any device or machine to be used or calculated to falsify any weight or measure shall upon conviction forfeit to the city a penalty of not less than $25, nor more than $500. (File #48-2621, Feb. 14, 1949.)
+Any person who, by himself or by his servant or agent, or as the servant or agent of another, shall use or retain in his possession any false weight or measure or any weight or measure or weighing or measuring device to be used in the buying or selling of any commodity or thing which has not been sealed by the sealer of weights and measures according to this chapter, or any person who, by himself or by his servant or agent, or as the servant or agent of another, shall use, with or without an intent to defraud, in the buying or selling of any commodity or thing any false, defective or inaccurate weighing or measuring device; or any person who, by himself or by his servant or agent, or as the servant or agent of another, shall, with or without an intent to defraud, sell or offer or expose for sale, or keep for the purpose of sale a lesser quantity of any commodity than the quantity he represents it to be; or who shall in the purchase or offer of purchase of any commodity or thing represent such commodity or thing to be of a lesser quantity than its true quantity; or who, by himself or by his servant or agent or as the servant or agent of another, shall use any false weight or measure in buying or selling any commodity or thing, or shall sell or offer for exchange for sale, or keep for the purpose of sale, any commodity in manner contrary to law or this chapter; or any person who, by himself or by his servant or agent, or as the servant or agent for another, shall sell or offer to sell or have in his possession for the purpose of selling, any device or machine to be used or calculated to falsify any weight or measure shall upon conviction forfeit to the city a penalty of not less than $25, nor more than $500.
+[HISTORY s. 82-2] (File #48-2621, Feb. 14, 1949.)
 
 ### 82-3. Dry Commodity Standards.
 1. BY BUSHEL. Whenever any of the articles or commodities mentioned in this section shall be sold in the city by the bushel or fractional part thereof, and no special agreement as to weight thereof shall be made in writing, the measure thereof shall be ascertained by avoirdupois weight and shall be computed as follows:
@@ -5589,11 +5576,13 @@ t. 8 pounds for a bushel of plastering hair. For a fractional part of a bushel, 
 2. STANDARD DRY MEASURE. All dry commodities not otherwise specified in this section shall be bought or sold only by standard dry measures, standard weights or numerical count except where parties otherwise agree in writing. ( File #9722, Oct. 25, 1915.)
 
 ### 82-4. Standard Bushel.
-The bushel in struck measure shall contain 2,150.42 cubic inches. The 1/2 bushel and parts thereof shall correspond in capacity to that of the bushel and shall be the standard measure for fruits, vegetables and other dry commodities customarily sold by heaped measure, in measuring such commodities; the 1/2 bushel or other smaller measure shall be heaped as high as may be without special effort or design. (File #5723, Feb. 2, 1914.)
+The bushel in struck measure shall contain 2,150.42 cubic inches. The 1/2 bushel and parts thereof shall correspond in capacity to that of the bushel and shall be the standard measure for fruits, vegetables and other dry commodities customarily sold by heaped measure, in measuring such commodities; the 1/2 bushel or other smaller measure shall be heaped as high as may be without special effort or design.
+[HISTORY s. 82-4] (File #5723, Feb. 2, 1914.)
 
 ### 82-5. Packaged Food Articles.
 1. QUANTITY TO BE MARKED. All articles or food sold or exchanged, or kept, exposed or offered for sale or exchange within the city in package form shall have the same actual quantity of the contents plainly and conspicuously marked on the outside of the package in terms of weight, measure or numerical count; reasonable variations shall be permitted from such stated weight, measure or numerical count in accordance with the tolerances and the rules and regulations established by the Wisconsin state department of agriculture, trade and consumer protection.
-2. PENALTY. Any person violating this section shall forfeit a penalty of not less than $25 nor more than $500 for each offense. (File #64-3148-a, Jan. 12, 1965.)
+2. PENALTY. Any person violating this section shall forfeit a penalty of not less than $25 nor more than $500 for each offense.
+[HISTORY s. 82-5] (File #64-3148-a, Jan. 12, 1965.)
 
 ### 82-6. Sale of Milk or Cream in Bottles.
 1. STANDARD MEASUREMENTS. Bottles or jars used for the sale of milk or cream shall be of the capacity of 1/2 gallon, 3 pints, one quart, one pint, 1/2 pint, one gill, when filled full to the bottom of the cap seat, stopple or other designating mark.
@@ -5616,24 +5605,30 @@ b. When milk or cream is pasteurized in the bottle in which it is to be sold or 
 4. A barrel of potatoes or other vegetables shall be the same as the standard barrel for apples or pears or other fruits, as provided in sub. 6.
 5. A barrel of unslaked lime shall contain 200 pounds.
 6. The standard barrel for apples or pears or other fruit, unless otherwise specifically defined, shall have an inner capacity of 7,056 cubic inches and shall not be less than 26 inches between the heads inside; the diameter of the heads shall be 17-1/8 inches, including the beveled edge; the outside bilge or circumference shall not be less than 64 inches, the thickness of the staves being 4/10ths of an inch; provided, however, that any barrel of a different form but of an interior capacity of 7,056 cubic inches shall be a legal barrel.
-7. The standard barrel for cranberries shall measure not less than 25-1/4 inches between the heads inside; the diameter of the head shall be 16-1/4 inches, including the beveled edge; the outside bilge, or circumference, shall measure not less than 58-1/2 inches, the thickness of the staves being 4/10th of an inch. But any barrel of different form, but of the same interior capacity, shall be considered a legal barrel. (File #9722, Oct. 25, 1915.)
+7. The standard barrel for cranberries shall measure not less than 25-1/4 inches between the heads inside; the diameter of the head shall be 16-1/4 inches, including the beveled edge; the outside bilge, or circumference, shall measure not less than 58-1/2 inches, the thickness of the staves being 4/10th of an inch. But any barrel of different form, but of the same interior capacity, shall be considered a legal barrel.
+[HISTORY s. 82-7] (File #9722, Oct. 25, 1915.)
 
 ### 82-8. Standard Crates.
-1. A standard crate for apples, pears, plums, peaches and other fruits, not secondarily contained in quart or other boxes within such crate, shall have an interior capacity of not less than 2,150 cubic inches exclusive of cover. (File #51-3300, Mar. 25, 1952.)
+1. A standard crate for apples, pears, plums, peaches and other fruits, not secondarily contained in quart or other boxes within such crate, shall have an interior capacity of not less than 2,150 cubic inches exclusive of cover.
+[HISTORY s. 82-8] (File #51-3300, Mar. 25, 1952.)
 2. A bushel crate of cranberries and blueberries shall have an interior capacity of one bushel struck measure.
 3. All sales of blackberries, blueberries, currants, gooseberries, raspberries, cherries, strawberries and similar berries in quantities of less than one bushel shall be by the quart, pint, or 1/2 pint dry measure, and all berry boxes or baskets sold, used or offered for sale within the city shall be of the interior capacity of not less than one quart, one pint, or 1/2 pint dry measure.
-4. All sales of fresh fruits or vegetables in containers of less than one bushel dry capacity measure shall be in containers of the standard capacity of one quart, 2 quarts, 3 quarts, 4 quarts, 5 quarts, 6 quarts, 8 quarts, 16 quarts, or 24 quarts standard dry measure, and such receptacles shall in fact contain the full capacity of such fresh fruits or vegetables, or if in other than standard containers, such receptacles for fresh fruits or vegetables shall be plainly and conspicuously marked to indicate the true net weight, measure or numerical count of such fruits or vegetables. (File #9722, Oct. 25, 1915.)
+4. All sales of fresh fruits or vegetables in containers of less than one bushel dry capacity measure shall be in containers of the standard capacity of one quart, 2 quarts, 3 quarts, 4 quarts, 5 quarts, 6 quarts, 8 quarts, 16 quarts, or 24 quarts standard dry measure, and such receptacles shall in fact contain the full capacity of such fresh fruits or vegetables, or if in other than standard containers, such receptacles for fresh fruits or vegetables shall be plainly and conspicuously marked to indicate the true net weight, measure or numerical count of such fruits or vegetables.
+[HISTORY s. 82-8] (File #9722, Oct. 25, 1915.)
 
 ### 82-9. Fruit and Berry Containers.
 1. STANDARDS. All contracts for the sale of fruits, berries or vegetables by the barrel or crate, unless otherwise expressly stipulated in writing, shall be construed to mean barrels or crates of the capacity herein prescribed. The sealer of weights and measures shall not be required to seal the containers designated in this section.
 2. FULL CAPACITY. It shall be and is declared unlawful for any person or persons to sell, offer for sale or otherwise dispose of for profit, unless otherwise expressly stipulated in writing, any berries or fruit within the city unless the crates, baskets, boxes, barrels or packages wherein the same are contained shall be of full interior capacity required for sale in the state of Wisconsin.
-3. PENALTY. Any person violating this section shall forfeit a penalty of not less than $25 nor more than $100; and the illegal crates, boxes, barrels, packages or baskets, and the fruit or vegetables contained may be confiscated. (File #9722, Oct. 25, 1915.)
+3. PENALTY. Any person violating this section shall forfeit a penalty of not less than $25 nor more than $100; and the illegal crates, boxes, barrels, packages or baskets, and the fruit or vegetables contained may be confiscated.
+[HISTORY s. 82-9] (File #9722, Oct. 25, 1915.)
 
 ### 82-10. Weight to Mean Net Weight.
-When any commodity is sold by weight it shall be understood to mean net weight, and all contracts concerning goods or commodities sold by weight shall be construed accordingly unless such construction would be manifestly inconsistent with the special agreement of the parties contracting. When any commodity is sold by the ton, it shall be understood to mean the net weight of 2,000 avoirdupois pounds unless such construction would be manifestly inconsistent with the special agreement of the parties contracting. (File #5723, Feb. 2, 1914.)
+When any commodity is sold by weight it shall be understood to mean net weight, and all contracts concerning goods or commodities sold by weight shall be construed accordingly unless such construction would be manifestly inconsistent with the special agreement of the parties contracting. When any commodity is sold by the ton, it shall be understood to mean the net weight of 2,000 avoirdupois pounds unless such construction would be manifestly inconsistent with the special agreement of the parties contracting.
+[HISTORY s. 82-10] (File #5723, Feb. 2, 1914.)
 
 ### 82-11. Grain Measure, Bushel.
-No person shall sell, buy or receive in store for profit any grain at any weight or measure per bushel other than the standard weight or measure per bushel fixed by law, unless otherwise expressly stipulated in writing, and for any violation hereof the offender shall forfeit not less than $5 nor more than $50. (File #5723, Feb. 2, 1914.)
+No person shall sell, buy or receive in store for profit any grain at any weight or measure per bushel other than the standard weight or measure per bushel fixed by law, unless otherwise expressly stipulated in writing, and for any violation hereof the offender shall forfeit not less than $5 nor more than $50.
+[HISTORY s. 82-11] (File #5723, Feb. 2, 1914.)
 
 ### 82-12. Sale of Fruits and Berries, Quality.
 All fruits and berries, fresh or dried, sold or offered for sale in the city in packages, shall be of equally good quality in every part of the package. Any person violating this section shall upon conviction thereof be fined not less than $5 nor more than $25.
@@ -5644,7 +5639,8 @@ a. Receipt Required. No person, firm or corporation shall deliver any coal, char
 b. Carry Out Purchase; Content. When the buyer carries away the purchase, a delivery ticket showing the actual number of pounds delivered over to the purchaser must be given to the purchaser at the time the sale is made. No coal or coke shall be sold in the city which contains more water or other liquid substance than that due to the natural condition of the coal or coke at the time the weight is taken for the purpose of sale.
 2. VERIFICATION OF WEIGHT. a. Whenever the sealer or his deputy or inspectors shall demand that the weight shown by any coal delivery ticket be verified, it shall thereupon become the duty of the persons, firm or corporation delivering such fuel to convey the same forthwith to the nearest public scale, to be selected by the sealer, or his deputy, or inspectors in the particular locality where the coal or coke is to be delivered, or to the nearest scale in the particular locality where the owner thereof shall consent to such use, and permit the weighing of the coal or coke, together with the conveyance and equipment for the purpose of ascertaining the gross weight thereof, and shall, after the delivery of such fuel, return forthwith with the conveyance and equipment used in the delivery of such coal or coke to the same scale and permit the weighing of the said conveyance and equipment for the purpose of verifying the net weight of the coal or coke as shown by said ticket.
 b. When any coal or coke is sold in bags or packages of any kind, such bags or packages shall have plainly marked thereon the quantity contained therein. In the event that coal or coke is sold or offered for sale by a peddler, such peddlers shall deliver to the purchaser or intended purchaser, or to the sealer of weights and measures, or his deputy or inspectors, upon his demand, a delivery ticket bearing the name of such peddler, his license number, if any, and showing the net weight of the fuel sold or offered for sale.
-3. PENALTY. Any person who, either as principal, agent or servant, shall deliver or attempt to deliver a less quantity of coal or coke than that shown upon the delivery ticket in sub. 1-a shall forfeit to the city a penalty of not less than $25 nor more than $200; and any person who shall violate any of the provisions of this section shall forfeit to said city a penalty of not less than $25 nor more than $100. (File #5723, Feb. 2, 1914.)
+3. PENALTY. Any person who, either as principal, agent or servant, shall deliver or attempt to deliver a less quantity of coal or coke than that shown upon the delivery ticket in sub. 1-a shall forfeit to the city a penalty of not less than $25 nor more than $200; and any person who shall violate any of the provisions of this section shall forfeit to said city a penalty of not less than $25 nor more than $100.
+[HISTORY s. 82-13] (File #5723, Feb. 2, 1914.)
 
 ### 82-14. Weighing or Measuring Device License.
 1. REQUIRED.
@@ -5680,16 +5676,22 @@ b-4. A vehicle tank meter licensed under ch. ATCP 92.50, Wis. Adm. Code.
 82-14-2-b-4 rc File #180529, July 31, 2018; eff. August 17, 2018.
 
 ### 82-16. Sale of Firewood.
-1. STANDARD CORD. The standard measurement of a cord of firewood is fixed and established at 128 cubic feet. (File #9722, Oct. 25, 1915.)
+1. STANDARD CORD. The standard measurement of a cord of firewood is fixed and established at 128 cubic feet.
+[HISTORY s. 82-16] (File #9722, Oct. 25, 1915.)
 2. DELIVERY TICKET. It shall be unlawful to sell or offer for sale or expose for sale within the city any wood designed for fuel purposes in any other manner than by weight or measure. No person, firm or corporation
 shall deliver any firewood without such delivery being accompanied by a delivery ticket and duplicate thereof, which delivery ticket shall distinctly express in cords or fractional parts thereof or, if sold by weight, distinctly express in pounds the gross weight of the load, the tare of the delivery vehicle, the quantity or quantities of wood contained in the vehicle used in such deliveries, together with the name of the purchaser thereof and the name of the dealer from whom purchased. One of these tickets shall be tendered to the sealer of weights and measures or his deputies or inspectors upon demand for his inspection, and the duplicate ticket issued by the dealer shall be delivered to said purchaser of said wood or his agent or representative at the time of the delivery of the said wood. When the buyer carries away the purchase, a delivery ticket showing the actual number of pounds or cords or fractional parts of cords delivered over to the purchaser must be given to the purchaser at the time of the sale.
-3. PENALTY. Any person, firm or corporation violating this section shall forfeit to the city a penalty of not less than $25 nor more than $100. (File #41176, Apr. 8, 1929.)
+3. PENALTY. Any person, firm or corporation violating this section shall forfeit to the city a penalty of not less than $25 nor more than $100.
+[HISTORY s. 82-16] (File #41176, Apr. 8, 1929.)
 
 ### 82-19. Coin-in-the-slot Machine, Maintenance.
-1. TO BE KEPT IN WORKING ORDER. No person, firm or corporation shall erect, operate or maintain, or cause to be erected, operated or maintained, any coin operated machine or automatic vending device without placing in charge thereof some person. The person in charge of such machine or device shall be held responsible for maintaining or operating, or causing to be maintained or operated, any such machine or device which is not in perfect working order. No such machine or device shall be maintained for use when the same is not in perfect working order. (File #73-2157, May 21, 1974.)
-2. PLACARDING. a. Name of Owner, Person in Charge, etc. Except as otherwise specifically provided in pars. b and c, a placard shall be placed on every such machine or device in a conspicuous place which shall contain the name of the owner and the name of the person in charge, if different than the owner, of such machine or device including the current address of such persons and the telephone number at which the person in charge can be reached during normal daytime working hours and shall also state that the person in charge of such machine or device will refund to any person money deposited for which service has not been received, and it is made the duty of such person to do so. On premises having an attendant on duty at all times it is open to the public, the placard required above may, in lieu of stating a telephone number for refund purposes, state that the attendant may be contacted for reimbursements if the owner has authorized this practice. Such attendant must be easily identified and readily available. (File #75-1037, Sept. 30, 1975.)
-b. Multiple Machines. Whenever multiple coin-operated machines are located in the same room and all such machines are owned or operated by the same owner or person in charge, one or more placards, containing the information required in par. a and which information is prominent and easily read from the entire working area of that room, may be posted and substituted for individual placards on each machine. (File #74-1946, May 6, 1975.)
-c. Exception. An exception will be granted to the following types of establishments whereby the name and address of the owner or the person in charge referred to in par. a need not be posted, however the method for reimbursement and all other information required in par. a shall be posted: Self-service laundries as regulated in s. 75-1. (File #75-1037, Sept. 30, 1975.)
+1. TO BE KEPT IN WORKING ORDER. No person, firm or corporation shall erect, operate or maintain, or cause to be erected, operated or maintained, any coin operated machine or automatic vending device without placing in charge thereof some person. The person in charge of such machine or device shall be held responsible for maintaining or operating, or causing to be maintained or operated, any such machine or device which is not in perfect working order. No such machine or device shall be maintained for use when the same is not in perfect working order.
+[HISTORY s. 82-19] (File #73-2157, May 21, 1974.)
+2. PLACARDING. a. Name of Owner, Person in Charge, etc. Except as otherwise specifically provided in pars. b and c, a placard shall be placed on every such machine or device in a conspicuous place which shall contain the name of the owner and the name of the person in charge, if different than the owner, of such machine or device including the current address of such persons and the telephone number at which the person in charge can be reached during normal daytime working hours and shall also state that the person in charge of such machine or device will refund to any person money deposited for which service has not been received, and it is made the duty of such person to do so. On premises having an attendant on duty at all times it is open to the public, the placard required above may, in lieu of stating a telephone number for refund purposes, state that the attendant may be contacted for reimbursements if the owner has authorized this practice. Such attendant must be easily identified and readily available.
+[HISTORY s. 82-19] (File #75-1037, Sept. 30, 1975.)
+b. Multiple Machines. Whenever multiple coin-operated machines are located in the same room and all such machines are owned or operated by the same owner or person in charge, one or more placards, containing the information required in par. a and which information is prominent and easily read from the entire working area of that room, may be posted and substituted for individual placards on each machine.
+[HISTORY s. 82-19] (File #74-1946, May 6, 1975.)
+c. Exception. An exception will be granted to the following types of establishments whereby the name and address of the owner or the person in charge referred to in par. a need not be posted, however the method for reimbursement and all other information required in par. a shall be posted: Self-service laundries as regulated in s. 75-1.
+[HISTORY s. 82-19] (File #75-1037, Sept. 30, 1975.)
 63. PENALTY. Any person, firm or corporation violating this section shall forfeit to the city a penalty of not less than $10 nor more than $100, and in default of payment thereof shall be imprisoned in the county jail or house of correction of Milwaukee county not less than 10 nor more than 30 days. (File #73-2157, May 21, 1974)
 
 ### 82-20. Scanning Devices.
@@ -5711,7 +5713,8 @@ c. Exception. An exception will be granted to the following types of establishme
 [HISTORY s. 82-20] Section 82-20-13 am. File #151320, Jan. 19, 2016; eff. Feb. 5, 2016.)
 
 ### 82-22. Penalty, General.
-Any persons or corporation who shall violate any of the provisions of this chapter for which a specific penalty is not hereinbefore imposed shall upon conviction thereof be punished by a fine of not less than $10 nor more than $500 for each offense, and in the default of payment thereof shall be imprisoned in the house of correction of Milwaukee county for not less than 10 nor more than 90 days. Any person convicted of the violation of any section of this chapter for which a specific penalty is provided in said section shall upon default of payment of such fine or penalty be imprisoned inthe house of correction of Milwaukee county for not less than 10 nor more than 90 days. (File #48-2622, Feb. 14, 1949.)
+Any persons or corporation who shall violate any of the provisions of this chapter for which a specific penalty is not hereinbefore imposed shall upon conviction thereof be punished by a fine of not less than $10 nor more than $500 for each offense, and in the default of payment thereof shall be imprisoned in the house of correction of Milwaukee county for not less than 10 nor more than 90 days. Any person convicted of the violation of any section of this chapter for which a specific penalty is provided in said section shall upon default of payment of such fine or penalty be imprisoned inthe house of correction of Milwaukee county for not less than 10 nor more than 90 days.
+[HISTORY s. 82-22] (File #48-2622, Feb. 14, 1949.)
 
 ## SUBCHAPTER 2: WEIGHTS AND MEASURES PROGRAM
 
@@ -6442,7 +6445,6 @@ f. Remaining Stock. At the end of the time of closing out sale under the license
 9. FEES. See s. 60-16 for the required license fees.
 10. EXCEPTIONS. The provisions of this section shall not apply to sales by public officers or sales under judicial process.
 11. PENALTY. Any person violating or failing to comply with any of the provisions of this section or furnishing any false information to the city sealer shall be subject to a fine of not less than $25 nor more than $500 together with the costs of action, and in default of payment thereof to imprisonment in the county jail or the house of correction of Milwaukee county for a period not to exceed 30 days, or until such fine and costs shall be paid. Each day a violation continues shall constitute a new offense.
-88—(HISTORY) Closing Out Sales
 
 [TABLE history-ch88: LEGISLATIVE HISTORY CHAPTER 88]
 Abbreviations:
@@ -7680,7 +7682,6 @@ d. The date and time of pawning or pledging.
 ### 92-37. Penalty.
 1. FIRST OFFENSE. Any person violating this subchapter shall, upon conviction for a first offense, forfeit not less than $50 nor more than $1,000, together with the costs of prosecution, and, in default of payment, may be imprisoned as provided by law.
 2. SECOND OFFENSE. Any person violating this chapter shall, upon conviction for a second or subsequent offense, forfeit not less than $500 nor more than $2,000, together with the costs of prosecution, and, in default of payment, may be imprisoned as provided by law.
-92 -- Mobile and Secondhand Sales
 
 ## SUBCHAPTER 3: SECONDHAND MOTOR VEHICLE DEALERS
 
@@ -7754,7 +7755,6 @@ b-3. The recipient of a lawful written authorization to pledge, sell, consign, l
 1. Any person violating this subchapter shall, upon conviction for a first offense, forfeit not less than $50 nor more than $1,000, together with the costs of prosecution and, in default of payment, may be imprisoned as provided by law.
 2. Any person violating this subchapter shall, upon conviction for a second or subsequent offense, forfeit not less than $500 nor more than $2,000, together with the costs of prosecution, and, in default of payment, may be imprisoned as provided by law.
 [HISTORY ch. 92] For legislative history of chapter 92, contact the Municipal Research Library.
-92 -- Mobile and Secondhand Sales
 
 # CHAPTER 93: RECYCLING, SALVAGING AND TOWING REGULATIONS
 
@@ -7946,7 +7946,6 @@ A licensee may change the motor vehicles used in the conduct of the recycling, s
 
 ### 93-33. Disqualification; Change of Circumstances.
 Whenever any application is denied, or license not renewed, revoked or surrendered, the procedures for disqualification for license and change of circumstances provided in ss. 85-13 and 85-15 shall apply.
-93 -- Recycling, Salvaging and Towing Regulations
 
 ## SUBCHAPTER 3: OPERATING REGULATIONS
 
@@ -8486,7 +8485,6 @@ e. Use of reasonable amounts of channel time, facilities and technical support i
 4. REPORTS TO CITY. The access manager shall provide a report to the city clerk, at least annually, indicating achievements in educational and community-based programming and services and compliance with the requirements of the access management agreement. Quarterly statements of revenues and expenditures shall be submitted to the city clerk within 45 days of the end of each calendar quarter, and an annually audited financial statement shall be submitted to the city clerk within 120 days of the end of the year. The access manager shall also provide such other reports and records as may be requested by the city clerk.
 5. PROCEDURE FOR DESIGNATION OF ACCESS MANAGER. a. The city may at any time designate upon recommendation of the city clerk, an access manager, or direct the city clerk to solicit applications and proposals from persons wishing to be designated as the city’s access manager.
 b. Upon recommendation of the city clerk, the city may grant or deny an application for designation as an access manager. Prior to making such recommendation, the city clerk may conduct such investigations as are necessary to determine whether the applicant has the financial, technical, administrative and legal capabilities to satisfy the requirements of this section. If the city finds that it is in the public interest to designate an applicant as an access manager, considering the capabilities of the applicant and the factors set forth above, and subject to the applicant’s entry into an appropriate written agreement with the city, it shall issue such a designation. The city clerk also may reject any application that is incomplete or fails to respond to information requested by the city clerk.
-Video Services Systems 99 -- (HISTORY)
 
 [TABLE history-ch99: LEGISLATIVE HISTORY CHAPTER 99]
 Abbreviations:
@@ -8593,11 +8591,19 @@ cr = created rc = repealed and recreated rp = repealed
 | 99-13-11 | rn | 79-1592-4q | 4/26/83 | 5/14/83 |
 | * Provisions were administratively | renumbered | by the Legislative | Reference Bureau |  |
 | to conform with changes | in the numbering | of code sections. |  |  |
+| 99-13-12-a-2 | am | 79-1592-5n | 3/22/85 | 5/10/85 |
+| 99-13-12-a-5 | rp | 79-1592-5n | 3/22/85 | 5/10/85 |
+| 99-13-12-a-6 | rn | 79-1592-5n | 3/22/85 | 5/10/85 |
+| 99-13-12-b | am | 79-1592-5n | 3/22/85 | 5/10/85 |
+| 99-13-12-c | am | 79-1592-5n | 3/22/85 | 5/10/85 |
+| 99-14 | rp | 080429 | 7/30/2008 | 8/16/2008 |
+| 99-15 | cr | 901096 | 3/3/92 | 3/20/92 |
+| 99-15 | rp | 080429 | 7/30/2008 | 8/16/2008 |
+| 99-16 | rp | 080429 | 7/30/2008 | 8/16/2008 |
+| 99-17 | rp | 080429 | 7/30/2008 | 8/16/2008 |
+| [Pages 472 to 480 are blank] |  |  |  |  |
 [/TABLE]
 
-Video Services Systems 99 - (HISTORY)
-99-13-12-a-2 am 99-13-12-a-5 rp 99-13-12-a-6 rn 99-13-12-b am 99-13-12-c am 99-14 rp 99-15 cr 99-15 rp 99-16 rp 99-17 rp 79-1592-5n 3/22/85 79-1592-5n 3/22/85 79-1592-5n 3/22/85 79-1592-5n 3/22/85 79-1592-5n 3/22/85 080429 7/30/2008 901096 3/3/92 080429 7/30/2008 080429 7/30/2008 080429 7/30/2008 5/10/85 5/10/85 5/10/85 5/10/85 5/10/85 8/16/2008 3/20/92 8/16/2008 8/16/2008 8/16/2008
-99 - (HISTORY) Video Services Systems
 
 # CHAPTER 100: PUBLIC PASSENGER VEHICLE REGULATIONS
 
@@ -9110,37 +9116,66 @@ b-2. Evidence of financial responsibility as required under s. 100-53, issued to
 [Pages 508 to 524 blank.]
 
 # CHAPTER 101: TRAFFIC CODE
-TABLE 101-20.7
 
-[TABLE toc-ch101: (untitled)]
+[TABLE toc-ch101: TABLE]
 |  |  |
 | --- | --- |
-| 101-1 | Title and Adoption of State 101-20.8 Laws |
+| 101-1 | Title and Adoption of State Laws |
 | 101-2 | Display of Registration Plates |
-| 101-3 | Rules of the Road 101-21 |
-| 101-3.5 | Operators to be Licensed 101-21.5 |
+| 101-3 | Rules of the Road |
+| 101-3.5 | Operators to be Licensed |
 | 101-4 | Equipment of Vehicles |
-| 101-4.5 | Adoption of State Administrative 101-22 Code for Vehicle Equipment and Safety Standards 101-22.5 |
-| 101-4.7 | Adoption of State Code for Leasing of Vehicles by Private 101-23 Carriers 101-23.2 |
+| 101-4.5 | Adoption of State Administrative Code for Vehicle Equipment and Safety Standards |
+| 101-4.7 | Adoption of State Code for Leasing of Vehicles by Private Carriers |
 | 101-5 | Size, Weight and Load |
-| 101-5.5 | Excessive Size, Weight and 101-23.5 Load Permit 101-23.7 |
-| 101-6 | Designation of No Passing Zones 101-24 |
+| 101-5.5 | Excessive Size, Weight and Load Permit |
+| 101-6 | Designation of No Passing Zones |
 | 101-7 | Designation of Crosswalks |
-| 101-8 | Designation of Safety Zones 101-24.1 |
-| 101-9 | Designation of Prohibited 101-24.2 Pedestrian Crossings 101-24.5 |
-| 101-9.5 | Designation of Locations Where 101-24.7 Loitering or Standing is 101-24.9 Prohibited upon Street Medians 101-25 |
-| 101-10 | Designation and Marking of 101-25.5 Intersections and Other Locations Where Right Turns 101-25.7 Are Prohibited |
-| 101-11 | Designation and Marking of Intersections and Other 101-26 Locations Where Left Turns 101-26.7 Are Prohibited 101-27 |
-| 101-12 | Designation of Locations 101-27.5 Where Special Vehicular Traffic Movement is Required; U Turns; Lanes 101-27.7 |
+| 101-8 | Designation of Safety Zones |
+| 101-9 | Designation of Prohibited Pedestrian Crossings |
+| 101-9.5 | Designation of Locations Where Loitering or Standing is Prohibited upon Street Medians |
+| 101-10 | Designation and Marking of Intersections and Other Locations Where Right Turns Are Prohibited |
+| 101-11 | Designation and Marking of Intersections and Other Locations Where Left Turns Are Prohibited |
+| 101-12 | Designation of Locations Where Special Vehicular Traffic Movement is Required; U Turns; Lanes |
 | 101-13 | Designation and Marking of Speed Zones |
-| 101-14 | Temporary Signs and Signals 101-27.8 |
-| 101-15 | Installation of Yield Right-of- way Signs 101-28 |
-| 101-16 | Installation of Stop Signs and Through Highway Signs 101-29 |
+| 101-14 | Temporary Signs and Signals |
+| 101-15 | Installation of Yield Right-of- way Signs |
+| 101-16 | Installation of Stop Signs and Through Highway Signs |
 | 101-17 | Service Road Stop Signs |
-| 101-18 | Heavy Traffic of 3 Tons and 101-30 Over |
-| 101-19 | Temporary Restrictions on 101-31 Heavy Trucking |
-| 101-20 | Unnecessary Vehicle Noises 101-32 Prohibited |
-| 101-20.5 | Cruising Prohibited Spectating at Illegal Race Contest or Exhibition of Speed Prohibited Acts in Street Takeovers, Racing, and Stunt Driving Emergency Traffic Powers Designation and Marking of Bicycle and/or Bus Lanes Designation of One-way Streets, Alleys and Driveways Parking and Traffic Restricted in Recreational Areas Erection of Parking Signs Vehicles Prohibited from Parking or Standing Parking on Private Property Loading and Unloading Zone Permits Creation and Marking of Tow-away Zones Blocking a Driveway Blocking Traffic Vehicle Identification Numbers Unregistered Motor Vehicles Impounding Vehicles Used in Reckless Driving Offenses Towing Away of Vehicles Contract for Towing Away of Vehicles Authority to Remove, Impound or Dispose of Motor Vehicles for Nonmoving Traffic Violations Snow Emergency Parking Street Sweeping Streets All Night Parking Residential Daytime Parking Privilege for Nonconforming Residential Uses Residential Daytime Parking Privilege for Commuter Parking Impacted Areas Electric Vehicle Recharging Stations Time Limits on Parking Regulations Vehicles for Sale on Public Property Leaving of Ignition Keys in a Parked Auto Civil Defense Emergency Regulations Parking Meter Regulations and Zones |
+| 101-18 | Heavy Traffic of 3 Tons and Over |
+| 101-19 | Temporary Restrictions on Heavy Trucking |
+| 101-20 | Unnecessary Vehicle Noises Prohibited |
+| 101-20.5 | Cruising Prohibited |
+| 101-20.7 | Spectating at Illegal Race Contest or Exhibition of Speed |
+| 101-20.8 | Prohibited Acts in Street Takeovers, Racing, and Stunt Driving |
+| 101-21 | Emergency Traffic Powers |
+| 101-21.5 | Designation and Marking of Bicycle and/or Bus Lanes |
+| 101-22 | Designation of One-way Streets, Alleys and Driveways |
+| 101-22.5 | Parking and Traffic Restricted in Recreational Areas |
+| 101-23 | Erection of Parking Signs |
+| 101-23.2 | Vehicles Prohibited from Parking or Standing |
+| 101-23.5 | Parking on Private Property |
+| 101-23.7 | Loading and Unloading Zone Permits |
+| 101-24 | Creation and Marking of Tow-away Zones |
+| 101-24.1 | Blocking a Driveway |
+| 101-24.2 | Blocking Traffic |
+| 101-24.5 | Vehicle Identification Numbers |
+| 101-24.7 | Unregistered Motor Vehicles |
+| 101-24.9 | Impounding Vehicles Used in Reckless Driving Offenses |
+| 101-25 | Towing Away of Vehicles |
+| 101-25.5 | Contract for Towing Away of Vehicles |
+| 101-25.7 | Authority to Remove, Impound or Dispose of Motor Vehicles for Nonmoving Traffic Violations |
+| 101-26 | Snow Emergency Parking |
+| 101-26.7 | Street Sweeping Streets |
+| 101-27 | All Night Parking |
+| 101-27.5 | Residential Daytime Parking Privilege for Nonconforming Residential Uses |
+| 101-27.7 | Residential Daytime Parking Privilege for Commuter Parking Impacted Areas |
+| 101-27.8 | Electric Vehicle Recharging Stations |
+| 101-28 | Time Limits on Parking Regulations |
+| 101-29 | Vehicles for Sale on Public Property |
+| 101-30 | Leaving of Ignition Keys in a Parked Auto |
+| 101-31 | Civil Defense Emergency Regulations |
+| 101-32 | Parking Meter Regulations and Zones |
 | 101-32.4 | Damaging or Tampering With Parking Meters or Space Markers |
 | 101-33 | Parking Lot and Off-street Parking Regulations |
 | 101-33.5 | City-Owned Bicycle Lockers |
@@ -10214,7 +10249,6 @@ e. Without a functioning muffler.
 ### 102-27. Equipment on Snowmobiles.
 Any snowmobile crossing or driving along the right-of-way, operated during hours of darkness, shall display a lighted head lamp and tail lamp.
 [HISTORY ch. 102] For legislative history of chapter 102 contact the Municipal Research Library.
-102 -- Bicycles and Snowmobiles
 
 # CHAPTER 104: FIRE SAFETY
 
@@ -11841,8 +11875,6 @@ d-1. Upon revocation of any amusement machine distributor license, the license s
 d-2. No licensee shall refuse to surrender the license upon request by the common council. Each day of refusal shall constitute a separate offense.
 d-3. A reversal of a judgment or conviction upon appeal, and the filing of a certified copy of the judgment of appeal and reversal with the city clerk, by the chief of police or any interested party, shall operate as a reinstatement of the license, and the city clerk shall thereupon return to the licensee the license pursuant to this paragraph.
 9. PENALTY. Any person who violates this section shall be fined not less than $25 nor more than $500 or, in default of payment thereof, be imprisoned in the county jail or house of correction of Milwaukee county not more than 90 days for each offense, and a separate offense shall be regarded as committed each day the violation continues.
-107-Gambling, Amusement Machines, Etc.
-Gambling, Amusement Machines, Etc. 107—(HISTORY)
 
 [TABLE history-ch107: LEGISLATIVE HISTORY CHAPTER 107]
 Abbreviations:
@@ -13460,13 +13492,11 @@ The dock and wharf line of the left bank of the Milwaukee River is hereby establ
 Plankinton avenue; running thence south 34 degrees, 40 minutes, 06 seconds east 255.02 feet to a point on the north line of W. Wisconsin avenue, distant 175.00 feet easterly from the northeast corner of N. Plankinton avenue and W. Wisconsin avenue; running thence south 18 degrees, 36 minutes, 46 seconds east 84.57 feet to a point on the south line of W. Wisconsin avenue, distant 168.00 feet easterly from the east line of N. Plankinton avenue; running thence south 00 degrees, 39 minutes, 59 seconds west 120.00 feet to a point; running thence south 02 degrees, 55 minutes, 46 seconds east 254.40 feet to a point; running thence south 04 degrees, 32 minutes, 20 seconds east 46.93 feet to a point on the north line of W. Michigan street, distant 189.53 feet easterly from the east line of N. Plankinton avenue.
 6. W. MICHIGAN STREET TO MENOMONEE RIVER. Beginning at a point on the north line of W. Michigan street, distant 189.53 feet easterly from the east line of N. Plankinton avenue; running thence south 32 degrees, 36 minutes, 54 seconds east 95.34 feet to a point on the south line of W. Michigan street, distant 242.00 feet easterly from the east line of N. Plankinton avenue; running thence south 00 degrees, 46 minutes, 24 seconds west 420.88 feet to a point on the north line of W. Clybourn street, distant 242.00 feet easterly from the east line of N. Plankinton avenue; running thence south 28 degrees, 27 minutes, 23 seconds west 90.79 feet to a point on the south line of W. Clybourn street, distant 200.00 feet easterly from the east line of N. Plankinton avenue; running thence south 08 degrees, 43 minutes, 25 seconds west 506.69 feet to a point on the former south line of W. Fowler street, distant 128.00 feet easterly from the former southeast corner of N. Plankinton avenue and W. Fowler street; running thence south 15 degrees, 54 minutes, 43 seconds west 785.67 feet to a point being the intersection of the right bank of the Milwaukee River and the left bank of the Menomonee River, and distant 272.87 feet from a point on the easterly line of N. Plankinton avenue extended southwesterly, said point being 590.23 feet from the northeast corner of W. Buffalo street and N. Plankinton avenue; running thence south 05 degrees, 04 minutes, 51 seconds east 230.80 feet across the mouth of the Menomonee River to a point, said point being the intersection of the right bank of the Milwaukee River and the right bank of the Menomonee River.
 7. MENOMONEE RIVER TO E. PITTSBURGH AVENUE. Beginning at the intersection of the right bank of the Milwaukee River with the right bank of the Menomonee River, running thence south 00 degrees, 32 minutes, 11 seconds west 196.58 feet to a point; running thence south 24 degrees, 46 minutes, 09 seconds east 137.84 feet to a point; running thence north 89 degrees, 35 minutes, 04 seconds east 62.04 feet to a point; running thence south 01 degrees, 32 minutes, 04 seconds east 3.36 point to a point; running thence north 89 degrees, 35 minutes, 58 seconds east 124.44 feet to a point on the west line of S. Ferry street extended distant 145.58 feet northerly from the north line of E. Seeboth street; running thence north 82 degrees, 11 minutes, 19 seconds east 94.10 feet to a point; running thence south 58 degrees, 44 minutes, 27 seconds east 392.00 feet to a point; running thence south 55 degrees, 42 minutes, 09 seconds east 153.33 feet to a point; running thence south 55 degrees, 05 minutes, 47 seconds east 156.38 feet to a point on the northwesterly line of E. Pittsburgh avenue distant 113.74 feet northeasterly from the northeasterly line of S. Water street; running thence south 40 degrees, 46 minutes, 59 seconds east 80.01 feet to a point on the southeasterly line of E. Pittsburgh avenue, distant 113.04 feet northeasterly from the northeasterly line of S. Water street.
-8. E. PITTSBURGH AVENUE TO E. BRUCE STREET. Beginning at a point on the southeasterly line of W. Pittsburgh avenue, distant 113.04 feet northeasterly from the northeasterly line of S. Water street, running thence south 39 degrees, 52 minutes, 17 seconds east 343.34 feet to a point on the northwesterly line of lot 1, block 64, subdivision of lots 3 and 5, northwest 1/4, section 33, township 7 north, range 22 east, and distant 141.68 feet northeasterly from the northeasterly line of S. Water street; running thence south 40 degrees, 11 minutes, 51 seconds east 348.31 feet to a point; running thence south 76 degrees, 00 minutes, 00 seconds east 11.97 feet to a point; running thence south 40 degrees, 11 minutes, 51 seconds east 96.25 feet to a point on the former southeasterly line of lot 9 in said block 64, and distant 210.97 feet northeasterly
--787-from the northeasterly line of S. Water street; running thence south 35 degrees, 46 minutes, 04 seconds east 114.90 feet to a point; running thence south 30 degrees, 19 minutes, 42 seconds east 74.46 feet to a point on a line which is parallel to and distant 58.10 feet southeasterly from the southeasterly line of lot 2, block 65, subdivision of lots 3 and 5, northwest 1/4, section 33, township 7 north, range 22 east, said point being distant 215.33 feet northeasterly from the northeasterly line of S. Water street; running thence south 31 degrees, 13 minutes, 40 seconds east 653.81 feet to a point on a line parallel to and distant 5.68 feet northwesterly from the northwesterly line of lot 6, block 66, of said subdivision of lots 3 and 5, said point being distant 203.03 feet northeasterly from the northeasterly line of S. Water street; running thence south 12 degrees, 38 minutes, 40 seconds east 256.02 feet to a point on the northerly line of E. Bruce street, distant 121.30 feet from the northeast corner of S. Water street and E. Bruce street.
+8. E. PITTSBURGH AVENUE TO E. BRUCE STREET. Beginning at a point on the southeasterly line of W. Pittsburgh avenue, distant 113.04 feet northeasterly from the northeasterly line of S. Water street, running thence south 39 degrees, 52 minutes, 17 seconds east 343.34 feet to a point on the northwesterly line of lot 1, block 64, subdivision of lots 3 and 5, northwest 1/4, section 33, township 7 north, range 22 east, and distant 141.68 feet northeasterly from the northeasterly line of S. Water street; running thence south 40 degrees, 11 minutes, 51 seconds east 348.31 feet to a point; running thence south 76 degrees, 00 minutes, 00 seconds east 11.97 feet to a point; running thence south 40 degrees, 11 minutes, 51 seconds east 96.25 feet to a point on the former southeasterly line of lot 9 in said block 64, and distant 210.97 feet northeasterly from the northeasterly line of S. Water street; running thence south 35 degrees, 46 minutes, 04 seconds east 114.90 feet to a point; running thence south 30 degrees, 19 minutes, 42 seconds east 74.46 feet to a point on a line which is parallel to and distant 58.10 feet southeasterly from the southeasterly line of lot 2, block 65, subdivision of lots 3 and 5, northwest 1/4, section 33, township 7 north, range 22 east, said point being distant 215.33 feet northeasterly from the northeasterly line of S. Water street; running thence south 31 degrees, 13 minutes, 40 seconds east 653.81 feet to a point on a line parallel to and distant 5.68 feet northwesterly from the northwesterly line of lot 6, block 66, of said subdivision of lots 3 and 5, said point being distant 203.03 feet northeasterly from the northeasterly line of S. Water street; running thence south 12 degrees, 38 minutes, 40 seconds east 256.02 feet to a point on the northerly line of E. Bruce street, distant 121.30 feet from the northeast corner of S. Water street and E. Bruce street.
 
 ### 118-3. Kinnickinnic River (Left Bank of).
 1. The dock and wharf line of the left bank of the Kinnickinnic River in the vicinity of E. Greenfield avenue is established as follows: Beginning at a point in the dock and wharf line, being distant 1603.32 feet easterly along the township line from the northwest corner of section 4, township 6 north, range 22 east and 68.76 feet northerly at right angles to the township line; running thence north 8 degrees, 19 minutes, 55 seconds west 202.01 feet to a point; running thence north 35 degrees, 27 minutes, 20 seconds west 154.06 feet to a point, said point being station number 20 of the government survey of 1906.
 2. Commencing at the northwest corner of the northwest 1/4 of section 4, township 6 north, range 22 east; running thence north 89 degrees, 56 minutes, 29 seconds east 405.45 feet along the north line of said 1/4 section to a point; running thence south 00 degrees, 46 minutes, 58 seconds west 16.00 feet to a point; running thence north 89 degrees, 56 minutes, 29 seconds east 1164.53 feet to the point of beginning of bulkhead line being described; running thence south 21 degrees, 32 minutes, 49 seconds west 825.49 feet along the bulkhead line to its terminus.
-11/5//2010
 
 ### 118-3.2. Kinnickinnic River (Westerly and Northwesterly Dock Line of).
 Commencing at station A of the westerly dock line of the Kinnickinnic river, being station number 22 of the westerly dock line of the Milwaukee river, being also a point distant 1604.32 feet easterly along township line from the northwest corner of northwest 1/4, section 4, township 6 north, range 22 east, and 68.78 feet northerly at right angles to township line; running thence southwesterly 1296.16 feet to a point which is the intersection of the center line of the Chicago and Northwestern Railway Co. right of way with the former dock line between stations C and D as created by subdivision C of ordinance file number 8011, passed December 21, 1914; thence south 20 degrees, 52 minutes, 35 seconds west 1802.33 feet to station D; thence south 44 degrees, 54 minutes, 37 seconds west, 85.78 feet to station east; thence south 61 degrees, 05 minutes, 0 seconds west, 360.00 feet to station F, being a point on the easterly line of S. Kinnickinnic avenue; thence south 68 degrees, 28 minutes, 50 seconds west, 125.82 feet to station G, being a point on the east line of the right of way of the Chicago, Milwaukee, St. Paul and Pacific Railroad Company; thence north 85 degrees, 18 minutes, 08 seconds west, 591.33 feet to station H, being a point on the east line of S. First street; thence north 88 degrees, 45 minutes, 21 seconds west, 76 feet to station I, being a point on the west line of S. First street; thence south 81 degrees, 29 minutes, 26 seconds west, 800 feet to station J; thence south 1 degree, 19 seconds west, 1114.02 feet to station K; thence south 31 degrees, 45 minutes, 18 seconds east, 1379.45 feet to station L; thence south 00 degrees, 49 minutes, 16 seconds west, 898.56 feet to station M, being a point 1208 feet south of the center line of W. Lincoln avenue or the south line of the southeast 1/4 of section 5, township 6 north, range 22 east.
