@@ -373,6 +373,9 @@ def build_rows(chars: list[dict]) -> list[Row]:
     return rows
 
 
+_TITLE_ABBREV = {"wis", "stats", "st", "no", "nos", "co", "inc", "ch", "sec", "s", "ss", "adm", "dept", "vs", "etc", "sub", "par", "subd", "art", "ord"}
+
+
 def _looks_like_content(row: "Row", profile: Profile) -> bool:
     """A header-zone row that is really content and must never be removed:
     it holds a bold section heading ("99-9. Title"), it is a chapter,
@@ -387,6 +390,17 @@ def _looks_like_content(row: "Row", profile: Profile) -> bool:
         need_bold = bool((hcfg.get("section") or {}).get("require_bold", True))
         if any((w.bold or not need_bold) and w.text.endswith(".") and rx.match(w.text) for w in row.words):
             return True
+        # A heading without the period after its number ("99-99 Title.") has a
+        # bold title that closes with a period; a running header ("99-99 Chapter
+        # Name") does not. Abbreviations such as "Etc." do not close a title.
+        ws = row.words
+        if ws and (ws[0].bold or not need_bold) and rx.match(ws[0].text):
+            for w in ws[1:12]:
+                if not (w.bold or not need_bold):
+                    break
+                stem = w.text[:-1].lower().strip("(\"'“”")
+                if w.text.endswith(".") and len(stem) > 1 and stem not in _TITLE_ABBREV:
+                    return True
     line_rxs = [hcfg[k]["line"] for k in ("chapter", "subchapter") if hcfg.get(k)]
     line_rxs += [b["line"] for b in hcfg.get("bold_lines") or []]
     if any(re.match(rx, row.text) for rx in line_rxs):

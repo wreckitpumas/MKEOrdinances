@@ -18,6 +18,12 @@ header:
     # Text, then the number at the end. Never a body line ending in a citation
     # ("... in s. 99-9") and never a number followed by a period.
     - '^(?!.*\bss?\.\s+\d[\w.\-]*$)\S.*\s\d+[A-Za-z]?(?:-[\w.()]*)+(?:\s*\((?:HISTORY|History)\))?(?<!\.)$'
+    # Spaced, doubled or long dashes and (HISTORY)/(Table) markers (found by the skill
+    # test run): "80--Nuisances", "92 -- Mobile and Secondhand Sales",
+    # "99 - (HISTORY) Video Services Systems", "107-Gambling, Amusement Machines, Etc."
+    - '^\d+[A-Za-z]?\s*[-–—]{1,2}\s*(?:\((?:HISTORY|History|Table)\)\s*)?[A-Z][^.]*(?:Etc\.)?$'
+    # "Video Services Systems 99 -- (HISTORY)", "License and Permit Fees 81 - (Table)"
+    - '^[A-Z][^.]*?(?:Etc\.)?\s+\d+[A-Za-z]?\s*[-–—]{1,2}\s*\((?:HISTORY|History|Table)\)$'
     # "63-Parks and Parkways"
     # "63-Parks and Parkways", "59 - Health Department"
     - '^\d+[A-Za-z]?\s*-\s*[A-Z][^.]*$'
@@ -29,9 +35,9 @@ footer:
   last_rows_any_position: 2
   patterns:
     # "-72- 11/21/2023", "11/21/2023 -73-", "-38a- 7/27/2010", "9/19/2023 - 360 -", "-i- 4/7/2025"
-    - '^-\s*[\divxlc]+[A-Za-z]?\s*-\s+\d{1,2}/\d{1,2}/\d{2,4}$'
+    - '^-\s*[\divxlc]+[A-Za-z]?\s*-\s+\d{1,2}/+\d{1,2}/+\d{2,4}$'
     # The closing dash is sometimes missing: "11/22/2016 -602" (survey: V1 p486)
-    - '^\d{1,2}/\d{1,2}/\d{2,4}\s+-\s*[\divxlc]+[A-Za-z]?\s*-?$'
+    - '^\d{1,2}/+\d{1,2}/+\d{2,4}\s+-\s*[\divxlc]+[A-Za-z]?\s*-?$'
     - '^-\s*[\divxlc]+[A-Za-z]?\s*-$'
     # Front matter roman numeral page numbers: "v", "vi"
     - '^[ivxlc]+$'
@@ -76,6 +82,8 @@ history:
   # These may also begin mid-paragraph; the note is split off at the match.
   inline_patterns:
     - '\((?:HISTORY|History):'
+    # Old-style source citation ending a paragraph: "(File #9722, Oct. 25, 1915.)"
+    - '\((?:File|Ch\. Ord\.) #[\w\-]+,[^()]*\d{4}\.\)\s*$'
     # Subsection history at the end of a paragraph: "(Sub. 8 rc. File #900632, ... 1990.)"
     - '\(Subs?\. [\w.,&\- ]+ (?:am|rc|cr|rn|ra|rp|rec|ren)\.[^()]*\)\s*$'
     - '\((?:Cr|Sub\. \d+ rec)\. Ord\. '

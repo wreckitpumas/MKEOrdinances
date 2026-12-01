@@ -138,6 +138,27 @@ def test_section_heading_without_period_after_number(tmp_path):
     assert "999-4 Placeholder Chapter" not in "\n".join(lines)
 
 
+def test_period_less_heading_at_top_of_page_is_not_taken_for_header(tmp_path):
+    prof, _ = profile_with(
+        tmp_path,
+        headings__section__first_word=r"^\d+(?:-\d+)+\.?$",
+        header__patterns=[OLD_LENIENT_HEADER],
+        header__max_words=10,
+    )
+    pdf = tmp_path / "e2.pdf"
+    d = Doc(pdf, header="999-4 Placeholder Chapter", header_bold=True)
+    d.heading_line("999-3. Placeholder Third.")
+    d.paragraph(FILLER)
+    d.new_page()
+    d.y = 58  # inside the header zone, right below the bold running header
+    d.heading_line("999-5 Placeholder Fifth.")
+    d.paragraph(FILLER)
+    d.save()
+    lines = run(pdf, prof, tmp_path).doc.text.splitlines()
+    assert "### 999-5 Placeholder Fifth." in lines
+    assert "999-4 Placeholder Chapter" not in "\n".join(lines)
+
+
 # ---------------------------------------------------------------------------
 # Cause B: a heading line at the bottom of a page was joined with the first
 # line of the next page and stopped being a heading (Salary pay ranges).
