@@ -108,3 +108,5 @@ inventory:
       match: id
     - pattern: '^(CHAPTER \d+[A-Z]?)$'
       match: text
+      # "LEGISLATIVE HISTORY" / "CHAPTER 63" is the title of a history table.
+      exclude_after: '^LEGISLATIVE HISTORY$'

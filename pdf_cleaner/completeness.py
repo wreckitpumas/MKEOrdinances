@@ -116,7 +116,7 @@ def missing_from_inventory(cands: list[dict], manifest: dict) -> list[dict]:
         if c["match"] == "id":
             ok = c["key"] in ids
         else:  # "PART II" matches the heading "PART II – ADMINISTRATION"
-            ok = any(t == c["key"] or t.startswith(c["key"] + " ") for t in texts)
+            ok = any(t == c["key"] or (t.startswith(c["key"]) and not t[len(c["key"])].isalnum()) for t in texts)
         if ok or (c["key"], c["page"]) in seen:
             continue
         seen.add((c["key"], c["page"]))
