@@ -1,0 +1,1428 @@
+# Lines removed by pdf_cleaner (page, kind, flag, text). SUSPICIOUS lines may be content.
+
+p3	footer	ok	-i- 4/22/2025
+p4	footer	ok	4/22/2025 -ii-
+p5	footer	ok	-iii- 9/23/2025
+p6	footer	ok	9/23/2025 -iv-
+p6	placeholder	ok	[This page is blank.]
+p7	footer	ok	v
+p8	footer	ok	vi
+p9	header	ok	General Provisions 50-1
+p9	footer	ok	-1- 1/17/2024
+p10	header	ok	50-4 General Provisions
+p10	footer	ok	1/17/2024 -2-
+p11	header	ok	General Provisions 50-6
+p11	footer	ok	-3- 6/20/2023
+p12	header	ok	50-8 General Provisions
+p12	footer	ok	6/20/2023 -4-
+p13	header	ok	General Provisions 50-16
+p13	footer	ok	-5- 7/28/2020
+p14	header	ok	50-25-3 General Provisions
+p14	footer	ok	7/28/2020 -6-
+p15	header	ok	General Provisions 50-31
+p15	footer	ok	-7- 1/17/2024
+p16	header	ok	50-42 General Provisions
+p16	footer	ok	1/17/2024 -8-
+p17	header	ok	General Provisions 50-67
+p17	footer	ok	-9- 12/17/2024
+p18	header	ok	50-75 General Provisions
+p18	footer	ok	12/17/2024 -10-
+p18	placeholder	ok	[Pages 11-70 are blank.]
+p19	header	ok	Health Department 59-3
+p19	footer	ok	-71- 11/21/2023
+p20	header	ok	59-7- Health Department
+p20	footer	ok	11/21/2023 -72-
+p21	header	ok	Health Department 59-10
+p21	footer	ok	-73- 11/21/2023
+p22	header	ok	59 - Health Department
+p22	footer	ok	11/21/2023 -74-
+p22	placeholder	ok	[Pages 74 to 80 are blank.]
+p23	header	ok	Health-Related Fees 60-1
+p23	footer	ok	-81- 2/10/2026
+p24	header	ok	60-2 Health-Related Fees
+p24	footer	ok	2/10/2026 -82-
+p25	header	ok	Health-Related Fees 60-9
+p25	footer	ok	-83- 12/17/2024
+p26	header	ok	60-43 Health-Related Fees
+p26	footer	ok	12/17/2024 -84-
+p27	header	ok	Health-Related Fees 60-67
+p27	footer	ok	-85- 11/7/2025
+p28	header	ok	60-83 Health-Related Fees
+p28	footer	ok	11/7/2025 -86-
+p28	placeholder	ok	[Pages 87-100 are blank.]
+p29	header	ok	Penalties For Health-Related Violations 61-1
+p29	footer	ok	-101- 4/22/2025
+p30	header	ok	61-14 Penalties For Health-Related Violations
+p30	footer	ok	4/22/2025 -102-
+p30	placeholder	ok	[Pages 103-104 are blank.]
+p31	header	ok	Communicable Diseases 62-1
+p31	footer	ok	-105- 1/18/2022
+p32	header	ok	62-5 Communicable Diseases
+p32	footer	ok	1/18/2022 -106-
+p33	header	ok	Communicable Diseases 62-9
+p33	footer	ok	-107- 1/18/2022
+p34	header	ok	62-10 Communicable Diseases
+p34	footer	ok	1/18/2022 -108-
+p35	header	ok	Communicable Diseases 62-17
+p35	footer	ok	-109- 1/18/2022
+p36	header	ok	62 - Communicable Diseases
+p36	footer	ok	1/18/2022 -110-
+p36	placeholder	ok	Pages 110-112 are blank.
+p37	header	ok	Parks and Parkways 63-1
+p37	footer	ok	-113- 1/15/2013
+p38	header	ok	63-5 Parks and Parkways
+p38	footer	ok	1/15/2013 -114-
+p39	header	ok	63-23 Parks and Parkways
+p39	footer	ok	-115- 1/15/2013
+p40	header	ok	63-- Parks and Parkways
+p40	footer	ok	1/15/2013 -116-
+p40	placeholder	ok	[This page blank]
+p41	header	ok	Parks and Parkways 63-(HISTORY)
+p41	footer	ok	-117- 1/15/2013
+p42	header	ok	63-Parks and Parkways
+p42	footer	ok	1/15/2013 -118-
+p42	placeholder	ok	[Pages 118 to 120 are blank]
+p43	header	ok	Campgrounds 64-1
+p43	footer	ok	-121- 12/17/2024
+p44	header	ok	64 - Campgrounds
+p44	footer	ok	12/17/2024 -122-
+p44	placeholder	ok	[This page is blank.]
+p45	header	ok	Toxic and Hazardous Substances 66-10
+p45	footer	ok	-123- 11/4/2026
+p46	header	ok	66-12 Toxic and Hazardous Substances
+p46	footer	ok	11/4/2026 -124-
+p47	header	ok	Toxic and Hazardous Substances 66-12-5.5
+p47	footer	ok	-125- 12/17/2024
+p48	header	ok	66-12-9 Toxic and Hazardous Substances
+p48	footer	ok	12/17/2024 -126-
+p49	header	ok	Toxic and Hazardous Substances 66-19
+p49	footer	ok	-127- 2/7/2017
+p50	header	ok	66--Toxic and Hazardous Substances
+p50	footer	ok	2/7/2017 -128-
+p50	placeholder	ok	[This page blank]
+p51	header	ok	Toxic and Hazardous Substances 66-20
+p51	footer	ok	-129- 9/25/2018
+p52	header	ok	66-21-4 Toxic and Hazardous Substances
+p52	footer	ok	9/25/2018 -130-
+p53	header	ok	Toxic and Hazardous Substances 66-22
+p53	footer	ok	-131- 11/22/2022
+p54	header	ok	66-22-4 Toxic and Hazardous Substances
+p54	footer	ok	11/22/2022 -132-
+p55	header	ok	Toxic and Hazardous Substances 66-22-4.5
+p55	footer	ok	-133- 11/4/2026
+p56	header	ok	66-22-6 Toxic and Hazardous Substances
+p56	footer	ok	11/4/2026 -134-
+p57	header	ok	Toxic and Hazardous Substances 66-22-8
+p57	footer	ok	-135- 7/28/2022
+p58	header	ok	66-22-9 Toxic and Hazardous Substances
+p58	footer	ok	7/28/2022 -136-
+p59	header	ok	Toxic and Hazardous Substances 66-22-12
+p59	footer	ok	-137- 11/22/2022
+p60	header	ok	66-29 Toxic and Hazardous Substances
+p60	footer	ok	11/22/2022 -138-
+p61	header	ok	Toxic and Hazardous Substances 66-30
+p61	footer	ok	-139- 7/9/2019
+p62	header	ok	66 - Toxic and Hazardous Substances
+p62	footer	ok	7/9/2019 -140-
+p62	placeholder	ok	[Pages 140-142 are blank.]
+p63	header	ok	Food License Regulations 68-1
+p63	footer	ok	-143- 7/2/2024
+p64	header	ok	68-1-10 Food License Regulations
+p64	footer	ok	7/2/2024 -144-
+p65	header	ok	Food License Regulations 68-1-29
+p65	footer	ok	-145- 5/31/2023
+p66	header	ok	68-3 Food License Regulations
+p66	footer	ok	5/31/2023 -146-
+p67	header	ok	Food License Regulations 68-7
+p67	footer	ok	-147- 4/17/2018
+p68	header	ok	68-9 Food License Regulations
+p68	footer	ok	4/17/2018 -148-
+p69	header	ok	Food License Regulations 68-9-5
+p69	footer	ok	-149- 4/21/2026
+p70	header	ok	68-11 Food License Regulations
+p70	footer	ok	4/17/2018 -150-
+p71	header	ok	Food License Regulations 68-21
+p71	footer	ok	-151- 4/21/2026
+p72	header	ok	68-23 Food License Regulations
+p72	footer	ok	4/21/2026 -152-
+p73	header	ok	Food License Regulations 68-25
+p73	footer	ok	-153- 4/21/2026
+p74	header	ok	68-27 Food License Regulations
+p74	footer	ok	4/21/2026 -154-
+p75	header	ok	Food License Regulations 68-31
+p75	footer	ok	-155- 11/26/2019
+p76	header	ok	68-35 Food License Regulations
+p76	footer	ok	11/26/2019 -156-
+p77	header	ok	Food License Regulations 68-37
+p77	footer	ok	-157- 9/22/2026
+p78	header	ok	68-37-1-e-2 Food License Regulations
+p78	footer	ok	9/22/2026 -158-
+p79	header	ok	Food License Regulations 68-37-2
+p79	footer	ok	-159- 12/16/2025
+p80	header	ok	68-39 Food License Regulations
+p80	footer	ok	12/16/2025 -160-
+p81	header	ok	Food License Regulations 68-41
+p81	footer	ok	-161- 5/31/2023
+p82	header	ok	68-41-4 Food License Regulations
+p82	footer	ok	5/31/2023 -162-
+p83	header	ok	Food License Regulations 68-43
+p83	footer	ok	-163- 11/4/2026
+p84	header	ok	68-45-2 Food License Regulations
+p84	footer	ok	11/4/2026 -164-
+p84	placeholder	ok	[Pages 165-180 are blank.]
+p85	header	ok	Ice And Water Regulations 73-1
+p85	footer	ok	-181- 4/11/2012
+p86	header	ok	73-12 Ice And Water Regulations
+p86	footer	ok	4/11/2012 -182-
+p87	header	ok	Ice And Water Regulations 73-14
+p87	footer	ok	-183- 2/14/89
+p88	header	ok	73-30 Ice And Water Regulations
+p88	footer	ok	2/14/89 -184-
+p89	header	ok	Ice And Water Regulations 73-30-2
+p89	footer	ok	-185- 4/2/2014
+p90	header	ok	73-- Ice And Water Regulations
+p90	footer	ok	4/2/2014 -186-
+p90	placeholder	ok	[Pages 186-188 are blank]
+p91	header	ok	Miscellaneous Health Provisions 75-01
+p91	footer	ok	-189- 12/17/2024
+p92	header	ok	75-1-6 Miscellaneous Health Provisions
+p92	footer	ok	12/17/2024 -190-
+p93	header	ok	Miscellaneous Health Provisions 75-5
+p93	footer	ok	-191- 11/5/2019
+p94	header	ok	75-5-6 Miscellaneous Health Provisions
+p94	footer	ok	11/5/2019 -192-
+p95	header	ok	Miscellaneous Health Provisions 75-15
+p95	footer	ok	-193- 3/21/2023
+p96	header	ok	75-15-2 Miscellaneous Health Provisions
+p96	footer	ok	3/21/2023 -194-
+p97	header	ok	Miscellaneous Health Provisions 75-15-7
+p97	footer	ok	-195- 3/21/2023
+p98	header	ok	75-15-12 Miscellaneous Health Provisions
+p98	footer	ok	3/21/2023 -196-
+p99	header	ok	Miscellaneous Health Provisions 75-15-14
+p99	footer	ok	-197- 3/21/2023
+p100	header	ok	75-15-15 Miscellaneous Health Provisions
+p100	footer	ok	3/21/2023 -198-
+p101	header	ok	Miscellaneous Health Provisions 75-15-18
+p101	footer	ok	-199- 10/14/2025
+p102	header	ok	75-15-20 Miscellaneous Health Provisions
+p102	footer	ok	10/14/2025 -200-
+p103	header	ok	Miscellaneous Health Provisions 75-17
+p103	footer	ok	-201- 11/21/2023
+p104	header	ok	75-19 Miscellaneous Health Provisions
+p104	footer	ok	11/21/2023 -202-
+p105	header	ok	Miscellaneous Health Provisions 75-20-3
+p105	footer	ok	-202a- 3/21/2023
+p106	header	ok	75-20-7 Miscellaneous Health Provisions
+p106	footer	ok	3/21/2023 -202b-
+p107	header	ok	Miscellaneous Health Provisions 75-20-8
+p107	footer	ok	-202c- 3/21/2023
+p108	header	ok	75-20-13 Miscellaneous Health Provisions
+p108	footer	ok	3/21/2023 -202d-
+p109	header	ok	Miscellaneous Health Provisions 75-21
+p109	footer	ok	-202e- 3/21/2023
+p110	header	ok	75-21-2 Miscellaneous Health Provisions
+p110	footer	ok	3/21/2023 -202f-
+p111	header	ok	Miscellaneous Health Provisions 75-23
+p111	footer	ok	-202g- 6/24/2025
+p112	header	ok	75-23-3 Miscellaneous Health Provisions
+p112	footer	ok	6/24/2025 -202h-
+p113	header	ok	Miscellaneous Health Provisions 75-23-7.3
+p113	footer	ok	-202i- 6/24/2025
+p114	header	ok	75-23-8 Miscellaneous Health Provisions
+p114	footer	ok	6/24/2025 -202j-
+p115	header	ok	Miscellaneous Health Provisions 75-30
+p115	footer	ok	-202k- 6/24/2025
+p116	header	ok	75 - Miscellaneous Health Provisions
+p116	footer	ok	6/24/2025 -202L-
+p116	placeholder	ok	[This page is blank.]
+p117	header	ok	Industrial Health 76-1
+p117	footer	ok	-203- 12/18/98
+p118	header	ok	76-20 Industrial Health
+p118	footer	ok	12/18/98 -204-
+p119	header	ok	Industrial Health 76-20-2
+p119	footer	ok	-205- 12/17/2024
+p120	header	ok	76-20-6 Industrial Health
+p120	footer	ok	12/17/2024 -206-
+p121	header	ok	Industrial Health 76-20-9
+p121	footer	ok	-207- 1/19/2011
+p122	header	ok	76-21 Industrial Health
+p122	footer	ok	1/19/2011 -208-
+p123	header	ok	76-21-3 Industrial Health
+p123	footer	ok	-208a- 7/30/2008
+p124	header	ok	76-(HISTORY) Industrial Health
+p124	footer	ok	7/30/2008 -208b-
+p125	header	ok	Drugs and Poisons 77-1
+p125	footer	ok	-209- 7/12/2006
+p126	header	ok	77-6 Drugs and Poisons
+p126	footer	ok	7/12/2006 -210-
+p127	header	ok	Drugs and Poisons 77--(HISTORY)
+p127	footer	ok	-210a- 7/12/2006
+p128	header	ok	77-- Drugs and Poisons
+p128	footer	ok	7/12/2006 -210b-
+p128	placeholder	ok	[This page blank]
+p129	header	ok	Animals 78-1
+p129	footer	ok	-211- 7/14/2026
+p130	header	ok	78-1-5 Animals
+p130	footer	ok	7/14/2026 -212-
+p131	header	ok	Animals 78-1-14
+p131	footer	ok	-213- 7/14/2026
+p132	header	ok	78-3 Animals
+p132	footer	ok	7/14/2026 -214-
+p133	header	ok	Animals 78-5-3
+p133	footer	ok	-215- 7/14/2026
+p134	header	ok	78-5.5 Animals
+p134	footer	ok	7/14/2026 -216-
+p135	header	ok	Animals 78-6
+p135	footer	ok	-216a- 7/14/2026
+p136	header	ok	78-6-3 Animals
+p136	footer	ok	7/14/2026 -216b-
+p137	header	ok	Animals 78-6.5
+p137	footer	ok	-217- 2/10/2026
+p138	header	ok	78-7 Animals
+p138	footer	ok	2/10/2026 -218-
+p139	header	ok	Animals 78-7-3
+p139	footer	ok	-219- 2/10/2026
+p140	header	ok	78-9 Animals
+p140	footer	ok	2/10/2026 -220-
+p141	header	ok	Animals 78-11
+p141	footer	ok	-220a- 2/10/2026
+p142	header	ok	78-19 Animals
+p142	footer	ok	2/10/2026 -220b-
+p143	header	ok	Animals 78-21
+p143	footer	ok	-220c- 7/14/2026
+p144	header	ok	78-23-4 Animal
+p144	footer	ok	7/14/2026 -220d-
+p145	header	ok	Animals 78-25
+p145	footer	ok	-220e- 7/14/2026
+p146	header	ok	78-25-2 Animals
+p146	footer	ok	7/14/2026 -220f-
+p147	header	ok	Animals 78-27
+p147	footer	ok	-220g- 7/14/2026
+p148	header	ok	78-31-3 Animals
+p148	footer	ok	7/14/2026 -220h-
+p149	header	ok	Animals 78-33
+p149	footer	ok	-220i- 7/14/2026
+p150	header	ok	78-39 Animals
+p150	footer	ok	7/14/2026 -220j-
+p151	header	ok	Animals 78-55-2
+p151	footer	ok	-220k- 7/14/2026
+p152	header	ok	78-55-7 Animals
+p152	footer	ok	7/14/2026 -220L-
+p153	header	ok	Solid Waste Regulations 79-1
+p153	footer	ok	-221- 7/14/2026
+p154	header	ok	79-1-5.5 Solid Waste Regulations
+p154	footer	ok	7/14/2026 -222-
+p155	header	ok	Solid Waste Regulations 79-2
+p155	footer	ok	-223- 7/15/2025
+p156	header	ok	79-3 Solid Waste Regulations
+p156	footer	ok	7/15/2025 -224-
+p157	header	ok	Solid Waste Regulations 79-4
+p157	footer	ok	-225- 1/17/2024
+p158	header	ok	79-4-1.3 Solid Waste Regulations
+p158	footer	ok	1/17/2024 -226-
+p159	header	ok	Solid Waste Regulations 79-4-1.5
+p159	footer	ok	-227- 1/17/2024
+p160	header	ok	79-5 Solid Waste Regulations
+p160	footer	ok	1/17/2024 -228-
+p161	header	ok	Solid Waste Regulations 79-6.5
+p161	footer	ok	-228a- 6/23/2026
+p162	header	ok	79-7 Solid Waste Regulations
+p162	footer	ok	6/23/2026 -228b-
+p163	header	ok	Solid Waste Regulations 79-8
+p163	footer	ok	-228c- 11/4/2026
+p164	header	ok	79-11 Solid Waste Regulations
+p164	footer	ok	11/4/2026 -228d-
+p165	header	ok	Solid Waste Regulations 79-15
+p165	footer	ok	-228e- 11/4/2026
+p166	header	ok	79-17 Solid Waste Regulations
+p166	footer	ok	11/4/2026 -228f-
+p167	header	ok	Solid Waste Regulations 79-21
+p167	footer	ok	-228g- 6/23/2026
+p168	header	ok	79-25 Solid Waste Regulations
+p168	footer	ok	6/23/2026 -228h-
+p169	header	ok	Solid Waste Regulations 79-35
+p169	footer	ok	-228i- 6/23/2026
+p170	header	ok	79-41 Solid Waste Regulations
+p170	footer	ok	6/23/2026 -228j-
+p171	header	ok	Solid Waste Regulations 79-47-3
+p171	footer	ok	-228k- 6/23/2026
+p172	header	ok	79-Solid Waste Regulations
+p172	footer	ok	6/23/2026 -228L-
+p172	placeholder	ok	[This page is blank.]
+p173	header	ok	Nuisances 80-1
+p173	footer	ok	-229- 7/31/2025
+p174	header	ok	80-2 Nuisances
+p174	footer	ok	7/31/2025 -230-
+p175	header	ok	Nuisances 80-6
+p175	footer	ok	-231- 10/31/2023
+p176	header	ok	80-8 Nuisances
+p176	footer	ok	10/31/2023 -232-
+p177	header	ok	Nuisances 80-10-3
+p177	footer	ok	-232a- 12/17/2024
+p178	header	ok	80 - Nuisances
+p178	footer	ok	12/17/2024 -232b-
+p178	placeholder	ok	[This page is blank.]
+p179	header	ok	Nuisances 80-10-3-b
+p179	footer	ok	-233- 6/20/2023
+p180	header	ok	80-10-4 Nuisances
+p180	footer	ok	6/20/2023 -234-
+p181	header	ok	Nuisances 80-11
+p181	footer	ok	-235- 12/17/2024
+p182	header	ok	80-13 Nuisances
+p182	footer	ok	12/17/2024 -236-
+p183	header	ok	Nuisances 80-15
+p183	footer	ok	-237- 9/22/2026
+p184	header	ok	80-19 Nuisances
+p184	footer	ok	9/22/2026 -238-
+p185	header	ok	Nuisances 80-22
+p185	footer	ok	-238a- 11/4/2026
+p186	header	ok	80-31 Nuisances
+p186	footer	ok	11/4/2026 -238b-
+p187	header	ok	Nuisances 80-45
+p187	footer	ok	-239- 11/4/2026
+p188	header	ok	80-46 Nuisances
+p188	footer	ok	11/4/2026 -240-
+p189	header	ok	Nuisances 80-49
+p189	footer	ok	-241- 11/4/2026
+p190	header	ok	80-49-3 Nuisances
+p190	footer	ok	11/4/2026 -242-
+p191	header	ok	Nuisances 80-50
+p191	footer	ok	-242a- 11/4/2026
+p192	header	ok	80 - Nuisances
+p192	footer	ok	11/4/2026 -242b-
+p192	placeholder	ok	[This page is blank.]
+p193	header	ok	Nuisances 80-60
+p193	footer	ok	-243- 7/31/2025
+p194	header	ok	80-63-2 Nuisances
+p194	footer	ok	7/31/2025 -244-
+p195	header	ok	Nuisances 80-64
+p195	footer	ok	-245- 7/31/2025
+p196	header	ok	80-66 Nuisances
+p196	footer	ok	7/31/2025 -246-
+p197	header	ok	Nuisances 80-67
+p197	footer	ok	-247- 5/20/2008
+p198	header	ok	80-68 Nuisances
+p198	footer	ok	5/20/2008 -248-
+p199	header	ok	Nuisances 80-70
+p199	footer	ok	-249- 3/3/2020
+p200	header	ok	80-75 Nuisances
+p200	footer	ok	3/3/2020 -250-
+p201	header	ok	Nuisances 80-75-2-b
+p201	footer	ok	-250a- 12/17/2024
+p202	header	ok	80--Nuisances
+p202	footer	ok	12/17/2024 -250b-
+p202	placeholder	ok	[This page is blank.]
+p203	header	ok	Nuisances 80-90
+p203	footer	ok	-250c- 10/15/2019
+p204	header	ok	80 - Nuisances
+p204	footer	ok	10/15/2019 -250d-
+p204	placeholder	ok	[This page is blank.]
+p205	header	ok	License and Permit Fees 81 - (Table)
+p205	footer	ok	-251- 11/7/2025
+p206	header	ok	81 - (Table) License and Permit Fees
+p206	footer	ok	11/7/2025 -252-
+p207	header	ok	License and Permit Fees 81-01
+p207	footer	ok	-253- 1/20/2026
+p208	header	ok	81-1.5 License and Permit Fees
+p208	footer	ok	1/20/2026 -254-
+p209	header	ok	License and Permit Fees 81-9.5
+p209	footer	ok	-255- 6/23/2026
+p210	header	ok	81-15.5 License and Permit Fees
+p210	footer	ok	6/23/2026 -256-
+p211	header	ok	License and Permit Fees 81-24
+p211	footer	ok	-257- 11/7/2025
+p212	header	ok	81-38 License and Permit Fees
+p212	footer	ok	11/7/2025 -258-
+p213	header	ok	License and Permit Fees 81-45
+p213	footer	ok	-259- 11/7/2025
+p214	header	ok	81-50.5 License and Permit Fees
+p214	footer	ok	11/7/2025 -260-
+p215	header	ok	License and Permit Fees 81-52.6
+p215	footer	ok	-261- 11/7/2025
+p216	header	ok	81-55.5 License and Permit Fees
+p216	footer	ok	11/7/2025 -262-
+p217	header	ok	License and Permit Fees 81-57
+p217	footer	ok	-263- 11/7/2025
+p218	header	ok	81-74 License and Permit Fees
+p218	footer	ok	11/7/2025 -264-
+p219	header	ok	License and Permit Fees 81-86
+p219	footer	ok	-265- 11/7/2025
+p220	header	ok	81-102-2 License and Permit Fees
+p220	footer	ok	11/7/2025 -266-
+p221	header	ok	License and Permit Fees 81-102.1
+p221	footer	ok	-267- 5/12/2026
+p222	header	ok	81-102.8 License and Permit Fees
+p222	footer	ok	5/12/2026 -268-
+p223	header	ok	License and Permit Fees 81-109
+p223	footer	ok	-269- 11/7/2025
+p224	header	ok	81-116 License and Permit Fees
+p224	footer	ok	11/7/2025 -270-
+p225	header	ok	License and Permit Fees 81-122
+p225	footer	ok	-271- 1/20/2026
+p226	header	ok	81-135-2 License and Permit Fees
+p226	footer	ok	1/20/2026 -272-
+p226	placeholder	ok	[Pages 273-274 are blank.]
+p227	header	ok	Weights and Measures 82-1
+p227	footer	ok	-275- 7/31/2018
+p228	header	ok	82-2 Weights and Measures
+p228	footer	ok	7/31/2018 -276-
+p229	header	ok	Weights and Measures 82-4
+p229	footer	ok	-277- 9/20/2016
+p230	header	ok	82-8 Weights and Measures
+p230	footer	ok	9/20/2016 -278-
+p231	header	ok	Weights and Measures 82-11
+p231	footer	ok	-279- 7/31/2018
+p232	header	ok	82-14-2 Weights and Measures
+p232	footer	ok	7/31/2018 -280-
+p233	header	ok	Weights and Measures 82-16
+p233	footer	ok	-281- 7/31/2018
+p234	header	ok	82-20 Weights and Measures
+p234	footer	ok	7/31/2018 -282-
+p235	header	ok	Weights and Measures 82-41
+p235	footer	ok	-283- 7/31/2018
+p236	header	ok	82-55 Weights and Measures
+p236	footer	ok	7/31/2018 -284-
+p237	header	ok	Weights and Measures 82-65
+p237	footer	ok	-285- 7/31/2018
+p238	header	ok	82- - Weights and Measures
+p238	footer	ok	7/31/2018 -286-
+p238	placeholder	ok	[Pages 286-292 are blank]
+p239	header	ok	Municipal Identification Card 83-1
+p239	footer	ok	-293- 10/11/2016
+p240	header	ok	83-(HISTORY) Municipal Identification Card
+p240	footer	ok	10/11/2016 -294-
+p241	header	ok	Miscellaneous Licenses 84-7
+p241	footer	ok	-299- 7/2/2024
+p242	header	ok	84-10 Miscellaneous Licenses
+p242	footer	ok	7/2/2024 -300-
+p243	header	ok	Miscellaneous Licenses 84-20
+p243	footer	ok	-301- 1/19/2021
+p244	header	ok	84-20-1.5 Miscellaneous Licenses
+p244	footer	ok	1/19/2021 -302-
+p245	header	ok	Miscellaneous Licenses 84-20-5
+p245	footer	ok	-303- 2/27/2018
+p246	header	ok	84-20-7 Miscellaneous Licenses
+p246	footer	ok	2/27/2018 -304-
+p247	header	ok	Miscellaneous Licenses 84-43
+p247	footer	ok	-305- 3/3/2020
+p248	header	ok	84-45 Miscellaneous Licenses
+p248	footer	ok	3/3/2020 -306-
+p249	header	ok	Miscellaneous Licenses 84-49
+p249	footer	ok	-307- 7/30/2024
+p250	header	ok	84 - Miscellaneous Licenses
+p250	footer	ok	7/30/2024 -308-
+p250	placeholder	ok	[Pages 308 to 322 are blank.]
+p251	header	ok	License and Permit Procedures 85-1
+p251	footer	ok	-323- 2/28/2023
+p252	header	ok	85-2.5 License and Permit Procedures
+p252	footer	ok	2/28/2023 -324-
+p253	header	ok	License and Permit Procedures 85-3
+p253	footer	ok	-325- 2/28/2023
+p254	header	ok	85-4 License and Permit Procedures
+p254	footer	ok	2/28/2023 -326-
+p255	header	ok	License and Permit Procedures 85-4-3
+p255	footer	ok	-327- 2/28/2023
+p256	header	ok	85-5 License and Permit Procedures
+p256	footer	ok	2/28/2023
+p256	footer	ok	-328-
+p257	header	ok	License and Permit Procedures 85-11
+p257	footer	ok	-329- 2/28/2023
+p258	header	ok	85-12.7 License and Permit Procedures
+p258	footer	ok	2/28/2023 -330-
+p259	header	ok	License and Permit Procedures 85-14
+p259	footer	ok	-331- 2/10/2026
+p260	header	ok	85-18 License and Permit Procedures
+p260	footer	ok	2/10/2026 -332-
+p261	header	ok	License and Permit Procedures 85-20
+p261	footer	ok	-333- 6/2/2026
+p262	header	ok	85-23 License and Permit Procedures
+p262	footer	ok	6/2/2026 -334-
+p263	header	ok	License and Permit Procedures 85-24
+p263	footer	ok	-335- 2/28/2023
+p264	header	ok	85-29 License and Permit Procedures
+p264	footer	ok	2/28/2023 -336-
+p265	header	ok	License and Permit Procedures 85-35
+p265	footer	ok	-337- 7/31/2026
+p266	header	ok	85-39-5 License and Permit Procedures
+p266	footer	ok	7/31/2026 -338-
+p267	header	ok	License and Permit Procedures 85-41
+p267	footer	ok	-339- 2/28/2023
+p268	header	ok	85 - License and Permit Procedures
+p268	footer	ok	2/28/2023 -340-
+p268	placeholder	ok	[This page is blank.]
+p269	header	ok	Closing Out Sales 88-1
+p269	footer	ok	-341- 6/7/94
+p270	header	ok	88-1-4 Closing Out Sales
+p270	footer	ok	6/7/94 -342-
+p271	header	ok	Closing Out Sales 88-1-6
+p271	footer	ok	-343- 4/22/2014
+p272	header	ok	88—(HISTORY) Closing Out Sales
+p272	footer	ok	4/22/2014 -344-
+p273	header	ok	Escorts and Escort Services 89-1
+p273	footer	ok	-345- 6/14/2016
+p274	header	ok	89-8 Escorts and Escort Services
+p274	footer	ok	6/14/2016 -346-
+p275	header	ok	Escorts and Escort Services 89-17
+p275	footer	ok	-347- 4/22/2014
+p276	header	ok	89-25 Escorts and Escort Services
+p276	footer	ok	4/22/2014 -348-
+p277	header	ok	Escorts and Escort Services 89--(HISTORY)
+p277	footer	ok	-349- 6/14/2016
+p278	header	ok	89--Escorts and Escort Services
+p278	footer	ok	6/14/2016 -350-
+p278	placeholder	ok	[Pages 350 to 356 are blank]
+p279	header	ok	Liquor and Tavern Regulations 90-1
+p279	footer	ok	-357- 7/31/2025
+p280	header	ok	90-1-4 Liquor and Tavern Regulations
+p280	footer	ok	7/31/2025 -358-
+p281	header	ok	Liquor and Tavern Regulations 90-1-20.5
+p281	footer	ok	-359- 6/2/2026
+p282	header	ok	90-2 Liquor and Tavern Regulations
+p282	footer	ok	6/2/2026 -360-
+p283	header	ok	Liquor and Tavern Regulations 90-4
+p283	footer	ok	-360a- 12/16/2025
+p284	header	ok	90-4-3 Liquor and Tavern Regulations
+p284	footer	ok	12/16/2025 -360b-
+p285	header	ok	Liquor and Tavern Regulations 90-4-6
+p285	footer	ok	-361- 12/16/2025
+p286	header	ok	90 - Liquor and Tavern Regulations
+p286	footer	ok	12/16/2025 -362-
+p286	placeholder	ok	[This page is blank.]
+p287	header	ok	Liquor and Tavern Regulations 90-4-7-b
+p287	footer	ok	-363- 7/2/2024
+p288	header	ok	90-4-7.9 Liquor and Tavern Regulations
+p288	footer	ok	7/2/2024 -364-
+p289	header	ok	Liquor and Tavern Regulations 90-4-10
+p289	footer	ok	-365- 7/2/2024
+p290	header	ok	90-4-12 Liquor and Tavern Regulations
+p290	footer	ok	7/2/2024 -366-
+p291	header	ok	Liquor and Tavern Regulations 90-4.5
+p291	footer	ok	-367- 7/31/2025
+p292	header	ok	90-5-c Liquor and Tavern Regulations
+p292	footer	ok	7/31/2025 -368-
+p293	header	ok	Liquor and Tavern Regulations 90-5-1.5
+p293	footer	ok	-369- 6/2/2026
+p294	header	ok	90-5-5 Liquor and Tavern Regulations
+p294	footer	ok	6/2/2026 -370-
+p295	header	ok	Liquor and Tavern Regulations 90-5-8-a-3
+p295	footer	ok	-371- 7/2/2024
+p296	header	ok	90-5-8-b Liquor and Tavern Regulations
+p296	footer	ok	7/2/2024 -372-
+p297	header	ok	Liquor and Tavern Regulations 90-5-9
+p297	footer	ok	-373- 7/2/2024
+p298	header	ok	90-5.5 Liquor and Tavern Regulations
+p298	footer	ok	7/2/2024 -374-
+p299	header	ok	Liquor and Tavern Regulations 90-7
+p299	footer	ok	-374a- 7/2/2024
+p300	header	ok	90 - Liquor and Tavern Regulations
+p300	footer	ok	7/2/2024 -374b-
+p300	placeholder	ok	[This page is blank.]
+p301	header	ok	Liquor and Tavern Regulations 90-8
+p301	footer	ok	-375- 1/21/2025
+p302	header	ok	90-11-2 Liquor and Tavern Regulations
+p302	footer	ok	1/21/2025 -376-
+p303	header	ok	Liquor and Tavern Regulations 90-11-2-b
+p303	footer	ok	-377- 2/28/2023
+p304	header	ok	90-12 Liquor and Tavern Regulations
+p304	footer	ok	2/28/2023 -378-
+p305	header	ok	Liquor and Tavern Regulations 90-12-3
+p305	footer	ok	-379- 5/4/2021
+p306	header	ok	90-12-5-c Liquor and Tavern Regulations
+p306	footer	ok	5/4/2021 -380-
+p307	header	ok	Liquor and Tavern Regulations 90-13
+p307	footer	ok	-381- 12/13/2016
+p308	header	ok	90-16 Liquor and Tavern Regulations
+p308	footer	ok	12/13/2016 -382-
+p309	header	ok	Liquor and Tavern Regulations 90-19
+p309	footer	ok	-383- 7/31/2026
+p310	header	ok	90-19.5 Liquor and Tavern Regulations
+p310	footer	ok	7/31/2026 -384-
+p311	header	ok	Liquor and Tavern Regulations 90-20
+p311	footer	ok	-385- 12/13/2016
+p312	header	ok	90-25 Liquor and Tavern Regulations
+p312	footer	ok	12/13/2016 -386-
+p313	header	ok	Liquor and Tavern Regulations 90-28
+p313	footer	ok	-387- 11/26/2019
+p314	header	ok	90-28.5 Liquor and Tavern Regulations
+p314	footer	ok	11/26/2019 -388-
+p315	header	ok	Liquor and Tavern Regulations 90-37
+p315	footer	ok	-389- 2/28/2023
+p316	header	ok	90-37-5 Liquor and Tavern Regulations
+p316	footer	ok	2/28/2023 -390-
+p317	header	ok	Liquor and Tavern Regulations 90-37-6
+p317	footer	ok	-391- 2/28/2023
+p318	header	ok	90-37-10 Liquor and Tavern Regulations
+p318	footer	ok	2/28/2023 -392-
+p319	header	ok	Liquor and Tavern Regulations 90-37-11-e
+p319	footer	ok	-393- 11/26/2019
+p320	header	ok	90-39 Liquor and Tavern Regulations
+p320	footer	ok	11/26/2019 -394-
+p320	placeholder	ok	[Pages 395 to 398 are blank.]
+p321	header	ok	Mobile and Secondhand Sales 92-1
+p321	footer	ok	-399- 5/31/2023
+p322	header	ok	92-3 Mobile and Secondhand Sales
+p322	footer	ok	5/31/2023 -400-
+p323	header	ok	Mobile and Secondhand Sales 92-7
+p323	footer	ok	-401- 5/31/2023
+p324	header	ok	92-13 Mobile and Secondhand Sales
+p324	footer	ok	5/31/2023 -402-
+p325	header	ok	Mobile and Secondhand Sales 92-15
+p325	footer	ok	-403- 10/15/2019
+p326	header	ok	92-21 Mobile and Secondhand Sales
+p326	footer	ok	10/15/2019 -404-
+p327	header	ok	Mobile and Secondhand Sales 92-25
+p327	footer	ok	-405- 10/15/2019
+p328	header	ok	92-33 Mobile and Secondhand Sales
+p328	footer	ok	10/15/2019 -406-
+p329	header	ok	Mobile and Secondhand Sales 92-33-9
+p329	footer	ok	-407- 10/15/2019
+p330	header	ok	92-33-9-d Mobile and Secondhand Sales
+p330	footer	ok	10/15/2019 -408-
+p331	header	ok	Mobile and Secondhand Sales 92-35
+p331	footer	ok	-409- 11/26/2024
+p332	header	ok	92 -- Mobile and Secondhand Sales
+p332	footer	ok	11/26/2024 -410-
+p332	placeholder	ok	[This page is blank]
+p333	header	ok	Mobile and Secondhand Sales 92-41
+p333	footer	ok	-411- 11/26/2024
+p334	header	ok	92-47 Mobile and Secondhand Sales
+p334	footer	ok	11/26/2024 -412-
+p335	header	ok	Mobile and Secondhand Sales 92-55
+p335	footer	ok	-412a- 11/26/2024
+p336	header	ok	92 -- Mobile and Secondhand Sales
+p336	footer	ok	11/26/2024 -412b-
+p336	placeholder	ok	[This page is blank.]
+p337	header	ok	Recycling, Salvaging and Towing Regulations 93-1
+p337	footer	ok	-413- 11/26/2024
+p338	header	ok	93-3-7 Recycling, Salvaging and Towing Regulations
+p338	footer	ok	11/26/2024 -414-
+p339	header	ok	Recycling, Salvaging and Towing Regulations 93-5
+p339	footer	ok	-415- 11/26/2024
+p340	header	ok	93-7 Recycling, Salvaging and Towing Regulations
+p340	footer	ok	11/26/2024 -416-
+p341	header	ok	Recycling, Salvaging and Towing Regulations 93-21
+p341	footer	ok	-417- 11/26/2024
+p342	header	ok	93-23 Recycling, Salvaging and Towing Regulations
+p342	footer	ok	11/26/2024 -418-
+p343	header	ok	Recycling, Salvaging and Towing Regulations 93-27
+p343	footer	ok	-418a- 11/26/2024
+p344	header	ok	93 -- Recycling, Salvaging and Towing Regulations
+p344	footer	ok	11/26/2024 -418b-
+p344	placeholder	ok	[This page is blank.]
+p345	header	ok	Recycling, Salvaging and Towing Regulations 93-41
+p345	footer	ok	-419- 2/9/2016
+p346	header	ok	93-43-8 Recycling, Salvaging and Towing Regulations
+p346	footer	ok	2/9/2016 -420-
+p347	header	ok	Recycling, Salvaging and Towing Regulations 93-45
+p347	footer	ok	-421- 4/18/2017
+p348	header	ok	93-47 Recycling, Salvaging and Towing Regulations
+p348	footer	ok	4/18/2017 -422-
+p349	header	ok	Recycling, Salvaging and Towing Regulations 93-47-3
+p349	footer	ok	-423- 11/5/2019
+p350	header	ok	93-49 Recycling, Salvaging and Towing Regulations
+p350	footer	ok	11/5/2019 -424-
+p351	header	ok	Recycling, Salvaging and Towing Regulations 93-49-2
+p351	footer	ok	-425- 7/15/2025
+p352	header	ok	93-- Recycling, Salvaging and Towing Regulations
+p352	footer	ok	7/15/2025 -426-
+p352	placeholder	ok	Pages 426-428 are blank.
+p353	header	ok	Home Improvement Contractors and Salespersons 95-14
+p353	footer	ok	-429- 3/3/2020
+p354	header	ok	95-14-4 Home Improvement Contractors and Salespersons
+p354	footer	ok	3/3/2020 -430-
+p355	header	ok	Home Improvement Contractors and Salespersons 95-14-9
+p355	footer	ok	-431- 2/28/2023
+p356	header	ok	95-14-12 Home Improvement Contractors and Salespersons
+p356	footer	ok	2/28/2023 -432-
+p357	header	ok	Home Improvement Contractors and Salespersons 95-14-12-d-7
+p357	footer	ok	-433- 10/15/2019
+p358	header	ok	95-14-13 Home Improvement Contractors and Salespersons
+p358	footer	ok	10/15/2019 -434-
+p358	placeholder	ok	Pages 435-452 are blank.
+p359	header	ok	Water Supply 97-1
+p359	footer	ok	-453- 10/14/2014
+p360	header	ok	97-6.5 Water Supply
+p360	footer	ok	10/14/2014 -454-
+p361	header	ok	Water Supply 97-10-2
+p361	footer	ok	-455- 10/14/2014
+p362	header	ok	97-12 Water Supply
+p362	footer	ok	10/14/2014 -456-
+p363	header	ok	Water Supply 97-12-7
+p363	footer	ok	-457- 10/16/2018
+p364	header	ok	97--Water Supply
+p364	footer	ok	10/16/2018 -458-
+p365	header	ok	Use and Occupancy of City-Owned
+p365	header	ok	Conduit System 98-1
+p365	footer	ok	-459- 9/23/2025
+p366	header	ok	98-7 Use and Occupancy of City-Owned
+p366	header	ok	Conduit System
+p366	footer	ok	9/23/2025 -460-
+p367	header	ok	Use and Occupancy of City-Owned
+p367	header	ok	Conduit System 98-15
+p367	footer	ok	-461- 9/23/2025
+p368	header	ok	98-21 Use and Occupancy of City-Owned
+p368	header	ok	Conduit System
+p368	footer	ok	9/23/2025 -462-
+p369	header	ok	Use and Occupancy of City-Owned
+p369	header	ok	Conduit System 98-25-3
+p369	footer	ok	-463- 9/23/2025
+p370	header	ok	98 - Use and Occupancy of City-Owned
+p370	header	ok	Conduit System
+p370	footer	ok	9/23/2025 -464-
+p370	placeholder	ok	[Pages 464 to 466 are blank.]
+p371	header	ok	Video Services Systems 99-11
+p371	footer	ok	-467- 7/30/2008
+p372	header	ok	99-11-5-b Video Services Systems
+p372	footer	ok	-468- 7/30/2008
+p373	header	ok	Video Services Systems 99 -- (HISTORY)
+p373	footer	ok	-469- 7/30/2008
+p374	header	ok	99-(HISTORY) Video Services Systems
+p374	footer	ok	7/30/2008 -470-
+p375	header	ok	Video Services Systems 99 - (HISTORY)
+p375	footer	ok	-471- 1/22/2014
+p376	header	ok	99 - (HISTORY) Video Services Systems
+p376	footer	ok	1/22/2014 -472-
+p377	header	ok	Public Passenger Vehicle Regulations 100-1
+p377	footer	ok	-481- 2/6/2018
+p378	header	ok	100-3-6.7 Public Passenger Vehicle Regulations
+p378	footer	ok	2/6/2018 -482-
+p379	header	ok	Public Passenger Vehicle Regulations 100-4
+p379	footer	ok	-483- 2/6/2018
+p380	header	ok	100 - Public Passenger Vehicle Regulations
+p380	footer	ok	2/6/2018 -484-
+p380	placeholder	ok	[This page blank.]
+p381	header	ok	Public Passenger Vehicle Regulations 100-49
+p381	footer	ok	-485- 2/6/2018
+p382	header	ok	100-50-5 Public Passenger Vehicle Regulations
+p382	footer	ok	2/6/2018 -486-
+p383	header	ok	Public Passenger Vehicle Regulations 100-50-8
+p383	footer	ok	-487- 2/6/2018
+p384	header	ok	100-50-13 Public Passenger Vehicle Regulations
+p384	footer	ok	2/6/2018 -488-
+p385	header	ok	Public Passenger Vehicle Regulations 100-50-15
+p385	footer	ok	-489- 5/4/2021
+p386	header	ok	100-51 Public Passenger Vehicle Regulations
+p386	footer	ok	5/4/2021 -490-
+p387	header	ok	Public Passenger Vehicle Regulations 100-51.5
+p387	footer	ok	-491- 2/6/2018
+p388	header	ok	100-51.5-2 Public Passenger Vehicle Regulations
+p388	footer	ok	2/6/2018 -492-
+p389	header	ok	Public Passenger Vehicle Regulations 100-52
+p389	footer	ok	-493- 2/6/2018
+p390	header	ok	100-53 Public Passenger Vehicle Regulations
+p390	footer	ok	2/6/2018 -494-
+p390	placeholder	ok	[Pages 495-496 are blank.]
+p391	header	ok	Public Passenger Vehicle Regulations 100-54
+p391	footer	ok	-497- 7/14/2026
+p392	header	ok	100-54-8 Public Passenger Vehicle Regulations
+p392	footer	ok	7/14/2026 -498-
+p393	header	ok	Public Passenger Vehicle Regulations 100-56
+p393	footer	ok	-499- 7/22/2014
+p394	header	ok	100 - Public Passenger Vehicle Regulations
+p394	footer	ok	7/22/2014 -500-
+p394	placeholder	ok	[This page blank.]
+p395	header	ok	Public Passenger Vehicle Regulations 100-58
+p395	footer	ok	-501- 7/22/2014
+p396	header	ok	100-59-9 Public Passenger Vehicle Regulations
+p396	footer	ok	7/22/2014 -502-
+p397	header	ok	Public Passenger Vehicle Regulations 100-60
+p397	footer	ok	-503- 7/22/2014
+p398	header	ok	100-60-3 Public Passenger Vehicle Regulations
+p398	footer	ok	7/22/2014 -504-
+p399	header	ok	Public Passenger Vehicle Regulations 100-62
+p399	footer	ok	-505- 7/22/2014
+p400	header	ok	100 - Public Passenger Vehicle Regulations
+p400	footer	ok	7/22/2014 -506-
+p400	placeholder	ok	[This page blank.]
+p401	header	ok	Public Passenger Vehicle Regulations 100-70
+p401	footer	ok	-507- 2/6/2018
+p402	header	ok	100 - Public Passenger Vehicle Regulations
+p402	footer	ok	2/6/2018 -508-
+p403	header	ok	Traffic Code 101-Table
+p403	footer	ok	-525- 10/14/2025
+p404	header	ok	101-1 Traffic Code
+p404	footer	ok	10/14/2025 -526-
+p405	header	ok	Traffic Code 101-4
+p405	footer	ok	-527- 5/9/2023
+p406	header	ok	101-5 Traffic Code
+p406	footer	ok	5/9/2023 -528-
+p407	header	ok	Traffic Code 101-6
+p407	footer	ok	-529- 10/11/2016
+p408	header	ok	101-9.5 Traffic Code
+p408	footer	ok	10/11/2016 -530-
+p409	header	ok	Traffic Code 101-13
+p409	footer	ok	-531- 5/30/2018
+p410	header	ok	101-14 Traffic Code
+p410	footer	ok	5/30/2018 -532-
+p411	header	ok	Traffic Code 101-19
+p411	footer	ok	-533- 9/23/2025
+p412	header	ok	101-20.5-2 Traffic Code
+p412	footer	ok	9/23/2025 -534-
+p413	header	ok	Traffic Code 101-20.7
+p413	footer	ok	-535- 9/23/2025
+p414	header	ok	101-20.8 Traffic Code
+p414	footer	ok	9/23/2025 -536-
+p415	header	ok	Traffic Code 101-22
+p415	footer	ok	-536a- 9/23/2025
+p416	header	ok	101 - Traffic Code
+p416	footer	ok	9/23/2025 -536b-
+p417	header	ok	Traffic Code 101-23
+p417	footer	ok	-537- 2/6/2024
+p418	header	ok	101-23-9 Traffic Code
+p418	footer	ok	2/6/2024 -538-
+p419	header	ok	Traffic Code 101-23.2
+p419	footer	ok	-539- 5/31/2023
+p420	header	ok	101-23.7-2 Traffic Code
+p420	footer	ok	5/31/2023 -540-
+p421	header	ok	Traffic Code 101-23.7-6
+p421	footer	ok	-541- 5/31/2023
+p422	header	ok	101-24 Traffic Code
+p422	footer	ok	5/31/2023 -542-
+p423	header	ok	Traffic Code 101-24.1
+p423	footer	ok	-542a- 7/15/2025
+p424	header	ok	101-24.7 Traffic Code
+p424	footer	ok	7/15/2025 -542b-
+p425	header	ok	Traffic Code 101-24.9
+p425	footer	ok	-543- 11/4/2025
+p426	header	ok	101-25.5 Traffic Code
+p426	footer	ok	11/4/2025 -544-
+p427	header	ok	Traffic Code 101-25.7
+p427	footer	ok	-545- 10/14/2025
+p428	header	ok	101-26 Traffic Code
+p428	footer	ok	10/14/2025 -546-
+p429	header	ok	Traffic Code 101-26.7
+p429	footer	ok	-546a- 10/14/2025
+p430	header	ok	101-27-a-2-e Traffic Code
+p430	footer	ok	10/14/2025 -546b-
+p431	header	ok	Traffic Code 101-27-2
+p431	footer	ok	-547- 7/14/2026
+p432	header	ok	101-27-4 Traffic Code
+p432	footer	ok	7/14/2026 -548-
+p433	header	ok	Traffic Code 101-27.5
+p433	footer	ok	-549- 3/24/2020
+p434	header	ok	101-27.7 Traffic Code
+p434	footer	ok	3/24/2020 -550-
+p435	header	ok	Traffic Code 101-27.7-4
+p435	footer	ok	-551- 3/24/2020
+p436	header	ok	101-27.7-9 Traffic Code
+p436	footer	ok	3/24/2020 -552-
+p437	header	ok	Traffic Code 101-27.7-10
+p437	footer	ok	-553- 3/24/2020
+p438	header	ok	101-27.8 Traffic Code
+p438	footer	ok	3/24/2020 -554-
+p439	header	ok	Traffic Code 101-30
+p439	footer	ok	-554a- 11/5/2019
+p440	header	ok	101-32.4 Traffic Code
+p440	footer	ok	11/5/2019 -554b-
+p441	header	ok	Traffic Code 101-33.5
+p441	footer	ok	-554c- 11/8/2024
+p442	header	ok	101-34 Traffic Code
+p442	footer	ok	11/8/2024 -554d-
+p443	header	ok	Traffic Code 101-37
+p443	footer	ok	-554e- 12/17/2024
+p444	header	ok	101-41 Traffic Code
+p444	footer	ok	12/17/2024 -554f-
+p445	header	ok	Traffic Code 101-44
+p445	footer	ok	-554g- 11/8/2024
+p446	header	ok	101-53 Traffic Code
+p446	footer	ok	11/8/2024 -554h-
+p447	header	ok	Traffic Code 101-55
+p447	footer	ok	-554i- 11/8/2024
+p448	header	ok	101-55-4 Traffic Code
+p448	footer	ok	11/8/2024 -554j-
+p449	header	ok	Bicycles and Snowmobiles 102-1
+p449	footer	ok	-555- 6/1/2022
+p450	header	ok	102-5 Bicycles and Snowmobiles
+p450	footer	ok	6/1/2022 -556-
+p451	header	ok	Bicycles and Snowmobiles 102-9
+p451	footer	ok	-557- 12/17/2024
+p452	header	ok	102-11 Bicycles and Snowmobiles
+p452	footer	ok	12/17/2024 -558-
+p453	header	ok	Bicycles and Snowmobiles 102-13
+p453	footer	ok	-559- 2/9/2010
+p454	header	ok	102-- Bicycles and Snowmobiles
+p454	footer	ok	2/9/2010 -560-
+p455	header	ok	Bicycles and Snowmobiles 102-21
+p455	footer	ok	-561- 6/1/2022
+p456	header	ok	102 -- Bicycles and Snowmobiles
+p456	footer	ok	6/1/2022 -562-
+p456	placeholder	ok	Pages 562-572 are blank.
+p457	header	ok	Fire Safety 104-1
+p457	footer	ok	-573- 3/26/2019
+p458	header	ok	104-9 Fire Safety
+p458	footer	ok	3/26/2019 -574-
+p459	header	ok	Fire Safety 104-15
+p459	footer	ok	-575- 3/26/2019
+p460	header	ok	Fire Safety 104--
+p460	footer	ok	3/26/2019 -576-
+p460	placeholder	ok	[This page blank]
+p461	header	ok	Fire Safety 104--(HISTORY)
+p461	footer	ok	-577- 3/26/2019
+p462	header	ok	104-- Fire Safety
+p462	footer	ok	3/26/2019 -578-
+p462	placeholder	ok	[Pages 578 to 580 are blank]
+p463	header	ok	Public Safety 105-1
+p463	footer	ok	-581- 7/31/2026
+p464	header	ok	105-1.5 Public Safety
+p464	footer	ok	7/31/2026 -582-
+p465	header	ok	105-2 Public Safety
+p465	footer	ok	-583- 10/12/2010
+p466	header	ok	105-20.5-2 Public Safety
+p466	footer	ok	10/12/2010 -584-
+p467	header	ok	Public Safety 105-20.52
+p467	footer	ok	-585- 12/16/2014
+p468	header	ok	105-21 Public Safety
+p468	footer	ok	12/16/2014 -586-
+p469	header	ok	Public Safety 105-34-3
+p469	footer	ok	-587- 12/17/2024
+p470	header	ok	105-34.4 Public Safety
+p470	footer	ok	12/17/2024 -588-
+p471	header	ok	Public Safety 105-40
+p471	footer	ok	-589- 12/16/2014
+p472	header	ok	105-42 Public Safety
+p472	footer	ok	12/16/2014 -590-
+p473	header	ok	Public Safety 105-46
+p473	footer	ok	-591- 10/13/2026
+p474	header	ok	105-49 Public Safety
+p474	footer	ok	10/13/2026 -592-
+p475	header	ok	Public Safety 105-50
+p475	footer	ok	-592a- 7/31/2026
+p476	header	ok	105-51 Public Safety
+p476	footer	ok	7/31/2026 -592b-
+p477	header	ok	Public Safety 105-55.5
+p477	footer	ok	-593- 7/15/2025
+p478	header	ok	105-55.5-2-c Public Safety
+p478	footer	ok	7/15/2025 -594-
+p479	header	ok	Public Safety 105-56
+p479	footer	ok	-595- 12/14/2021
+p480	header	ok	105-57 Public Safety
+p480	footer	ok	12/14/2021 -596-
+p481	header	ok	Public Safety 105-65
+p481	footer	ok	-597- 3/3/2020
+p482	header	ok	105-65-6 Public Safety
+p482	footer	ok	3/3/2020 -598-
+p483	header	ok	Public Safety 105-66
+p483	footer	ok	-599- 2/11/2020
+p484	header	ok	105-71 Public Safety
+p484	footer	ok	2/11/2020 -600-
+p485	header	ok	Public Safety 105-73
+p485	footer	ok	-601- 11/22/2016
+p486	header	ok	105-75-3 Public Safety
+p486	footer	ok	11/22/2016 -602
+p487	header	ok	Public Safety 105-75-4
+p487	footer	ok	-603- 5/21/2024
+p488	header	ok	105-75-7.5 Public Safety
+p488	footer	ok	5/21/2024 -604-
+p489	header	ok	Public Safety 105-75-11
+p489	footer	ok	-605- 5/21/2024
+p490	header	ok	105-77 Public Safety
+p490	footer	ok	5/21/2024 -606-
+p491	header	ok	Public Safety 105-78
+p491	footer	ok	-607- 7/31/2026
+p492	header	ok	105-91 Public Safety
+p492	footer	ok	7/31/2026 -608-
+p493	header	ok	Public Safety 105-93
+p493	footer	ok	-609- 7/31/2026
+p494	header	ok	105-122 Public Safety
+p494	footer	ok	7/31/2026 -610-
+p495	header	ok	Public Safety 105-123
+p495	footer	ok	-610a- 5/21/2024
+p496	header	ok	105-125 Public Safety
+p496	footer	ok	5/21/2024 -610b-
+p497	header	ok	Public Safety 105-139
+p497	footer	ok	-610c- 4/21/2026
+p498	header	ok	105-140-2 Public Safety
+p498	footer	ok	4/21/2026 -610d-
+p499	header	ok	Morals and Welfare 106-1
+p499	footer	ok	-611- 5/30/2018
+p500	header	ok	106-1.8 Morals and Welfare
+p500	footer	ok	5/30/2018 -612-
+p501	header	ok	Morals and Welfare 106-2.5
+p501	footer	ok	-613- 12/14/2021
+p502	header	ok	106-6 Morals and Welfare
+p502	footer	ok	12/14/2021 -614-
+p503	header	ok	Morals and Welfare 106-9.5
+p503	footer	ok	-615- 3/4/2014
+p504	header	ok	106-11 Morals and Welfare
+p504	footer	ok	3/4/2014 -616-
+p505	header	ok	Morals and Welfare 106-21-3
+p505	footer	ok	-617- 7/14/2026
+p506	header	ok	106-22 Morals and Welfare
+p506	footer	ok	7/14/2026 -618-
+p507	header	ok	Morals and Welfare 106-23.1
+p507	footer	ok	-619- 12/17/2024
+p508	header	ok	106-23.4 Morals and Welfare
+p508	footer	ok	12/17/2024 -620-
+p509	header	ok	Morals and Welfare 106-30
+p509	footer	ok	-621- 12/17/2024
+p510	header	ok	106-30.2 Morals and Welfare
+p510	footer	ok	12/17/2024 -622-
+p511	header	ok	Morals and Welfare 106-30.5
+p511	footer	ok	-622a- 11/4/2026
+p512	header	ok	106-31 Morals and Welfare
+p512	footer	ok	11/4/2026 -622b-
+p513	header	ok	Morals and Welfare 106-31-3
+p513	footer	ok	-623- 7/14/2026
+p514	header	ok	106-32 Morals and Welfare
+p514	footer	ok	7/14/2026 -624-
+p515	header	ok	Morals and Welfare 106-32-2
+p515	footer	ok	-625- 6/3/2014
+p516	header	ok	106-33 Morals and Welfare
+p516	footer	ok	6/3/2014 -626-
+p517	header	ok	Morals and Welfare 106-34.5
+p517	footer	ok	-627- 4/16/2019
+p518	header	ok	106-35.6 Morals and Welfare
+p518	footer	ok	4/16/2019 -628-
+p519	header	ok	Morals and Welfare 106-36-2
+p519	footer	ok	-628a- 4/16/2019
+p520	header	ok	106-37 Morals and Welfare
+p520	footer	ok	4/16/2019 -628b-
+p521	header	ok	Morals and Welfare 106-51
+p521	footer	ok	-628c- 7/14/2026
+p522	header	ok	106-53 Morals and Welfare
+p522	footer	ok	7/14/2026 -628d-
+p523	header	ok	Morals and Welfare 106-53-2
+p523	footer	ok	-629- 7/14/2026
+p524	header	ok	106 - Morals and Welfare
+p524	footer	ok	7/14/2026 -630-
+p524	placeholder	ok	[This page is blank.]
+p525	header	ok	Gambling, Amusement Machines, Etc. 107-1
+p525	footer	ok	-631- 11/27/2018
+p526	header	SUSPICIOUS (contains a section heading)	107-6 Gambling, Amusement Machines, Etc.
+p526	footer	ok	11/27/2018 -632-
+p527	header	ok	Gambling, Amusement Machines, Etc. 107-12
+p527	footer	ok	-633- 11/27/2018
+p528	header	ok	107-13-3 Gambling, Amusement Machines, Etc.
+p528	footer	ok	11/27/2018 -634-
+p529	header	ok	Gambling, Amusement Machines, Etc. 107-13-4
+p529	footer	ok	-635- 11/27/2018
+p530	header	ok	107-Gambling, Amusement Machines, Etc.
+p530	footer	ok	11/27/2018 -636-
+p530	placeholder	ok	[This page blank]
+p531	header	ok	Gambling, Amusement Machines, Etc. 107—(HISTORY)
+p531	footer	ok	-636a- 11/27/2018
+p532	header	ok	107-(HISTORY) Gambling, Amusement Machines, Etc.
+p532	footer	ok	11/27/2018 -636b-
+p533	header	ok	Public Entertainment Premises 108-1
+p533	footer	ok	-637- 11/25/2025
+p534	header	ok	108-5 Public Entertainment Premises
+p534	footer	ok	11/25/2025 -638-
+p535	header	ok	Public Entertainment Premises 108-5-3
+p535	footer	ok	-639- 11/25/2025
+p536	header	ok	108-5-4 Public Entertainment Premises
+p536	footer	ok	11/25/2025 -640-
+p537	header	ok	Public Entertainment Premises 108-7
+p537	footer	ok	-641- 11/25/2025
+p538	header	ok	108-9 Public Entertainment Premises
+p538	footer	ok	11/25/2025 -642-
+p539	header	ok	Public Entertainment Premises 108-16
+p539	footer	ok	-642a- 11/25/2025
+p540	header	ok	108-23 Public Entertainment Premises
+p540	footer	ok	11/25/2025 -642b-
+p541	header	ok	Equal Rights 109-1
+p541	footer	ok	-643- 2/11/2025
+p542	header	ok	109-5 Equal Rights
+p542	footer	ok	2/11/2025 -644-
+p543	header	ok	Equal Rights 109-7
+p543	footer	ok	-645- 2/11/2025
+p544	header	ok	109-9 Equal Rights
+p544	footer	ok	2/11/2025 -646-
+p545	header	ok	Equal Rights 109-9-2
+p545	footer	ok	-647- 2/11/2025
+p546	header	ok	109-11 Equal Rights
+p546	footer	ok	2/11/2025 -648-
+p547	header	ok	Equal Rights 109-15
+p547	footer	ok	-649- 2/11/2025
+p548	header	ok	109-20 Equal Rights
+p548	footer	ok	2/11/2025 -650-
+p548	placeholder	ok	[Pages 651-656 are blank]
+p549	header	ok	Crimes Against Property 110-1
+p549	footer	ok	-657- 11/4/2026
+p550	header	ok	110-10-2 Crimes Against Property
+p550	footer	ok	11/4/2026 -658-
+p551	header	ok	Crimes Against Property 110-10-3
+p551	footer	ok	-659- 11/4/2026
+p552	header	ok	110-11 Crimes Against Property
+p552	footer	ok	11/4/2026 -660-
+p553	header	ok	Crimes Against Property 110-15.5
+p553	footer	ok	-661- 11/4/2026
+p554	header	ok	110-17 Crimes Against Property
+p554	footer	ok	11/4/2026 -662-
+p555	header	ok	Crimes Against Property 110-35
+p555	footer	ok	-663- 11/4/2026
+p556	header	ok	110-36-2 Crimes Against Property
+p556	footer	ok	11/4/2026 -664-
+p557	header	ok	Crimes Against Property 110-36-8-c
+p557	footer	ok	-665- 11/4/2026
+p558	header	ok	110 - Crimes Against Property
+p558	footer	ok	11/4/2026 -666-
+p558	placeholder	ok	[Pages 666 to 700 are blank.]
+p559	header	ok	Arrangement of City Streets 113-1
+p559	footer	ok	-701- 3/4/2025
+p560	header	ok	113-3 Arrangement of City Streets
+p560	footer	ok	3/4/2025 -702-
+p561	header	ok	Arrangement of City Streets 113-3-3
+p561	footer	ok	-703- 03/23/2021
+p562	header	ok	113-3-5 Arrangement of City Streets
+p562	footer	ok	03/23/2021 -704-
+p563	header	ok	Arrangement of City Streets 113-4
+p563	footer	ok	-705- 03/23/2021
+p564	header	ok	113-12 Arrangement of City Streets
+p564	footer	ok	03/23/2021 -706-
+p565	header	ok	Arrangement of City Streets 113-17-2
+p565	footer	ok	-707- 11/23/2010
+p566	header	ok	113-18 Arrangement of City Streets
+p566	footer	ok	11/23/2010 -708-
+p567	header	ok	Arrangement of City Streets 113-20
+p567	footer	ok	-709- 1/17/2024
+p568	header	ok	113-23 Arrangement of City Streets
+p568	footer	ok	1/17/2024 -710-
+p569	header	ok	Arrangement of City Streets 113-26
+p569	footer	ok	-711- 3/4/2025
+p570	header	ok	113-32 Arrangement of City Streets
+p570	footer	ok	3/4/2025 -712-
+p571	header	ok	Arrangement of City Streets 113-34
+p571	footer	ok	-713- 3/4/2025
+p572	header	ok	113 - Arrangement of City Streets
+p572	footer	ok	3/4/2025 -714-
+p572	placeholder	ok	[Pages 714-734 are blank.]
+p573	header	ok	Street Construction And
+p573	header	ok	Work On Public Ways 115-1
+p573	footer	ok	-735- 9/22/2026
+p574	header	ok	115-2 Street Construction And
+p574	header	ok	Work On Public Ways
+p574	footer	ok	9/22/2026 -736-
+p575	header	ok	Street Construction And
+p575	header	ok	Work On Public Ways 115-3.5
+p575	footer	ok	-737- 9/22/2026
+p576	header	ok	115-4.5 Street Construction And
+p576	header	ok	Work On Public Ways
+p576	footer	ok	9/22/2026 -738-
+p577	header	ok	Street Construction And
+p577	header	ok	Work On Public Ways 115-6
+p577	footer	ok	-738a- 9/22/2026
+p578	header	ok	115 - Street Construction And
+p578	header	ok	Work On Public Ways
+p578	footer	ok	9/22/2026 -738b-
+p579	header	ok	Street Construction And
+p579	header	ok	Work On Public Ways 115-8
+p579	footer	ok	-739- 5/31/2023
+p580	header	ok	115-9 Street Construction And
+p580	header	ok	Work On Public Ways
+p580	footer	ok	5/31/2023 -740-
+p581	header	ok	Street Construction And
+p581	header	ok	Work On Public Ways 115-11
+p581	footer	ok	-741- 5/31/2023
+p582	header	ok	115-12 Street Construction And
+p582	header	ok	Work On Public Ways
+p582	footer	ok	5/31/2023 -742-
+p583	header	ok	Street Construction And
+p583	header	ok	Work On Public Ways 115-17
+p583	footer	ok	-743- 5/31/2023
+p584	header	ok	115-21-3 Street Construction And
+p584	header	ok	Work On Public Ways
+p584	footer	ok	5/31/2023 -744-
+p585	header	ok	Street Construction And
+p585	header	ok	Work On Public Ways 115-22
+p585	footer	ok	-745- 2/7/2017
+p586	header	ok	115-26 Street Construction And
+p586	header	ok	Work On Public Ways
+p586	footer	ok	2/7/2017 -746-
+p587	header	ok	Street Construction And
+p587	header	ok	Work On Public Ways 115-30
+p587	footer	ok	-747- 7/23/2013
+p588	header	ok	115-32.5 Street Construction And
+p588	header	ok	Work On Public Ways
+p588	footer	ok	7/23/2013 -748-
+p589	header	ok	Street Construction And
+p589	header	ok	Work On Public Ways 115-32.5-5
+p589	footer	ok	-749- 11/28/2017
+p590	header	ok	115-32.6 Street Construction And
+p590	header	ok	Work On Public Ways
+p590	footer	ok	11/28/2017 -750-
+p591	header	ok	Street Construction And
+p591	header	ok	Work On Public Ways 115-32.6-5
+p591	footer	ok	-751- 11/28/2017
+p592	header	ok	115-33 Street Construction And
+p592	header	ok	Work On Public Ways
+p592	footer	ok	11/28/2017 -752-
+p593	header	ok	Street Construction And
+p593	header	ok	Work On Public Ways 115-33.5
+p593	footer	ok	-753- 7/31/2018
+p594	header	ok	115-33.6 Street Construction And
+p594	header	ok	Work On Public Ways
+p594	footer	ok	7/31/2018 -754-
+p595	header	ok	Street Construction And
+p595	header	ok	Work On Public Ways 115-34
+p595	footer	ok	-755- 7/31/2018
+p596	header	ok	115-36 Street Construction And
+p596	header	ok	Work On Public Ways
+p596	footer	ok	7/31/2018 -756-
+p597	header	ok	Street Construction And
+p597	header	ok	Work On Public Ways 115-38
+p597	footer	ok	-757- 7/31/2018
+p598	header	ok	115-42-2 Street Construction And
+p598	header	ok	Work On Public Ways
+p598	footer	ok	7/31/2018 -758-
+p599	header	ok	Street Construction And
+p599	header	ok	Work On Public Ways 115-42.5
+p599	footer	ok	-759- 10/14/2025
+p600	header	ok	115-44 Street Construction And
+p600	header	ok	Work On Public Ways
+p600	footer	ok	10/14/2025 -760-
+p601	header	ok	Street Construction And
+p601	header	ok	Work On Public Ways 115-47
+p601	footer	ok	-761- 9/22/2026
+p602	header	ok	115-48 Street Construction And
+p602	header	ok	Work On Public Ways
+p602	footer	ok	9/22/2026 -762-
+p603	header	ok	Use of Public Ways and Places 116-2.5
+p603	footer	ok	-763- 5/7/2019
+p604	header	ok	116-5 Use of Public Ways and Places
+p604	footer	ok	5/7/2019 -764-
+p605	header	ok	Use of Public Ways and Places 116-9
+p605	footer	ok	-765- 11/7/2025
+p606	header	ok	116-16 Use of Public Ways and Places
+p606	footer	ok	11/7/2025 -766-
+p607	header	ok	Use of Public Ways and Places 116-27
+p607	footer	ok	-767- 1/17/2018
+p608	header	ok	116-54 Use of Public Ways and Places
+p608	footer	ok	1/17/2018 -768-
+p609	header	ok	Use Of Public Ways And Places 116-63
+p609	footer	ok	-769- 9/23/2025
+p610	header	ok	116-69 Use of Public Ways and Places
+p610	footer	ok	9/23/2025 -770-
+p610	placeholder	ok	[Pages 771 to 780 are blank]
+p611	header	ok	Milwaukee Harbor, River And Bridges 118-1
+p611	footer	ok	-781- 11/4/2026
+p612	header	ok	118-1-2 Milwaukee Harbor, River And Bridges
+p612	footer	ok	11/4/2026 -782-
+p613	header	ok	Milwaukee Harbor, River And Bridges 118-1-4
+p613	footer	ok	-783- 11/5/2010
+p614	header	ok	118-2 Milwaukee Harbor, River And Bridges
+p614	footer	ok	11/5/2010 -784-
+p615	header	ok	Milwaukee Harbor, River And Bridges 118-2-2
+p615	footer	ok	-785- 11/5/2010
+p616	header	ok	118-2-4 Milwaukee Harbor, River And Bridges
+p616	footer	ok	11/5/2010 -786-
+p617	header	ok	Milwaukee Harbor, River And Bridges 118-3
+p617	footer	ok	-787- 11/5//2010
+p618	header	ok	118-3.2 Milwaukee Harbor, River And Bridges
+p618	footer	ok	11/5/2010 -788-
+p619	header	ok	Milwaukee Harbor, River And Bridges 118-4-4
+p619	footer	ok	-789- 11/5/2010
+p620	header	ok	118-5.1 Milwaukee Harbor, River and Bridges
+p620	footer	ok	11/5/2010 -790-
+p621	header	ok	Milwaukee Harbor, River And Bridges 118-5.2
+p621	footer	ok	-791- 11/5/2010
+p622	header	ok	118-6-2 Milwaukee Harbor, River and Bridges
+p622	footer	ok	11/5/2010 -792-
+p623	header	ok	Milwaukee Harbor, River And Bridges 118-6.1
+p623	footer	ok	-793- 11/5/2010
+p624	header	ok	118-6.2 Milwaukee Harbor, River and Bridges
+p624	footer	ok	11/5/2010 -794-
+p625	header	ok	Milwaukee Harbor, River And Bridges 118-9
+p625	footer	ok	-795- 11/4/2026
+p626	header	ok	118-15 Milwaukee Harbor, River And Bridges
+p626	footer	ok	11/4/2026 -796-
+p627	header	ok	Milwaukee Harbor, River And Bridges 118-16
+p627	footer	ok	-797- 11/4/2026
+p628	header	ok	118-23 Milwaukee Harbor, River And Bridges
+p628	footer	ok	11/4/2026 -798-
+p629	header	ok	Milwaukee Harbor, River And Bridges 118-33
+p629	footer	ok	-799- 11/4/2026
+p630	header	ok	118-36 Milwaukee Harbor, River And Bridges
+p630	footer	ok	11/4/2026 -800-
+p631	header	ok	Milwaukee Harbor, River And Bridges 118-39
+p631	footer	ok	-801- 11/4/2026
+p632	header	ok	118-47 Milwaukee Harbor, River And Bridges
+p632	footer	ok	11/4/2026 -802-
+p633	header	ok	Milwaukee Harbor, River And Bridges 118-49
+p633	footer	ok	-803- 11/4/2026
+p634	header	ok	118-54 Milwaukee Harbor, River And Bridges
+p634	footer	ok	11/4/2026 -804-
+p635	header	ok	Milwaukee Harbor, River And Bridges 118-62
+p635	footer	ok	-805- 11/4/2026
+p636	header	ok	118-80 Milwaukee Harbor, River And Bridges
+p636	footer	ok	11/4/2026 -806-
+p637	header	ok	Milwaukee Harbor, River And Bridges 118-80-4
+p637	footer	ok	-807- 11/4/2026
+p638	header	ok	118-80-9 Milwaukee Harbor, River And Bridges
+p638	footer	ok	11/4/2026 -808-
+p639	header	ok	Milwaukee Harbor, River And Bridges 118-90
+p639	footer	ok	-809- 11/4/2026
+p640	header	ok	118 - Milwaukee Harbor, River And Bridges
+p640	footer	ok	11/4/2026 -810-
+p640	placeholder	ok	[Pages 810 to 812 are blank.]
+p641	header	ok	Subdivision Regulations 119-1
+p641	footer	ok	-813- 5/21/2024
+p642	header	ok	119-4 Subdivision Regulations
+p642	footer	ok	5/21/2024 -814-
+p643	header	ok	Subdivision Regulations 119-6
+p643	footer	ok	-815- 5/21/2024
+p644	header	ok	119-8 Subdivision Regulations
+p644	footer	ok	5/21/2024 -816-
+p645	header	ok	Subdivision Regulations 119-9
+p645	footer	ok	-817- 5/21/2024
+p646	header	ok	119-10-2 Subdivision Regulations
+p646	footer	ok	5/21/2024 -818-
+p647	header	ok	Subdivision Regulations 119-10-3-a
+p647	footer	ok	-819- 2/11/2020
+p648	header	ok	119-10-3-b Subdivision Regulations
+p648	footer	ok	2/11/2020 -820-
+p649	header	ok	Subdivision Regulations 119-10-3-c
+p649	footer	ok	-821- 2/11/2020
+p650	header	ok	119-10-3-d Subdivision Regulations
+p650	footer	ok	2/11/2020 -822-
+p651	header	ok	Subdivision Regulations 119-10-3-e
+p651	footer	ok	-823- 2/11/2020
+p652	header	ok	119-10-3-f Subdivision Regulations
+p652	footer	ok	2/11/2020 -824-
+p653	header	ok	Subdivision Regulations 119-10-3-g
+p653	footer	ok	-825- 2/11/2020
+p654	header	ok	119-10-3-h Subdivision Regulations
+p654	footer	ok	2/11/2020 -826-
+p655	header	ok	Subdivision Regulations 119-11
+p655	footer	ok	-827- 2/11/2020
+p656	header	ok	119-11-3 Subdivision Regulations
+p656	footer	ok	2/11/2020 -828-
+p657	header	ok	Subdivision Regulations 119-12
+p657	footer	ok	-829- 2/11/2020
+p658	header	ok	119-12-2 Subdivision Regulations
+p658	footer	ok	2/11/2020 -830-
+p659	header	ok	Subdivision Regulations 119-13
+p659	footer	ok	-831- 2/11/2020
+p660	header	ok	119-16-6 Subdivision Regulations
+p660	footer	ok	2/11/2020 -832-
+p661	header	ok	Subdivision Regulations 119--
+p661	footer	ok	-833- 2/11/2020
+p661	placeholder	ok	Pages 833-840 are blank.
+p662	header	ok	Storm Water Management Regulations 120-1
+p662	footer	ok	-841- 9/25/2018
+p663	header	ok	120-3-9 Storm Water Management Regulations
+p663	footer	ok	9/25/2018 -842-
+p664	header	ok	Storm Water Management Regulations 120-4
+p664	footer	ok	-843- 9/25/2018
+p665	header	ok	120-5 Storm Water Management Regulations
+p665	footer	ok	9/25/2018 -844-
+p666	header	ok	Storm Water Management Regulations 120-7-4
+p666	footer	ok	-845- 10/12/2021
+p667	header	ok	120-9 Storm Water Management Regulations
+p667	footer	ok	10/12/2021 -846-
+p668	header	ok	Storm Water Management Regulations 120-11
+p668	footer	ok	-847- 9/25/2018
+p669	header	ok	120-13 Storm Water Management Regulations
+p669	footer	ok	9/25/2018 -848-
+p670	header	ok	Storm Water Management Regulations 120-15
+p670	footer	ok	-849- 9/25/2018
+p671	header	ok	120-19 Storm Water Management Regulations
+p671	footer	ok	9/25/2018 -850-
+p672	header	ok	Storm Water Management Regulations 120-(HISTORY)
+p672	footer	ok	-851- 9/25/2018
+p673	header	ok	120--(HISTORY) Storm Water Management Regulations
+p673	footer	ok	9/25/2018 -852-
+p674	header	ok	Storm Water Management Regulations 120-(HISTORY)
+p674	footer	ok	-853- 9/25/2018
+p675	header	ok	120--(HISTORY) Storm Water Management Regulations
+p675	footer	ok	9/25/2018 -854-
