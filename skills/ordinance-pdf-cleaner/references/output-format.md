@@ -1,5 +1,7 @@
 # Cleaned text format
 
+**File names** carry the date the file was cleaned: `<name>_cleaned_YYYY-MM-DD.txt`, `<name>_manifest_YYYY-MM-DD.json`, `<name>_removed_lines_YYYY-MM-DD.txt`. The manifest also records it as `cleaned_on`.
+
 | Element | Format |
 | --- | --- |
 | Chapter | `# CHAPTER 59: HEALTH DEPARTMENT` (the tool adds `: ` between the number and the title) |
@@ -40,4 +42,4 @@ re.findall(r"^\[TABLE ([^:\]]+): (.*)\]\n(.*?)^\[/TABLE\]$", text, re.M | re.S)
 
 **Sections:** split on `^#{1,3} `.
 
-**The manifest** (`<name>_manifest.json`) maps character offsets to PDF pages, and lists every heading, section, table, history note, warning and check result.
+**The manifest** (`<name>_manifest_<date>.json`) maps character offsets to PDF pages, and lists every heading, section, table, history note, warning and check result.

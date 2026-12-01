@@ -126,6 +126,6 @@ inventory:
    - TOC entries missing
    - pages below 98%
    - Lost chars
-3. In `<name>_removed_lines.txt`, scan for SUSPICIOUS lines and long unique lines.
+3. In `<name>_removed_lines_<date>.txt`, scan for SUSPICIOUS lines and long unique lines.
 4. In the manifest `warnings`, unmatched header-zone or footer-zone text usually means a header shape the patterns don't cover yet.
 5. Spot-read three sections of the `.txt` against the PDF: one from a two-column page, one with a table, and one at a chapter start.

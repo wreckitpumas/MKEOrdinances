@@ -7,13 +7,13 @@ must come from the table region's text layer, and every text-layer token must
 be in the table. Otherwise the cleaned text is left unchanged.
 
 Usage:
-    python3 -m pdf_cleaner.table_review list   OUT_DIR/NAME_manifest.json
-    python3 -m pdf_cleaner.table_review export PDF OUT_DIR/NAME_manifest.json TABLE_ID REVIEW_DIR
-    python3 -m pdf_cleaner.table_review apply  OUT_DIR/NAME_manifest.json TABLE_ID FIXED.md
+    python3 -m pdf_cleaner.table_review list   OUT_DIR/NAME_manifest_DATE.json
+    python3 -m pdf_cleaner.table_review export PDF OUT_DIR/NAME_manifest_DATE.json TABLE_ID REVIEW_DIR
+    python3 -m pdf_cleaner.table_review apply  OUT_DIR/NAME_manifest_DATE.json TABLE_ID FIXED.md
 
 `export` writes, for one table: page images (PNG) of the table region, the
 text layer of the region, and the current markdown. `apply` checks the fixed
-markdown table and, if it passes, replaces the table in NAME_cleaned.txt and
+markdown table and, if it passes, replaces the table in NAME_cleaned_DATE.txt and
 updates the manifest (offsets shift with the new length).
 """
 
@@ -30,8 +30,12 @@ from .tables import Table, fidelity_check, parse_markdown_table, render_block
 
 def _load(manifest_path: Path) -> tuple[dict, Path]:
     m = json.loads(manifest_path.read_text(encoding="utf-8"))
-    name = manifest_path.name[: -len("_manifest.json")]
-    return m, manifest_path.parent / f"{name}_cleaned.txt"
+    files = m.get("files") or {}
+    if files.get("txt"):
+        return m, manifest_path.parent / files["txt"]
+    # NAME_manifest_DATE.json -> NAME_cleaned_DATE.txt (or the undated form)
+    txt_name = re.sub(r"_manifest(_\d{4}-\d{2}-\d{2})?\.json$", r"_cleaned\1.txt", manifest_path.name)
+    return m, manifest_path.parent / txt_name
 
 
 def _find(m: dict, table_id: str) -> dict:

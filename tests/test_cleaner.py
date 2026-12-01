@@ -218,14 +218,16 @@ def test_paths_with_spaces(tmp_path):
     pdf = src / "placeholder code volume one.pdf"
     build_two_section_pdf(pdf)
     out = tmp_path / "output dir"
-    rc = cli_main([str(src), "--out", str(out), "--no-llm", "--profile", str(PROFILE_PATH)])
+    rc = cli_main([str(src), "--out", str(out), "--no-llm", "--profile", str(PROFILE_PATH), "--date", "2000-01-02"])
     assert rc == 0
-    txt = out / "placeholder code volume one_cleaned.txt"
-    man = out / "placeholder code volume one_manifest.json"
+    txt = out / "placeholder code volume one_cleaned_2000-01-02.txt"
+    man = out / "placeholder code volume one_manifest_2000-01-02.json"
     assert txt.exists() and man.exists()
     assert (out / "extraction_report.md").exists()
     m = json.loads(man.read_text(encoding="utf-8"))
     assert m["source_pdf"] == "placeholder code volume one.pdf"
+    assert m["cleaned_on"] == "2000-01-02"
+    assert (out / "placeholder code volume one_removed_lines_2000-01-02.txt").exists()
     # The page map covers the whole output.
     assert m["page_map"][0]["start"] == 0 and m["page_map"][-1]["end"] == len(txt.read_text(encoding="utf-8"))
 
@@ -266,6 +268,7 @@ def test_web_endpoint_returns_txt(tmp_path):
         req = urllib.request.Request(f"http://127.0.0.1:{port}/api/clean?{q}", data=pdf.read_bytes(), method="POST")
         data = json.loads(urllib.request.urlopen(req).read())
         assert data["name"] == "web upload one"
+        assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", data["date"])
         assert "### 999-1. Placeholder Alpha." in data["text"]
         assert data["summary"]["lost_chars"] == 0
         # A non-PDF upload is refused.

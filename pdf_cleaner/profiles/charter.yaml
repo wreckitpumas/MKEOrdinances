@@ -18,8 +18,8 @@ header:
     - '^\S.*\((?:HISTORY|History)\)\s+\d+-*$'
     # Spaced, doubled or long dashes and (HISTORY)/(Table) markers: "80--Nuisances",
     # "92 -- Mobile and Secondhand Sales", "99 - (HISTORY) Video Services Systems"
-    - '^\d+[A-Za-z]?\s*[-–—]{1,2}\s*(?:\((?:HISTORY|History|Table)\)\s*)?[A-Z][^.]*(?:Etc\.)?$'
-    - '^[A-Z][^.]*?(?:Etc\.)?\s+\d+[A-Za-z]?\s*[-–—]{1,2}\s*\((?:HISTORY|History|Table)\)$'
+    - '^\d+[A-Za-z]?\s*[-\u2013\u2014]{1,2}\s*(?:\((?:HISTORY|History|Table)\)\s*)?[A-Z][^.]*(?:Etc\.)?$'
+    - '^[A-Z][^.]*?(?:Etc\.)?\s+\d+[A-Za-z]?\s*[-\u2013\u2014]{1,2}\s*\((?:HISTORY|History|Table)\)$'
     # "Firefighters’ Annuity And Benefit Fund (Table)"
     - '^[A-Z][^.]*\s\((?:HISTORY|History|Table)\)$'
     # "63-Parks and Parkways", "59 - Health Department"

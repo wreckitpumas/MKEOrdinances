@@ -19,7 +19,7 @@ Contents:
 - **Two-line header rule:** a rule that removes "the line next to the header" removes a chapter title sitting just below it ("CHAPTER 89"). The chapter's sections then get filed under the previous chapter.
 
 **How to recognize it:**
-- `<name>_removed_lines.txt` has a line marked SUSPICIOUS that contains a section heading, or is long and appears only once.
+- `<name>_removed_lines_<date>.txt` has a line marked SUSPICIOUS that contains a section heading, or is long and appears only once.
 - `completeness.missing_sections` lists a heading on the first line of a page.
 - The section's body is attached to the end of the previous section.
 
@@ -28,12 +28,15 @@ Contents:
 - Pattern that ends with a number: also reject body lines that end in a citation, with `(?!.*\bss?\.\s+\d[\w.\-]*$)`, and lines ending in a period.
 - Set `max_words` to just above the longest real header in the survey (8 words for Milwaukee). Longer rows are never removed.
 - The code never removes a header-zone row that holds a bold section heading in the "99-9." form, or that matches a chapter, subchapter or other heading line.
+- Running headers come in more shapes than the survey's top lines show: spaced, doubled or long dashes ("80--Nuisances", "92 -- Mobile and Secondhand Sales", "88" followed by a long dash and "(HISTORY) Closing Out Sales"), "(Table)" markers, abbreviations in titles ("Etc."), and typos in footer dates ("11/5//2010"). After a run, read the manifest `warnings` for "text in header zone kept" and "text in footer zone kept": each one is either content (correctly kept) or a header shape to add.
+- A period-less heading at the top of a page ("99-99 Title.") looks like a running header ("99-99 Chapter Name"). The difference: a heading's bold title ends with a period. The code checks for this.
 - Verify against the survey's header candidates that every real header still matches. Removing too little is safe; removing content is not.
 
 ## 2. Headings in formats the rules don't expect
 
 | Variant | Example | Profile fix |
 | --- | --- | --- |
+| Periods instead of dashes | "81.74.5. Mobile Seller's License." (misprint) | Accept a three-part dotted number with a 2-3 digit chapter in `first_word`; the completeness check treats "81.74.5" and "81-74.5" as the same section. |
 | No period after the number | "109-20 Administrative Appeal." in bold | `headings.section.first_word` with an optional period: `...\.?$`. The header guard still requires the period, because bold running headers use the same number without one. |
 | Prefix word before the number | "Sec. 12-34. Title.", "§ 2.04.010 Title." | `headings.section.prefix_words: ['Sec.', 'Section', '§']` |
 | Not bold | Salary "Pay Range 850"; Positions "CENTRAL ADMINISTRATION DIVISION" | `require_bold: false` on that heading rule. Add `not_after: '<regex>'` to skip a line that follows a metadata field (for example "..Sponsor" then "THE CHAIR"). |
@@ -85,6 +88,8 @@ Numbering that skips numbers (odd numbers only, decimals such as 80-6.2) is norm
 
 **Columns and reading order**
 - **Gutters:** detect two-column pages by a wide vertical gap (at least 18pt), not by word gaps in justified text.
+- **Table-of-contents pages:** the gap between a number column and a title column can split rows as cleanly as the real gutter, which centered titles cross. Prefer the clean split nearest the page middle.
+- **Old-style history citations:** "(File #9722, Oct. 25, 1915.)" at the end of a paragraph is a history note; add it to `history.inline_patterns`.
 - **Centered titles:** a centered title that straddles the gutter belongs to both columns.
 - **Paragraphs across columns:** at a column or page break, a paragraph continues unless the next line is indented, starts a list item, or the previous line ends a sentence.
 

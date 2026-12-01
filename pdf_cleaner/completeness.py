@@ -48,7 +48,11 @@ def raw_pages(pdf: Path) -> list[str] | None:
 
 
 def norm_id(s: str) -> str:
-    return re.sub(r"\s+", "", s).rstrip(".")
+    s = re.sub(r"\s+", "", s).rstrip(".")
+    # A dotted misprint ("81.74.5") is the same section as "81-74.5".
+    if re.fullmatch(r"\d{2,3}\.\d+\.\d+", s):
+        s = s.replace(".", "-", 1)
+    return s
 
 
 def norm_text(s: str) -> str:

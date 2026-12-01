@@ -159,6 +159,33 @@ def test_period_less_heading_at_top_of_page_is_not_taken_for_header(tmp_path):
     assert "999-4 Placeholder Chapter" not in "\n".join(lines)
 
 
+# Cause F: a section number misprinted with periods for dashes ("99.99.9.").
+
+
+def test_dotted_misprint_of_section_number(tmp_path):
+    from pdf_cleaner.completeness import norm_id
+
+    prof, _ = profile_with(
+        tmp_path,
+        headings__section__first_word=r"^(?:\d+(?:-\d+)+(?:\.\d+)?|\d{2,3}\.\d+\.\d+)\.?$",
+    )
+    pdf = tmp_path / "f.pdf"
+    d = Doc(pdf)
+    d.heading_line("999-1. Placeholder First.")
+    d.paragraph(FILLER)
+    d.gap()
+    d.heading_line("999.74.5. Placeholder Dotted.", "Placeholder text of the dotted section.")
+    d.paragraph(FILLER)
+    d.gap()
+    d.heading_line("2.5. PLACEHOLDER SUBSECTION.", "Placeholder text that is not a section.")
+    d.save()
+    res = run(pdf, prof, tmp_path)
+    lines = res.doc.text.splitlines()
+    assert "### 999.74.5. Placeholder Dotted." in lines
+    assert not any(l.startswith("### 2.5.") for l in lines)
+    assert norm_id("999.74.5") == "999-74.5" and norm_id("80-6.2") == "80-6.2"
+
+
 # ---------------------------------------------------------------------------
 # Cause B: a heading line at the bottom of a page was joined with the first
 # line of the next page and stopped being a heading (Salary pay ranges).
@@ -281,14 +308,14 @@ def test_completeness_check_reports_missing_section_and_warns(tmp_path, capsys):
     d.paragraph(FILLER)
     d.save()
     out = tmp_path / "out"
-    rc = cli_main([str(src), "--out", str(out), "--no-llm", "--profile", str(prof_path)])
+    rc = cli_main([str(src), "--out", str(out), "--no-llm", "--profile", str(prof_path), "--date", "2000-01-02"])
     assert rc == 3
     assert "MISSING" in capsys.readouterr().err
-    m = json.loads((out / "placeholder doc_manifest.json").read_text())
+    m = json.loads((out / "placeholder doc_manifest_2000-01-02.json").read_text())
     c = m["completeness"]
     assert [x["key"] for x in c["missing_sections"]] == ["999-2"]
     assert c["cross_references_skipped"] == 1  # "999-7." after "in s." is a citation
-    assert (out / "placeholder doc_removed_lines.txt").exists()
+    assert (out / "placeholder doc_removed_lines_2000-01-02.txt").exists()
     report = (out / "extraction_report.md").read_text()
     assert "Section completeness" in report and "999-2" in report
 

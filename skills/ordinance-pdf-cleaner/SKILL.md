@@ -7,7 +7,7 @@ description: Convert official legal PDFs (municipal codes, codes of ordinances, 
 
 This skill turns a legal PDF into a cleaned `.txt`. It uses a bundled, deterministic cleaner (`scripts/pdf_cleaner`). Body text always comes from the PDF's text layer, and you never type, summarize or "fix" legal text yourself. In legal research, one dropped section or one changed word is a serious defect, which is why the workflow below spends as much effort on checking as on extracting.
 
-The person gets back **one file: the cleaned `.txt`**. Add a short note only when something is still missing, flagged or uncertain after your fixes. They need to know about gaps in a legal source, but they don't need a tour of the process.
+The person gets back **one file: the cleaned `.txt`, with the date it was cleaned in its name** (`<name>_cleaned_YYYY-MM-DD.txt`). Add a short note only when something is still missing, flagged or uncertain after your fixes. They need to know about gaps in a legal source, but they don't need a tour of the process.
 
 ## 1. Set up
 
@@ -62,10 +62,10 @@ python3 -m pdf_cleaner "/path/to/file.pdf" --out out --no-llm [--profile <name>]
 - **Long documents:** large volumes (600+ pages) take several minutes. If the run might exceed a command time limit, start it in the background (`nohup ... > run.log 2>&1 &`) and check `run.log` until it prints `wrote out/extraction_report.md`.
 - **Exit codes:** 0 means every section the independent check found in the PDF is in the output. 3 means some are missing; the run prints a WARNING that lists them.
 
-Outputs in `out/`:
-- `<name>_cleaned.txt`
-- `<name>_manifest.json`
-- `<name>_removed_lines.txt`
+Outputs in `out/` (every per-PDF file carries today's date; pass `--date YYYY-MM-DD` to set it):
+- `<name>_cleaned_<date>.txt`
+- `<name>_manifest_<date>.json`
+- `<name>_removed_lines_<date>.txt`
 - `extraction_report.md`
 
 ## 4. Check, diagnose, fix (the part that matters)
@@ -78,13 +78,13 @@ Read `out/extraction_report.md`, and the manifest's `completeness` and `checks` 
 | Numbering gaps labeled "missing from output" | `completeness.gaps` | 0 |
 | Table-of-contents entries missing from the output | `completeness.toc_missing` | 0 with label "missing from output" |
 | Pages below 98% word coverage | `completeness.low_coverage_pages` | none |
-| Removed lines marked SUSPICIOUS | `<name>_removed_lines.txt` | none, or explained |
+| Removed lines marked SUSPICIOUS | `<name>_removed_lines_<date>.txt` | none, or explained |
 | Lost characters | `checks.completeness.lost_chars` | 0 |
 | Header-zone or footer-zone text kept, unmatched | `warnings` | review: may be an unknown header format |
 
 For every miss, read `references/what-gets-missed.md`. It lists each failure pattern found so far, how to recognize it, and the profile setting that fixes it. The usual causes are:
 - a heading line removed with the running header
-- a heading in an unexpected format (no period after the number, not bold, a prefix word such as "Sec.")
+- a heading in an unexpected format (no period after the number, periods instead of dashes, not bold, a prefix word such as "Sec.")
 - a heading at the bottom of a page merged into the next line
 - a heading wrapped over two lines
 
@@ -99,13 +99,13 @@ Never hand-edit section text in the `.txt` to make a check pass.
 Complex tables, such as land-use tables with multi-level or rotated headers, can come out with correct cell text but a poor column structure. List the ones the cleaner flagged:
 
 ```bash
-python3 -m pdf_cleaner.table_review list out/<name>_manifest.json
+python3 -m pdf_cleaner.table_review list out/<name>_manifest_<date>.json
 ```
 
 For each flagged table:
 
 ```bash
-python3 -m pdf_cleaner.table_review export "/path/to/file.pdf" out/<name>_manifest.json <table-id> review/<table-id>
+python3 -m pdf_cleaner.table_review export "/path/to/file.pdf" out/<name>_manifest_<date>.json <table-id> review/<table-id>
 ```
 
 1. **Look and read:** open the exported PNG image(s) and read `region_text.txt` (the exact text layer) and `current.md`.
@@ -113,7 +113,7 @@ python3 -m pdf_cleaner.table_review export "/path/to/file.pdf" out/<name>_manife
 3. **Apply it:**
 
 ```bash
-python3 -m pdf_cleaner.table_review apply out/<name>_manifest.json <table-id> review/<table-id>/fixed.md
+python3 -m pdf_cleaner.table_review apply out/<name>_manifest_<date>.json <table-id> review/<table-id>/fixed.md
 ```
 
 `apply` accepts the table only if it passes the fidelity check: no token that isn't in the text layer, and no text-layer token dropped. On ACCEPTED, the table is replaced in the `.txt` and the manifest offsets are updated. On REJECTED, the message names the offending tokens. Fix your table and try once more. If it fails again, leave the deterministic table and mention it in your note.
@@ -122,7 +122,7 @@ For a table spanning many pages, do one table at a time and keep your context sm
 
 ## 6. Deliver
 
-Give the person `out/<name>_cleaned.txt`, renamed if helpful, as a downloadable file.
+Give the person `out/<name>_cleaned_<date>.txt` as a downloadable file. Keep the date in the name, so that everyone can tell which cleaning a copy came from when the code is amended and cleaned again.
 
 Add a note of a few lines only if something needs their attention:
 - sections still missing, and why

@@ -45,6 +45,7 @@ def build_parser() -> argparse.ArgumentParser:
     ap.add_argument("--max-pages", type=int, help="only process the first N pages (for testing)")
     ap.add_argument("--pages", help="only process a page range, e.g. 380-470 (for testing)")
     ap.add_argument("--jobs", type=int, default=1, help="PDFs to process in parallel (default 1)")
+    ap.add_argument("--date", help="cleaning date for output file names, YYYY-MM-DD (default: today)")
     return ap
 
 
@@ -85,7 +86,7 @@ def main(argv: list[str] | None = None) -> int:
             results.append(process_pdf(pdf, prof, make_structurer(), max_pages=args.max_pages, page_range=page_range))
     if not args.dry_run:
         for res in results:
-            txt, man = write_outputs(res, out_dir)
+            txt, man = write_outputs(res, out_dir, args.date)
             print(f"  wrote {txt} and {man.name}", file=sys.stderr)
 
     if args.dry_run:

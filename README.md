@@ -32,7 +32,7 @@ python3 -m pdf_cleaner "$PDF_DIR" --dry-run
 python3 -m pdf_cleaner "$PDF_DIR" --out output
 
 # 5. Compare two cleaned files of the same document
-python3 -m pdf_cleaner.compare old_cleaned.txt output/Master-V1_cleaned.txt --out compare.md
+python3 -m pdf_cleaner.compare old_cleaned.txt output/Master-V1_cleaned_2026-12-01.txt --out compare.md
 ```
 
 ### Browser page
@@ -73,7 +73,7 @@ Options: `--model` (or env `PDF_CLEANER_MODEL`, default `claude-haiku-5-5`), `--
 
 ## Output
 
-For each PDF, `output/<name>_cleaned.txt` and `output/<name>_manifest.json`, plus one `output/extraction_report.md` for the whole run. `<name>` is the PDF file name without `.pdf` and without a trailing download suffix such as ` (1)`.
+For each PDF, `output/<name>_cleaned_<date>.txt`, `output/<name>_manifest_<date>.json` and `output/<name>_removed_lines_<date>.txt`, plus one `output/extraction_report.md` for the whole run. `<date>` is the day the file was cleaned (YYYY-MM-DD, today unless `--date` is given); the manifest records it as `cleaned_on`. `<name>` is the PDF file name without `.pdf` and without a trailing download suffix such as ` (1)`.
 
 ### Cleaned text format
 
@@ -109,7 +109,7 @@ A table with no header row in the PDF gets an empty markdown header row (`|  |  
 
 ### Manifest
 
-`<name>_manifest.json` holds:
+`<name>_manifest_<date>.json` holds:
 
 - `page_map`: character offset ranges in the cleaned text and the PDF page each came from.
 - `headings` and `sections`: every heading with its offset and page. Sections also carry their history note count and whether chapter-level history covers them.
@@ -185,7 +185,7 @@ Without `ANTHROPIC_API_KEY` the tool runs deterministically and says so.
    - `not in PDF` (the numbering skips it, as is common in the Code)
 3. **Tables of contents.** Section numbers in chapter tables of contents are compared with the output sections.
 4. **Text coverage.** For each page, the share of its words that appear in the output, excluding lines removed on purpose. Pages below 98 percent are flagged.
-5. **Removal audit.** Every removed line goes to `output/<name>_removed_lines.txt` with page and kind (header, footer, placeholder, repeated table text). A removed line is marked SUSPICIOUS when it contains a section heading, or is a long line that appears only once (running headers repeat).
+5. **Removal audit.** Every removed line goes to `output/<name>_removed_lines_<date>.txt` with page and kind (header, footer, placeholder, repeated table text). A removed line is marked SUSPICIOUS when it contains a section heading, or is a long line that appears only once (running headers repeat).
 
 Results go into each manifest (`completeness`) and the report's "Section completeness" table. If any section is missing, the run ends with a WARNING listing the missing sections and exits with code 3 instead of 0.
 

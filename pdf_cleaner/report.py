@@ -73,7 +73,7 @@ def write_report(results: list, out_dir: Path, *, llm_mode: str, model: str, dry
             shown = ", ".join(f"p{x['page']} ({x['coverage']:.0%})" for x in sorted(low, key=lambda x: x["coverage"])[:12])
             a(f"- **{r.name}: pages below 98% word coverage ({len(low)})**: {shown}{' ...' if len(low) > 12 else ''}")
         if c.get("suspicious_removals"):
-            a(f"- **{r.name}: {c['suspicious_removals']} removed line(s) look like content**; see `{r.name}_removed_lines.txt` (lines marked SUSPICIOUS).")
+            a(f"- **{r.name}: {c['suspicious_removals']} removed line(s) look like content**; see `{r.manifest.get('files', {}).get('removed', r.name + '_removed_lines.txt')}` (lines marked SUSPICIOUS).")
     a("")
 
     a("## History notes")

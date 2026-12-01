@@ -61,8 +61,11 @@ def clean_bytes(data: bytes, filename: str, profile: str | None, use_llm: bool, 
         prof = resolve_profile(pdf, profile or None)
         structurer = TableStructurer(model, cache_dir, enabled=use_llm, dry_run=False, batch=False)
         res = process_pdf(pdf, prof, structurer)
+    import datetime
+
     return {
         "name": output_name(Path(safe)),
+        "date": datetime.date.today().isoformat(),
         "text": res.doc.text,
         "manifest": res.manifest,
         "summary": summarize(res),
@@ -319,8 +322,8 @@ function download(name, text, type) {
   a.href = URL.createObjectURL(new Blob([text], { type }));
   a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
-$("dlTxt").onclick = () => result && download(result.name + "_cleaned.txt", result.text, "text/plain;charset=utf-8");
-$("dlJson").onclick = () => result && download(result.name + "_manifest.json", JSON.stringify(result.manifest, null, 1), "application/json");
+$("dlTxt").onclick = () => result && download(result.name + "_cleaned_" + result.date + ".txt", result.text, "text/plain;charset=utf-8");
+$("dlJson").onclick = () => result && download(result.name + "_manifest_" + result.date + ".json", JSON.stringify(result.manifest, null, 1), "application/json");
 </script>
 </body>
 </html>

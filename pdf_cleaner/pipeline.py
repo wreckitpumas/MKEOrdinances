@@ -319,12 +319,33 @@ def _template(text: str) -> str:
     return re.sub(r"\d+", "#", text)
 
 
-def write_outputs(res: Result, out_dir: Path) -> tuple[Path, Path]:
+def cleaned_date(date: str | None = None) -> str:
+    """The date in output file names: YYYY-MM-DD, today unless given."""
+    import datetime
+
+    if date:
+        datetime.date.fromisoformat(date)  # raises on a bad date
+        return date
+    return datetime.date.today().isoformat()
+
+
+def output_paths(out_dir: Path, name: str, date: str) -> dict[str, Path]:
+    """Every per-PDF output file carries the date it was cleaned."""
+    return {
+        "txt": out_dir / f"{name}_cleaned_{date}.txt",
+        "manifest": out_dir / f"{name}_manifest_{date}.json",
+        "removed": out_dir / f"{name}_removed_lines_{date}.txt",
+    }
+
+
+def write_outputs(res: Result, out_dir: Path, date: str | None = None) -> tuple[Path, Path]:
     out_dir.mkdir(parents=True, exist_ok=True)
-    txt = out_dir / f"{res.name}_cleaned.txt"
-    man = out_dir / f"{res.name}_manifest.json"
-    txt.write_text(res.doc.text, encoding="utf-8")
-    man.write_text(json.dumps(res.manifest, indent=1, ensure_ascii=False), encoding="utf-8")
+    date = cleaned_date(date)
+    paths = output_paths(out_dir, res.name, date)
+    res.manifest["cleaned_on"] = date
+    res.manifest["files"] = {k: v.name for k, v in paths.items()}
+    paths["txt"].write_text(res.doc.text, encoding="utf-8")
+    paths["manifest"].write_text(json.dumps(res.manifest, indent=1, ensure_ascii=False), encoding="utf-8")
     if res.removed is not None:
-        section_checks.write_removed_lines(out_dir / f"{res.name}_removed_lines.txt", res.removed)
-    return txt, man
+        section_checks.write_removed_lines(paths["removed"], res.removed)
+    return paths["txt"], paths["manifest"]
