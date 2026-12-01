@@ -109,7 +109,9 @@ python3 -m pdf_cleaner.table_review export "/path/to/file.pdf" out/<name>_manife
 ```
 
 1. **Look and read:** open the exported PNG image(s) and read `region_text.txt` (the exact text layer) and `current.md`.
-2. **Write the table:** write one markdown pipe table to `review/<table-id>/fixed.md`, laid out as the image shows. Use only words and numbers from `region_text.txt`, exactly as written. Use an empty header row if the table has no header. Put every text-layer token in the table exactly once. Don't correct typos, expand abbreviations, or invent column names.
+2. **Write the table:** write one markdown pipe table to `review/<table-id>/fixed.md`, laid out as the image shows. Use only words and numbers from `region_text.txt`, exactly as written. Use an empty header row if the table has no header. Put every text-layer token in the table at least once. Don't correct typos, expand abbreviations, or invent column names.
+
+   **The markdown header row must hold the real column names.** A table is flagged most often because it has two header levels, for example a group label ("Residential") spanning two district columns (R1, R2). Markdown has one header row and no merged cells, so the cleaner's version puts the group labels in the header and the real column names in an ordinary row, which a search tool can't use as headers. Fold the levels into one header row instead, repeating each group label for every column it spans: `| Uses | Residential R1 | Residential R2 | Commercial C1 | Commercial C2 |`. Repeating a label is fine; the fidelity check allows it, because nothing new is added. Accepting the cleaner's table unchanged is right only when its header row already names every column.
 3. **Apply it:**
 
 ```bash
