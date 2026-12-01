@@ -108,9 +108,10 @@ inventory:
   section_lines:
     - pattern: '^(\d{1,3}[A-Z]?(?:\s?-\s?\d+[A-Za-z]?(?:\.\d+)?[a-z]?)+)\s?\.\s+[A-Z“"(\[]'
       match: id
-    # Headings that omit the period after the number ("99-99 Title."): the title
-    # must end with a period, which running headers ("99-99 Chapter Name") never do.
-    - pattern: '^(\d{1,3}[A-Z]?(?:-\d+[A-Za-z]?(?:\.\d+)?[a-z]?)+)\s+[A-Z][^.]{2,80}\.(?:\s|$)'
+    # Headings that omit the period after the number ("99-99 Title."): a two-part
+    # number (every such heading in the survey) and a title ending in a period.
+    # Running headers name subsections with three or more parts ("99-9-9 Name").
+    - pattern: '^(\d{1,3}[A-Z]?-\d+[A-Za-z]?(?:\.\d+)?)\s+[A-Z][^.]{2,80}\.(?:\s|$)'
       match: id
     - pattern: '^(CHAPTER \d+[A-Z]?)$'
       match: text
