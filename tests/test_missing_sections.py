@@ -134,6 +134,21 @@ def test_heading_at_page_bottom_is_not_merged_with_next_page(tmp_path):
     assert "### Placeholder Range 9XX" in lines
 
 
+def test_heading_wrapped_with_hyphen_stays_one_heading(tmp_path):
+    prof, _ = profile_with(tmp_path, headings__bold_lines=[{"level": 2, "line": r"^PLACEHOLDER SECTION \d+:.*$"}])
+    pdf = tmp_path / "b2.pdf"
+    d = Doc(pdf)
+    d.line("The placeholder text mentions the PLACEHOLDER word once.")
+    d.gap()
+    d.line("PLACEHOLDER SECTION 9: PLACEHOLDER WORDS AND PLACE-", bold=True)
+    d.line("HOLDER TEXT", bold=True)
+    d.gap()
+    d.line("Placeholder body text of the section.")
+    d.save()
+    lines = run(pdf, prof, tmp_path).doc.text.splitlines()
+    assert "## PLACEHOLDER SECTION 9: PLACEHOLDER WORDS AND PLACEHOLDER TEXT" in lines
+
+
 # ---------------------------------------------------------------------------
 # Cause C: a heading set in regular weight was not recognized because the
 # rule required bold (Salary pay ranges, Positions divisions).
@@ -230,3 +245,15 @@ def test_completeness_check_reports_missing_section_and_warns(tmp_path, capsys):
     assert (out / "placeholder doc_removed_lines.txt").exists()
     report = (out / "extraction_report.md").read_text()
     assert "Section completeness" in report and "999-2" in report
+
+
+def test_coverage_check_flags_dropped_text_but_not_split_words():
+    from pdf_cleaner.completeness import page_coverage
+
+    raw = ["Placeholder alpha beta gamma delta. A p ril placeholder text. " + " ".join(f"word{i}" for i in range(40))]
+    page_map = [{"page": 1, "start": 0, "end": 10_000}]
+    full = "Placeholder alpha beta gamma delta. April placeholder text. " + " ".join(f"word{i}" for i in range(40))
+    assert page_coverage(raw, full, page_map, {})[0]["coverage"] == 1.0  # "A p ril" is "April"
+    dropped = "Placeholder alpha. April placeholder text."  # 43 of 49 words missing
+    res = page_coverage(raw, dropped, page_map, {})[0]
+    assert res["coverage"] < 0.98 and "word7" in res["missing_sample"] or res["coverage"] < 0.2

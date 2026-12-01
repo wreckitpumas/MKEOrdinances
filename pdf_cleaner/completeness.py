@@ -204,7 +204,10 @@ def page_windows(doc_text: str, page_map: list[dict], tables: list[dict]) -> dic
     """Output text that can hold each page's words: from the paragraph in
     progress when the page starts, through the next page, plus every table
     block (merged tables are written once, at their first page)."""
-    pages = sorted({m["page"] for m in page_map})
+    # Every page, including pages that fall entirely inside one long paragraph
+    # or table and so start no page_map entry of their own.
+    last = max((m["page"] for m in page_map), default=0)
+    pages = range(1, last + 2)
     out: dict[int, list[str]] = {}
     for p in pages:
         before = [m for m in page_map if m["page"] < p]
@@ -245,27 +248,29 @@ def page_coverage(pages: list[str], doc_text: str, page_map: list[dict], removed
                 i += 1
                 continue
             need_left[t] -= 1
-            if have[t] > 0:
-                have[t] -= 1
-                found += 1
-                i += 1
-                continue
-            # A word or number split by stray spaces in the text layer ("provi d ed").
+            # Prefer joining fragments: pdftotext sometimes splits one word of the
+            # text layer with spaces ("A p ril", "a g e nts").
             joined, used = t, 1
-            for k in range(1, 4):
+            best = None
+            for k in range(1, 5):
                 if i + k >= len(seq):
                     break
                 joined += seq[i + k]
                 if have[joined] > 0:
-                    used = k + 1
-                    break
-            if used > 1:
+                    best = (joined, k + 1)
+            if best is not None:
+                joined, used = best
                 have[joined] -= 1
                 found += used
                 for k in range(1, used):
                     if need_left[seq[i + k]] > 0:
                         need_left[seq[i + k]] -= 1
                 i += used
+                continue
+            if have[t] > 0:
+                have[t] -= 1
+                found += 1
+                i += 1
                 continue
             if any(have[t[:k]] > 0 and have[t[k:]] > 0 for k in range(1, len(t))):
                 found += 1  # hyphenated compound kept as two words in the output

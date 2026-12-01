@@ -76,7 +76,9 @@ def join_hyphen(left: str, right: str, vocab: Counter, stats: Stats) -> tuple[st
     if not stem[-1].isalpha() or not right[0].isalpha():
         # "59-" + "11" or "one-" + "2" style: keep the hyphen, no space.
         return left + right, True
-    if right[0].isupper():
+    if right[0].isupper() and not (stem.isupper() and right.split()[0].rstrip(".,;:)").isupper()):
+        # "Investor-" + "Owned": a capitalized compound keeps its hyphen. All-caps
+        # text ("LONGEV-" + "ITY") falls through to the vocabulary check below.
         stats.hyphen_kept += 1
         return left + right, True
     rcore = core(right)
@@ -117,8 +119,11 @@ def starts_new(prev: Line | None, cur: Line, section_rx: re.Pattern | None, stan
     first_w = cur.words[0]
     if first_w.bold and section_rx and section_rx.match(first_w.text):
         return True
-    # Lines such as "CHAPTER 59" always stand alone.
-    if any(rx.match(prev.text) or rx.match(cur.text) for rx in standalone):
+    # Lines such as "CHAPTER 59" always stand alone, except that a heading line
+    # ending in a broken word ("... AND LONGEV-") continues on the next line.
+    if any(rx.match(cur.text) for rx in standalone):
+        return True
+    if any(rx.match(prev.text) for rx in standalone) and not re.search(r"[A-Za-z]-$", prev.text):
         return True
     cur_bold = all(w.bold for w in cur.words)
     prev_bold = all(w.bold for w in prev.words)
