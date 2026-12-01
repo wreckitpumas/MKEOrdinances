@@ -168,6 +168,27 @@ Without `ANTHROPIC_API_KEY` the tool runs deterministically and says so.
 - **Spot checks**: 5 random sections and 3 random tables per PDF compared with `pdftotext` page text.
 - **Suspicious pages**: pages with much less output than text layer, leftover page numbers, lines equal to a running header.
 
+### Section completeness (independent of the cleaner)
+
+`pdf_cleaner/completeness.py` reads each PDF again with `pdftotext`, a different extractor. It uses its own lenient patterns from each profile's `inventory` block, never the cleaner's heading rules, so it can catch what the cleaner misses. It runs five checks:
+
+1. **Section inventory.** Every raw line that starts like a section heading is a candidate:
+   - `99-9. Title`
+   - `99-9 Title.` (a two-part number with no period after it)
+   - `CHAPTER 99`
+   - the heading lines of Positions and Salary
+
+   Candidates missing from the manifest are reported with page and 15 lines of raw context. A section number at the start of a line is ignored when the previous line ends with a citing word ("... as provided in s."), because it is a citation.
+2. **Numbering gaps.** Within a chapter, each jump between consecutive output sections (99-7 then 99-9) is checked against the PDF and labeled:
+   - `missing from output`
+   - `listed in a table of contents, no section heading in the PDF text`
+   - `not in PDF` (the numbering skips it, as is common in the Code)
+3. **Tables of contents.** Section numbers in chapter tables of contents are compared with the output sections.
+4. **Text coverage.** For each page, the share of its words that appear in the output, excluding lines removed on purpose. Pages below 98 percent are flagged.
+5. **Removal audit.** Every removed line goes to `output/<name>_removed_lines.txt` with page and kind (header, footer, placeholder, repeated table text). A removed line is marked SUSPICIOUS when it contains a section heading, or is a long line that appears only once (running headers repeat).
+
+Results go into each manifest (`completeness`) and the report's "Section completeness" table. If any section is missing, the run ends with a WARNING listing the missing sections and exits with code 3 instead of 0.
+
 ## Tests
 
 ```bash
