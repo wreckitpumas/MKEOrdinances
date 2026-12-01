@@ -10309,7 +10309,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch2",
@@ -10330,7 +10332,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch3",
@@ -10351,7 +10355,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch4",
@@ -10372,7 +10378,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch5",
@@ -10393,7 +10401,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch6",
@@ -10414,7 +10424,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch6",
@@ -10438,7 +10450,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch7",
@@ -10459,7 +10473,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch8",
@@ -10480,7 +10496,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch10",
@@ -10501,7 +10519,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch11",
@@ -10522,7 +10542,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch12",
@@ -10543,7 +10565,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch13",
@@ -10564,7 +10588,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch14",
@@ -10585,7 +10611,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch15",
@@ -10606,7 +10634,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch16",
@@ -10627,7 +10657,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch16",
@@ -10652,7 +10684,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch17",
@@ -10673,7 +10707,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch17",
@@ -10697,7 +10733,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch18",
@@ -10718,7 +10756,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch19",
@@ -10739,7 +10779,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch20",
@@ -10760,7 +10802,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch22",
@@ -10781,7 +10825,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch34",
@@ -10803,7 +10849,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch35",
@@ -10825,7 +10873,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch36",
@@ -10846,7 +10896,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch16",
@@ -10870,7 +10922,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "history-ch16"
+   "merged_into": "history-ch16",
+   "page_bboxes": null,
+   "region_text": null
   }
  ],
  "stats": {

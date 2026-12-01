@@ -10820,7 +10820,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch207",
@@ -10841,7 +10843,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch207",
@@ -10865,7 +10869,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch214",
@@ -10886,7 +10892,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch217",
@@ -10907,7 +10915,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch217",
@@ -10931,7 +10941,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch218",
@@ -10952,7 +10964,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch222",
@@ -10973,7 +10987,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch222",
@@ -11000,7 +11016,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch223",
@@ -11021,7 +11039,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p153",
@@ -11043,7 +11063,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch225",
@@ -11064,7 +11086,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch228",
@@ -11085,7 +11109,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch228",
@@ -11109,7 +11135,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch236",
@@ -11130,7 +11158,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch239",
@@ -11151,7 +11181,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch240",
@@ -11172,7 +11204,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch244",
@@ -11193,7 +11227,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch244",
@@ -11219,7 +11255,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch245",
@@ -11240,7 +11278,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch246",
@@ -11261,7 +11301,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch246",
@@ -11285,7 +11327,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch251",
@@ -11306,7 +11350,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch251",
@@ -11330,7 +11376,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch252",
@@ -11351,7 +11399,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch257",
@@ -11372,7 +11422,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch257",
@@ -11396,7 +11448,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch261",
@@ -11417,7 +11471,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch263",
@@ -11441,7 +11497,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch264",
@@ -11462,7 +11520,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch264",
@@ -11486,7 +11546,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch265",
@@ -11510,7 +11572,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch275",
@@ -11531,7 +11595,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch289",
@@ -11552,7 +11618,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch289",
@@ -11576,7 +11644,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch290",
@@ -11597,7 +11667,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch290",
@@ -11621,7 +11693,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch295",
@@ -11644,7 +11718,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p324",
@@ -11667,7 +11743,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-403-2-a",
@@ -11692,7 +11770,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p384",
@@ -11713,7 +11793,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p384-2",
@@ -11734,7 +11816,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-404-1",
@@ -11763,7 +11847,64 @@
     "fidelity_fail"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     394,
+     [
+      76.9,
+      89.4,
+      535.2,
+      407.7
+     ]
+    ],
+    [
+     395,
+     [
+      76.6,
+      63.2,
+      535.7,
+      644.6
+     ]
+    ],
+    [
+     396,
+     [
+      81.0,
+      63.2,
+      553.7,
+      651.0
+     ]
+    ],
+    [
+     397,
+     [
+      99.0,
+      63.2,
+      549.1,
+      661.7
+     ]
+    ],
+    [
+     398,
+     [
+      99.0,
+      74.8,
+      553.7,
+      706.2
+     ]
+    ],
+    [
+     399,
+     [
+      76.6,
+      67.6,
+      553.7,
+      326.8
+     ]
+    ]
+   ],
+   "region_text": "Table 295-404-1\nNUMBER OF BICYCLE PARKING SPACES REQUIRED, BY USE\nUse\nLong-Term Bicycle Parking Short-Term Bicycle\nSpaces Required Parking Spaces Required\nRESIDENTIAL USES\nSingle-family dwelling none none\nTwo-family dwelling none none\nMulti-family dwelling one for every 4 dwelling units one for every 30 dwelling\nunits; min. of 2 spaces\nPermanent supportive housing none none\nTransitional housing none none\nAttached single-family dwelling none none\nLive-work unit none none\nMobile home none none\nWatchman/service quarters none none\nFamily day care home none none\nAccessory dwelling unit none none\nGROUP RESIDENTIAL USES\nRooming house one for every 4 beds one for every 30 beds; min.\nof 2 spaces\nConvent, rectory or monastery none none\nDormitory one for every 4 beds one for every 30 beds; min.\nof 2 spaces\nFraternity or sorority one for every 4 beds one for every 30 beds; min.\nof 2 spaces\nAdult family home none none\nTable 295-404-1\nNUMBER OF BICYCLE PARKING SPACES REQUIRED, BY USE\nUse\nLong-Term Bicycle Parking Spaces Short-Term Bicycle Parking Spaces\nRequired Required\nFoster Homes\nFoster family home none none\nSmall foster home none none\nGroup home or group foster home none none\nShelter Care Facilities\nFamily shelter care facility none none\nSmall group shelter care facility none none\nLarge group shelter care facility none none\nCommunity living arrangement none none\nEDUCATIONAL USES\nDay care center none none\nSchool, elementary or secondary one per classroom one per classroom\nCollege one per classroom one per classroom\nSchool, personal instruction one per classroom one per classroom\nCOMMUNITY-SERVING USES\nLibrary see general office see general retail establishment\nCultural institution see general office see general retail establishment\nCommunity center see general office see general retail establishment\nReligious assembly none one for every 30 seats in the assembly hall;\nmin. of 2 spaces\nCemetery or other place of interment none none\nPublic safety facility none none\nCorrectional facility none none\nCOMMERCIAL AND OFFICE USES\nGeneral office for an occupancy larger than 12,000 sq. one for every 24,000 sq. ft. of gross floor\nft., one for every 6,000 sq. ft. of gross area; min. of 2 spaces\nfloor area; min. of 2 spaces\nGovernment office see general office see general office\nBank or other financial institution see general office see general office\nCurrency exchange, payday loan or title see general retail establishment see general retail establishment\nloan agency\nInstallment loan agency see general retail establishment see general retail establishment\nCash-for-gold business see general retail establishment see general retail establishment\nPawn shop see general retail establishment see general retail establishment\nRetail establishment, general for an occupancy larger than12,000 sq. one for every 3,000 sq. ft. of gross floor\nft., one for every 6,000 sq. ft. of gross area; min. of 2 spaces\nfloor area; min. of 2 spaces\nGarden supply or landscaping center see general retail establishment see general retail establishment\nHome improvement center see general retail establishment see general retail establishment\nSecondhand store see general retail establishment see general retail establishment\nOutdoor merchandise sales none see general retail establishment\nArtist studio none none\nTable 295-404-1\nNUMBER OF BICYCLE PARKING SPACES REQUIRED, BY USE\nLong-Term Bicycle Parking Short-Term Bicycle Parking\nUse\nSpaces Required Spaces Required\nAdult retail establishment see general retail establishment see general retail establishment\nTobacco or e-cigarette retailer see general retail establishment see general retail establishment\nHEALTH CARE AND SOCIAL ASSISTANCE USES\nMedical office see general office see general office\nHealth clinic see general office see general office\nHospital see general office see general office\nMedical service facility see general office see general office\nSocial service facility see general office see general office\nEmergency residential shelter as required by the board for as required by the board for\nspecial use approval special use approval\nNursing home see general office see general office\nAdult day care None none\nGENERAL SERVICE USES\nPersonal service establishment see general retail establishment see general retail establishment\nBusiness service see general office see general office\nCatering service see general office see general office\nFuneral home see general office see general office\nLaundromat see general retail establishment see general retail establishment\nDry cleaning establishment see general retail establishment see general retail establishment\nFurniture and appliance rental and leasing see general retail establishment see general retail establishment\nHousehold maintenance and repair service see general retail establishment see general retail establishment\nTool/equipment rental facility see general retail establishment see general retail establishment\nAnimal Services\nAnimal hospital/clinic see general retail establishment see general retail establishment\nAnimal boarding facility see general retail establishment see general retail establishment\nAnimal grooming or training facility see general retail establishment see general retail establishment\nMOTOR VEHICLE USES\nLight Motor Vehicle\nSales facility none none\nRental facility none none\nRepair facility none none\nBody shop none none\nOutdoor storage none none\nWholesale facility none none\nHeavy Motor Vehicle\nSales facility none none\nRental facility none none\nRepair facility none none\nBody shop none none\nOutdoor storage none none\nGeneral Motor Vehicle\nTable 295-404-1\nNUMBER OF BICYCLE PARKING SPACES REQUIRED, BY USE\nLong-Term Bicycle Parking Short-Term Bicycle Parking\nUse\nSpaces Required Spaces Required\nFilling station see general retail establishment see general retail establishment\nCar wash none none\nNon-restaurant drive-through facility none none\nElectric vehicle charging facility none none\nParking\nParking lot, principal use none none\nParking lot, accessory use none none\nParking structure, principal use none one space for every 50 motor\nvehicle spaces\nParking structure, accessory use none none\nHeavy motor vehicle parking lot, principal use none none\nHeavy motor vehicle parking lot, accessory use none none\nACCOMMODATION AND FOOD SERVICE USES\nBed and breakfast none none\nHotel, commercial see general retail establishment, see general retail establishment,\nwith number of spaces required with number of spaces required\nbased on aggregate floor area based on aggregate floor area\ndevoted to restaurant, tavern and devoted to restaurant, tavern and\nretail space accessory to hotel retail space accessory to hotel\nHotel, residential one for every 4 beds one for every 30 beds; min. of 2\nspaces\nTavern see general retail establishment see general retail establishment\nBrewpub see general retail establishment see general retail establishment\nAssembly hall none one for every 30 seats in the\nassembly hall; min. of 2 spaces\nRestaurant without drive-through facility see general retail establishment see general retail establishment\nRestaurant with drive-through facility see general retail establishment see general retail establishment\nENTERTAINMENT AND RECREATION USES\nPark or playground none none\nFestival grounds none none\nRecreation facility, indoor see general retail establishment see general retail establishment\nRecreation facility, outdoor none none\nHealth club see general retail establishment see general retail establishment\nSports facility none none\nGaming facility none none\nTheater one per screen 4 per screen\nConvention and exposition center none none\nMarina none none\nOutdoor racing facility none none\nSTORAGE, RECYCLING AND WHOLESALE TRADE USES\nRecycling collection facility none none\nMixed-waste processing facility none none\nMaterial reclamation facility none none\nSalvage operation, indoor none none\nTable 295-404-1\nNUMBER OF BICYCLE PARKING SPACES REQUIRED, BY USE\nLong-Term Bicycle Parking Short-Term Bicycle Parking\nUse\nSpaces Required Spaces Required\nSalvage operation, outdoor none none\nWholesale and distribution facility, indoor none none\nWholesale and distribution facility, outdoor none none\nStorage Facilities\nIndoor none none\nSelf-service none none\nOutdoor none none\nHazardous materials none none\nTRANSPORTATION USES\nAmbulance service see general office see general office\nGround transportation service see general office see general office\nPassenger terminal none none\nHelicopter landing facility none none\nAirport none none\nShip terminal or docking facility none none nonneone\nTruck freight terminal none none nonneone\nRailroad switching, classification yard or freight terminal none none nonneone\nINDUSTRIAL USES\nAlcohol beverage facility, micro for office space, see general one for every 24,000 sq. ft. of\noffice; no requirement for non- gross floor area; min. of 2 spaces\noffice areas\nAlcohol beverage facility, large for office space, see general one for every 24,000 sq. ft. of\noffice; no requirement for non- gross floor area; min. of 2 spaces\noffice areas\nFood processing for office space, see general one for every 24,000 sq. ft. of\noffice; no requirement for non- gross floor area; min. of 2 spaces\noffice areas\nManufacturing, light for office space, see general one for every 24,000 sq. ft. of\noffice; no requirement for non- gross floor area; min. of 2 spaces\noffice areas\nManufacturing, heavy for office space, see general one for every 24,000 sq. ft. of\noffice; no requirement for non- gross floor area; min. of 2 spaces\noffice areas\nManufacturing, intense for office space, see general one for every 24,000 sq. ft. of\noffice; no requirement for non- gross floor area; min. of 2 spaces\noffice areas\nResearch and development see general office see general office\nProcessing or recycling of mined materials none none\nIndustrial wastewater treatment facility none one for every 24,000 sq. ft. of\ngross floor area; min. of 2 spaces\nContractor’s shop none none\nContractor’s yard none none\nAGRICULTURAL USES\nPlant nursery or greenhouse none none\nRaising of livestock none none\nCommunity garden none none\nCommercial farming enterprises none none\nTable 295-404-1\nNUMBER OF BICYCLE PARKING SPACES REQUIRED, BY USE\nLong-Term Bicycle Parking Short-Term Bicycle Parking\nUse\nSpaces Required Spaces Required\nUTILITY AND PUBLIC SERVICE USES\nBroadcasting or recording studio see general office see general office\nTransmission tower none none\nWater treatment plant none none\nSewage treatment plant none none\nPower generation plant none none\nSmall wind energy system none none\nSolar farm none none\nSubstation/distribution equipment, indoor none none\nSubstation/distribution equipment, outdoor none none\nTEMPORARY USES\nSeasonal market none see general retail establishment\nTemporary real estate sales office none see general retail establishment\nConcrete/batch plant, temporary none none\nLive entertainment special event none none"
   },
   {
    "id": "295-405-2-b-4",
@@ -11786,7 +11927,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-405-3-a",
@@ -11809,7 +11952,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-405-3-b",
@@ -11835,7 +11980,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     406,
+     [
+      87.4,
+      72.5,
+      524.7,
+      507.1
+     ]
+    ]
+   ],
+   "region_text": "Table 295-405-3-b\nOPTIONS FOR SCREENING LIGHT MOTOR VEHICLE PARKING LOTS AND VEHICLE OPERATING\nAREAS FROM RESIDENTIAL DISTRICTS\nOption A Option B Option C\nMinimum width of\n10 ft. 5 ft. none\nlandscaped area\nType and minimum\n1 evergreen tree or 2 1 evergreen tree or 2\nnumber of plants\ntall shrubs per 5 linear tall shrubs per 10 linear none\nrequired in landscaped\nft. ft.\narea\nFence/wall required none opaque fence or wall masonry wall\nFence/wall minimum\nnone 4 ft. 4 ft.\nheight\nFence/wall opacity portions below 4 ft. portions below 4 ft.\nnone\nrequirement shall be 100% opaque shall be 100% opaque\nMinimum width of\n10 ft. 5 ft. none\nlandscaped area\nType and minimum\n2 low shrubs or 4 2 low shrubs or 4\nnumber of plants\nperennials/ornamental perennials/ornamental none\nrequired in landscaped\ngrasses per 5 linear ft. grasses per 10 linear ft.\narea\nornamental fence or\nFence/wall required none masonry wall\nopaque fence or wall\nFence/wall minimum\nnone 3 ft. 3 ft.\nheight\nportions below 3 ft.\nportions above 4 ft. shall be at least 50%\nFence/wall opacity\nnone shall be at least 50% opaque; portions above\nrequirement\nopen 4 ft. shall be at least\n50% open\nAdjacent to a Front Yard Adjacent to a Side or Rear Yard"
   },
   {
    "id": "295-405-4-a",
@@ -11858,7 +12015,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-405-4-b",
@@ -11881,7 +12040,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-405-5-a",
@@ -11904,7 +12065,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-405-5-b",
@@ -11927,7 +12090,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p411",
@@ -11950,7 +12115,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p411-2",
@@ -11973,7 +12140,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p412",
@@ -11996,7 +12165,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-503-1",
@@ -12028,7 +12199,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     429,
+     [
+      112.6,
+      65.8,
+      505.1,
+      722.1
+     ]
+    ]
+   ],
+   "region_text": "Table 295-503-1\nRESIDENTIAL DISTRICTS USE TABLE\nY = Permitted Use L = Limited Use Zoning Districts\nS = Special Use N = Prohibited Use\nUses\nRESIDENTIAL USES\nSingle-family dwelling Y Y Y Y Y Y Y Y Y\nTwo-family dwelling L L Y Y Y Y Y Y Y\nMulti-family dwelling N N L L L Y Y Y Y\nPermanent supportive housing N N N N N Y Y Y Y\nTransitional housing N N N N S S S S S\nAttached single-family dwelling N N L L L Y Y Y Y\nLive-work unit N N N L L L L Y Y\nMobile home N N N N N N N N N\nWatchman/service quarters N N N N N N N N N\nFamily day care home L L L L L L L L L\nAccessory dwelling unit L L L L L L L L L\nGROUP RESIDENTIAL USES\nRooming house N N N N S S S S S\nConvent, rectory or monastery Y Y Y Y Y Y Y Y Y\nDormitory N N N N S S S S S\nFraternity or sorority N N N N S S S S S\nAdult family home L L L L L L L L L\nFoster Homes\nFoster family home Y Y Y Y Y Y Y Y Y\nSmall foster home L L L L L L L L L\nGroup home or group foster home L L L L L L L L L\nShelter Care Facilities\nFamily shelter care facility Y Y Y Y Y Y Y Y Y\nSmall group shelter care facility L L L L L L L L L\nLarge group shelter care facility N N N N S S S S S\nCommunity living arrangement L L L L L L L L L\nEDUCATIONAL USES\nDay care center L L L L L L L L L\nSchool, elementary or secondary Y Y Y Y Y Y Y Y Y\nCollege N N N N S S S Y Y\nSchool, personal instruction N L N L L N L Y Y\nCOMMUNITY-SERVING USES\nLibrary Y Y Y Y Y Y Y Y Y\nCultural institution N L N L L L L L L\nCommunity center N S N N S S S S S\nReligious assembly Y Y Y Y Y Y Y Y Y\nCemetery or other place of interment N N N N N N N N N\nPublic safety facility Y Y Y Y Y Y Y Y Y\nCorrectional facility N N N N N N N N N\nRS1-RS5\nRS6\nRT1-RT2\nRT3\nRT4-RT5\nRM1-RM2\nRM3-RM7\nR01\nR02"
   },
   {
    "id": "295-503-1-p430",
@@ -12060,7 +12243,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     430,
+     [
+      112.6,
+      65.9,
+      522.1,
+      698.3
+     ]
+    ]
+   ],
+   "region_text": "Table 295-503-1\nRESIDENTIAL DISTRICTS USE TABLE\nY = Permitted Use L = Limited Use Zoning Districts\nS = Special Use N = Prohibited Use\nUses\nCOMMERCIAL AND OFFICE USES\nGeneral office N L N L L N L Y Y\nGovernment office N L N L L N L Y Y\nBank or other financial institution N L N L L N L Y Y\nCurrency exchange, payday loan or title loan agency N N N N N N N N N\nInstallment loan agency N N N N N N N N N\nCash-for-gold business N N N N N N N N N\nPawn shop N N N N N N N N N\nRetail establishment, general N L N L L N L L L\nGarden supply or landscaping center N N N N N N N N N\nHome improvement center N N N N N N N N N\nSecondhand store N N N N N N N S S\nOutdoor merchandise sales N N N N N N N N N\nArtist studio N L N L L N L Y Y\nAdult retail establishment N N N N N N N N N\nTobacco or e-cigarette retailer N N N N N N N N N\nHEALTH CARE AND SOCIAL ASSISTANCE USES\nMedical office N L N L L N L Y Y\nHealth clinic N N N N N N S S S\nHospital N N N N N N N N N\nMedical service facility N N N N N N N N N\nSocial service facility N N N N S N S S S\nEmergency residential shelter N N N N N S S S S\nNursing home N S N N S S S S S\nAdult Day Care L L L L L L L L L\nGENERAL SERVICE USES\nPersonal service N L N L L N L Y Y\nBusiness service N S N L S N S L L\nCatering service N L N L L N L L L\nFuneral home N L N L L N L Y Y\nLaundromat N N N L N N N L L\nDry cleaning establishment N L N L L N L L L\nFurniture and appliance rental and leasing N N N N N N N N N\nHousehold maintenance and repair service N N N N N N N N N\nTool/equipment rental facility N N N N N N N N N\nAnimal Services\nAnimal hospital/clinic N N N N N N N N N\nAnimal boarding facility N N N N N N N N N\nAnimal grooming or training facility N N N N N N N N N\nRS1-RS5\nRS6\nRT1-RT2\nRT3\nRT4-RT5\nRM1-RM2\nRM3-RM7\nR01\nR02"
   },
   {
    "id": "295-503-1-p431",
@@ -12092,7 +12287,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     431,
+     [
+      112.6,
+      65.9,
+      520.9,
+      721.3
+     ]
+    ]
+   ],
+   "region_text": "Table 295-503-1\nRESIDENTIAL DISTRICTS USE TABLE\nY = Permitted Use L = Limited Use Zoning Districts\nS = Special Use N = Prohibited Use\nUses\nMOTOR VEHICLE USES\nLight Motor Vehicle\nSales facility N N N N N N N N N\nRental facility N N N N N N N N N\nRepair facility N N N N N N N N N\nBody Shop N N N N N N N N N\nOutdoor storage N N N N N N N N N\nWholesale facility N N N N N N N N N\nHeavy Motor Vehicle\nSales facility N N N N N N N N N\nRental facility N N N N N N N N N\nRepair facility N N N N N N N N N\nBody shop N N N N N N N N N\nOutdoor storage N N N N N N N N N\nGeneral Motor Vehicle\nFilling station N N N N N N N N N\nCar wash N N N N N N N N N\nNon-restaurant drive-through facility N N N N N N N N N\nS\nElectric vehicle charging facility S S S S S S S S S\nParking\nParking lot, principal use N S N N S S S S S\nParking lot, accessory use Y L Y Y L Y L Y L\nParking structure, principal use N N N N N N S S S\nParking structure, accessory use N N N N N Y L Y L\nHeavy motor vehicle parking lot, principal N N N N N N N N N\nHeavy motor vehicle parking lot, accessory N N N N N N N N N\nACCOMMODATION AND FOOD SERVICE USES\nBed and breakfast S L L L L L L Y Y\nHotel, commercial N N N N N N N N S\nHotel, residential N N N N N N N N Y\nTavern N L N L L N L N S\nBrewpub N N N N N N N N S\nAssembly hall N N N N N N N N L\nRestaurant without drive-through facility N L N L L N L Y Y\nRestaurant with drive-through facility N N N N N N N N N\nENTERTAINMENT AND RECREATION USES\nPark or playground Y Y Y Y Y Y Y Y Y\nFestival grounds N N N N N N N N N\nRecreation facility, indoor N N N N N N N S S\nRecreation facility, outdoor N N N N N N N N N\nRS1-RS5\nRS6\nRT1-RT2\nRT3\nRT4-RT5\nRM1-RM2\nRM3-RM7\nR01\nR02"
   },
   {
    "id": "295-503-1-p432",
@@ -12124,7 +12331,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     432,
+     [
+      112.6,
+      65.9,
+      520.9,
+      723.2
+     ]
+    ]
+   ],
+   "region_text": "Table 295-503-1\nRESIDENTIAL DISTRICTS USE TABLE\nY = Permitted Use L = Limited Use Zoning Districts\nS = Special Use N = Prohibited Use\nUses\nHealth club N N N N N N N Y Y\nSports facility N N N N N N N N N\nGaming facility N N N N N N N N N\nTheater N N N N N N N L L\nConvention and exposition center N N N N N N N N N\nMarina N N N N N N N N N\nOutdoor racing facility N N N N N N N N N\nSTORAGE, RECYCLING AND WHOLESALE TRADE USES\nRecycling collection facility N N N N N N N S S\nMixed-waste processing facility N N N N N N N N N\nMaterial reclamation facility N N N N N N N N N\nSalvage operation, indoor N N N N N N N N N\nSalvage operation, outdoor N N N N N N N N N\nWholesale and distribution facility, indoor N N N N N N N N N\nWholesale and distribution facility, outdoor N N N N N N N N N\nStorage Facilities\nIndoor N N N N N N N N N\nSelf-service N N N N N N N N N\nOutdoor N N N N N N N N N\nHazardous materials N N N N N N N N N\nTRANSPORTATION USES\nAmbulance service N N N N N N N N N\nGround transportation service N N N N N N N N N\nPassenger terminal N N N N N N N N N\nHelicopter landing facility N N N N N N N N N\nAirport N N N N N N N N N\nShip terminal or docking facility N N N N N N N N N\nTruck freight terminal N N N N N N N N N\nRailroad switching, classification yard or freight N N N N N N N N N\nterminal\nINDUSTRIAL USES\nAlcohol beverage facility, micro N N N N N N N N N\nAlcohol beverage facility, large N N N N N N N N N\nFood processing N N N N N N N N N\nManufacturing, light N N N N N N N N N\nManufacturing, heavy N N N N N N N N N\nManufacturing, intense N N N N N N N N N\nResearch and development N N N N N N N N N\nProcessing or recycling of mined materials N N N N N N N N N\nIndustrial wastewater treatment facility N N N N N N N N N\nContractor’s shop N N N N N N N N N\nContractor’s yard N N N N N N N N N\nRS1-RS5\nRS6\nRT1-RT2\nRT3\nRT4-RT5\nRM1-RM2\nRM3-RM7\nR01\nR02"
   },
   {
    "id": "295-503-1-p433",
@@ -12156,7 +12375,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     433,
+     [
+      112.6,
+      64.4,
+      520.9,
+      465.9
+     ]
+    ]
+   ],
+   "region_text": "Table 295-503-1\nRESIDENTIAL DISTRICTS USE TABLE\nY = Permitted Use L = Limited Use Zoning Districts\nS = Special Use N = Prohibited Use\nUses\nAGRICULTURAL USES\nPlant nursery or greenhouse Y Y Y Y Y Y Y Y Y\nRaising of livestock L L L L L L L L L\nCommunity garden Y Y Y Y Y Y Y Y Y\nCommercial farming enterprise S S S S S S S S S\nUTILITY AND PUBLIC SERVICE USES\nBroadcasting or recording studio N N N N N N N N N\nTransmission tower L L L L L L L L L\nWater treatment plant S S S S S S S S S\nSewage treatment plant N N N N N N N N N\nPower generation plant N N N N N N N N N\nSmall wind energy system L L L L L L L L L\nSolar farm Y Y Y Y Y Y Y Y Y\nSubstation/distribution equipment, indoor S S S S S S S S S\nSubstation/distribution equipment, outdoor L L L L L L L L L\nTEMPORARY USES\nSeasonal market L L L L L L L L L\nTemporary real estate sales office L L L L L L L L L\nConcrete/batch plant, temporary L L L L L L L L L\nLive entertainment special event L L L L L L L L L\nRS1-RS5\nRS6\nRT1-RT2\nRT3\nRT4-RT5\nRM1-RM2\nRM3-RM7\nR01\nR02"
   },
   {
    "id": "295-505-2",
@@ -12191,7 +12422,28 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     440,
+     [
+      58.2,
+      55.8,
+      733.9,
+      550.4
+     ]
+    ],
+    [
+     441,
+     [
+      72.0,
+      55.9,
+      760.7,
+      527.4
+     ]
+    ]
+   ],
+   "region_text": "Table 295-505-2\nPRINCIPAL BUILDING DESIGN STANDARDS\nSingle-family Districts Two-family Districts\nRS1 RS2 RS3 RS4 RS5 RS6 RT1 RT2 RT3 RT4 RT5\nLot area, minimum (sq. ft.)\n20,000 12,000 9,000 7,200 6,000 3,600 7,200 4,800 3,000 2,400 2,400\ndetached housing\nLot area, minimum (sq. ft.)\nnot applicable 3,600 3,000 1,800 1,800 1,800\nattached housing\nLot area, maximum (sq. ft.) none none none none none none none none none none none\nLot width, minimum (ft.)\n100 100 75 60 50 30 60 40 30 24 24\ndetached housing\nLot width, minimum (ft.)\nnot applicable 30 25 18 18 16\nattached housing\nLot width, maximum (ft.) none none none none none none none none none none 80\nLot area per dwelling unit,\nnone none none none none 3,600 3,600 2,400 1,800 1,200 800\nminimum (sq. ft.) ***\nLot area per roomer or transitional 600\nNA NA NA NA NA NA NA NA NA 600\nhousing client, minimum (sq. ft.)\nLot coverage, minimum interior lot none none none none none * none none * * *\nLot coverage, maximum interior lot 15% 30% 30% 30% 30% 60% 30% 30% 50% 70% 70%\nLot coverage, minimum corner lot none none none none none * none none * * *\nLot coverage, maximum corner lot 15% 30% 30% 30% 40% 70% 40% 40% 60% 85% 85%\nFloor area, minimum\n1,500 1,500 1,300 1,200 900 none none none none none none\n(sq. ft.) one-story structure\nFloor area, minimum\n1,900 1,900 1,700 1,450 1,200 none none none none none none\n(sq. ft.) split-level or taller\nHeight, minimum (ft.) none none none none none ** none none * * *\nHeight, maximum (ft.) 45 45 45 45 45 45 45 45 45 48 48\n*The requirements of table 295-505-2-i apply in lieu of the minimum lot coverage and minimum height requirements of this table.\n**A structure shall meet the minimum height requirements of table 295-505-2-i unless it is adjacent to a lot containing a one-story house,\nin which case there shall be no minimum height requirement.\n*** Accessory dwelling units shall not be included in lot area per dwelling unit calculations.\nHeight Density Lot\nTable 295-505-2\nPRINCIPAL BUILDING DESIGN STANDARDS\nSingle -family Districts Two-family Districts\nRS1 RS2 RS3 RS4 RS5 RS6 RT1 RT2 RT3 RT4 RT5\naverage or average or\nFront setback, minimum (ft.) 25 ft., 25 ft.,\naverage average average average average average average average average\n(see s. 295-505-2-b) whichever is whichever is\nless less\nFront setback, maximum (ft.)\nnone none none none average average none none average but never more than 20 ft.\n(see s. 295-505-2-b)\n10% of lot\n10% of lot width 10% of lot width 20% of lot width\n20% of lot width but width but\nSide street setback, minimum (ft.) but never more but never more but never more 3 3\nnever more than 20 ft. never more\nthan 15 ft. than 6 ft. than 20 ft.\nthan 6 ft.\nSide street setback, maximum (ft.) none none none none none none none none none 15 15\nNorth or west side setback, minimum (ft.) 3 3 3 3 3 1.5 3 3 1.5 1.5 3\nSouth or east side setback, minimum (ft.) 6 6 6 6 6 3 6 6 3 3 3\nCombined side setback, minimum (ft.) 12 12 12 12 12 4.5 12 12 4.5 4.5 6\nMaximum depth of building\n50 50 50 50 50 75 50 50 75 100 100\nwithout side setback adjustment\nMax. no. of stories without\n2 2 2 3 3 3 2 2 3 4 4\nside or rear setback adjustment\nRear setback, minimum (ft.) interior lot 25 25 25 20 15 15 25 25 15 15 15\nRear setback, minimum (ft.) corner lot 25 25 25 15 10 10 20 20 10 10 10\nRear street setback, minimum (ft.)\naverage average average average average average average average average average average\n(see s. 295-505-2-e)\nRear street setback, maximum (ft.) none none none none none none none none none none none\nyes, if in\nMultiple principal residential buildings permitted? existence on\nsame as\nno no no no no no no no Nov. 22, 2003; yes\n*** RT4 otherwise,\nspecial use\n*** In addition to the principal residential building, one detached accessory dwelling unit is permitted on a parcel in any RS or RT district.\nRear Setback Side Setback Primary Frontage"
   },
   {
    "id": "295-505-2-p442",
@@ -12224,7 +12476,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     442,
+     [
+      72.1,
+      67.5,
+      720.0,
+      535.7
+     ]
+    ]
+   ],
+   "region_text": "Table 295-505-2\nPRINCIPAL BUILDING DESIGN STANDARDS\nMulti-family Districts Residence & Office\nRM1 RM2 RM3 RM4 RM5 RM6 RM7 R01 R02\nLot area, minimum (sq. ft.) 3,600 3,600 3,000 2,400 2,400 2,400 2,400 3,600 2,400\ndetached housing\nLot area, minimum (sq. ft.) 3,000 3,000 1,800 1,800 1,800 1,800 1,800 3,000 1,800\nattached housing\nLot area, maximum (sq. ft.) none none none none none none none none none\nLot width, minimum (ft.) 40 40 30 24 24 24 24 30 24\ndetached housing\nLot width, minimum (ft.) 25 25 18 18 18 18 18 25 18\nattached housing\nLot width, maximum (ft.) none none none none none none none none none\nLot area per dwelling unit, minimum (sq. ft.) 2,400 1,200 2,400 ea. (3 1,200 800 400 150 2,400 400\n*** or more);\n3,600 for 2;\n1,800 for 1\nLot area per dwelling unit, 1,200; 2,400 600; 1,200 for 900; 1,800 600; 1,200 400; 800 for 200; 400 for 75; 150 for a 1,200; 2,400 200; 400 for\npermanent supportive housing, for a unit with a unit with 2 for a unit for a unit a unit with 2 a unit with 2 unit with 2 or for a unit a unit with 2\nminimum (sq. ft.)** 2 or more or more with 2 or with 2 or or more or more more with 2 or or more\nbedrooms bedrooms more more bedrooms bedrooms bedrooms more bedrooms\nbedrooms bedrooms bedrooms\nLot area per roomer or transitional housing client, 1,200 600 900 600 400 200 75 1,200 200\nminimum (sq. ft.)**\nLot coverage, minimum interior lot 15% 15% * * * * 20% 15% *\nLot coverage, maximum interior lot 30% 50% 50% 70% 70% 70% 85% 30% none\nLot coverage, minimum corner lot 15% 15% * * * * 20% 15% *\nLot coverage, maximum corner lot 40% 60% 60% 85% 85% 85% 85% 40% none\nFloor area, minimum (sq. ft.) none none none none none none none none none\nOne-story structure\nFloor area, minimum (sq. ft.)\nSplit level or taller none none none none none none none none none\n*The requirements of table 295-505-2-i apply in lieu of the minimum lot coverage and minimum height requirements of this table.\n** For premises with a mixture of residential types including either permanent supportive housing or transitional housing,\nthe minimum lot area per dwelling unit or per roomer or transitional housing client shall be calculated pursuant to s. 295-505-2-n.\n*** Accessory dwelling units shall not be included in lot area per dwelling unit calculations.\nDensity Lot"
   },
   {
    "id": "295-505-2-p443",
@@ -12258,7 +12522,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     443,
+     [
+      72.0,
+      55.9,
+      720.1,
+      550.8
+     ]
+    ]
+   ],
+   "region_text": "Table 295-505-2 PRINCIPAL BUILDING DESIGN STANDARDS\nMulti-family Districts Residence & Office\nRM1 RM2 RM3 RM4 RM5 RM6 RM7 R01 R02\nHeight, minimum (ft.) none none * * * * 20 none *\nHeight, maximum (ft.) 45 45 45 60 60 85 85; no limit if 45 85\nfloor area ratio is\nless than 4:1\nFront setback, minimum (ft.) average average average average average average average average average\n(see s. 295-505-2-b)\nFront setback maximum (ft.) none none average but not more average but never more than 15 ft. none 15 ft.\n(see s. 295-505-2-b) than 20 ft.\nSide street setback, minimum (ft.) 10% of lot width but not more 3 3 3 3 3 same as none\nthan 15 ft. RM1-RM2\nSide street setback, maximum (ft.) none none 15 15 15 15 15 none none\nNorth or west side setback, minimum (ft.) 3 3 1.5 1.5 1.5 1.5 1.5 3 none\nSouth or east side setback, minimum (ft.) 6 6 3 3 3 3 3 6 none\nCombined side setback, minimum (ft.) 12 12 4.5 4.5 4.5 4.5 4.5 12 none\nMaximum depth of building without side setback 50 50 75 100 100 100 100 50 none\nadjustment\nMax. no. of stories without side or rear setback 2 2 3 4 6 8 8 2 8\nadjustment\nRear setback, minimum (ft.) interior lot 25 25 20 15 15 15 10 20 none\nRear setback, minimum (ft.) corner lot 10 10 10 10 10 10 10 10 none\nRear street setback, minimum (ft.) average average average average average average average average average\n(see s. 295-505-2-e)\nRear street setback, maximum (ft.) none none none none none none none none none\nno no no yes yes yes yes yes Yes\nMultiple principal residential buildings permitted? ****\n**** In addition to the principal residential building, one detached accessory dwelling unit is permitted on a parcel in an RM1, RM2 or RM3 district. In the RM4-RM7 districts and the\nRO1 and RO2 districts, no new detached accessory dwelling unit is permitted on a parcel that already contains 2 principal residential buildings or a principal residential building and a\ndetached accessory dwelling unit.\nRear Setback Side Setback Primary Frontage HEIGHT"
   },
   {
    "id": "295-505-2-f",
@@ -12282,7 +12558,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-505-2-i",
@@ -12305,7 +12583,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-505-2.5",
@@ -12328,7 +12608,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-505-3",
@@ -12357,7 +12639,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-505-5",
@@ -12379,7 +12663,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-603-1",
@@ -12413,7 +12699,55 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     462,
+     [
+      72.0,
+      53.8,
+      562.7,
+      723.8
+     ]
+    ],
+    [
+     463,
+     [
+      72.0,
+      63.2,
+      562.7,
+      712.9
+     ]
+    ],
+    [
+     464,
+     [
+      72.0,
+      63.2,
+      562.7,
+      725.3
+     ]
+    ],
+    [
+     465,
+     [
+      72.0,
+      63.2,
+      562.7,
+      712.3
+     ]
+    ],
+    [
+     466,
+     [
+      72.0,
+      63.2,
+      562.7,
+      417.5
+     ]
+    ]
+   ],
+   "region_text": "Table 295-603-1\nCOMMERCIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use\nZoning Districts\nS=Special Use N=Prohibited Use\nUses\nRESIDENTIAL USES\nSingle-family dwelling Y Y Y Y L Y Y Y\nTwo-family dwelling Y Y Y Y L Y Y Y\nMulti-family dwelling Y Y Y Y L Y Y Y\nPermanent supportive housing\nY Y Y Y Y Y Y Y\nTransitional housing\nS S S S S S S S\nAttached single-family dwelling Y Y Y Y L Y Y Y\nLive-work unit Y Y Y Y L Y Y Y\nMobile home N N N N N N N N\nWatchman/service quarters N N N N N N N N\nFamily day care home L L L L L L L L\nAccessory dwelling unit L L L L L L L L\nGROUP RESIDENTIAL USES\nRooming house S S S S S S S S\nConvent, rectory or monastery Y Y Y Y Y Y Y Y\nDormitory S S S S S S S S\nFraternity or sorority S S S S S S S S\nAdult family home L L L L L L L L\nFoster Homes\nFoster family home Y Y Y Y Y Y Y Y\nSmall foster home L L L L L L L L\nGroup home or group foster home L L L L L L L L\nShelter Care Facilities\nFamily shelter care facility Y Y Y Y Y Y Y Y\nSmall group shelter care facility L L L L L L L L\nLarge group shelter care facility S S S S S S S S\nCommunity Living Arrangement L L L L L L L L\nNS1\nNS2\nLB1\nLB2\nLB3\nRB1\nRB2\nCS\nTable 295-603-1\nCOMMERCIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUSES\nEDUCATIONAL USES\nDay care center L L L L L L L L\nSchool, elementary or secondary S S S S S S S S\nCollege Y Y Y Y Y Y Y Y\nSchool, personal instruction Y Y Y Y Y Y Y Y\nCOMMUNITY-SERVING USES\nLibrary Y Y Y Y Y Y Y Y\nCultural institution Y Y Y Y Y Y Y Y\nCommunity center S S S S S S S S\nReligious assembly S S S S S Y Y Y\nCemetery or other place of interment N N N N N N N N\nPublic safety facility Y Y Y Y Y Y Y Y\nCorrectional facility N N N N N N N N\nCOMMERCIAL AND OFFICE USES\nGeneral office Y Y Y Y Y Y Y Y\nGovernment office Y Y Y Y Y Y Y Y\nBank or other financial institution Y Y Y Y Y Y Y Y\nCurrency exchange, payday loan or title loan agency S S S S S S S S\nInstallment loan agency S S S S S S S S\nCash-for-gold business S S S S S S S S\nPawn shop S S S S S S S S\nRetail establishment, general L L L L L L L L\nGarden supply or landscaping center N N Y Y Y Y Y Y\nHome improvement center N N S S S Y Y Y\nSecondhand store L L L L L L L L\nOutdoor merchandise sales S S S S S S S S\nArtist studio Y Y Y Y Y Y Y Y\nAdult retail establishment N N N N N S S N\nTobacco or e-cigarette retailer L L L L L L L L\nHEALTH CARE AND SOCIAL ASSISTANCE USES\nMedical office Y Y Y Y Y Y Y Y\nHealth clinic S S S S S S S S\nHospital N N S S S S S S\nMedical service facility N N S S S S S S\nSocial service facility S S S S S S S S\nEmergency residential shelter S S S S S S S S\nNursing home S S Y Y Y Y Y Y\nAdult day care L L L L L L L L\nGENERAL SERVICE USES\nPersonal service Y Y Y Y Y Y Y Y\nBusiness service Y Y Y Y Y Y Y Y\nCatering service Y Y Y Y Y Y Y Y\nFuneral home Y Y Y Y Y Y Y Y\nLaundromat Y Y Y Y Y Y Y Y\nNS1\nNS2\nLB1\nLB2\nLB3\nRB1\nRB2\nCS\nTable 295-603-1\nCOMMERCIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUSES\nDry cleaning establishment Y Y Y Y Y Y Y Y\nFurniture and appliance rental and leasing S S Y Y Y Y Y Y\nHousehold maintenance and repair service Y Y Y Y Y Y Y Y\nTool/equipment rental facility Y Y Y Y Y Y Y Y\nAnimal Services\nAnimal hospital/clinic L L L L L L L L\nAnimal boarding facility L L L L L L L L\nAnimal grooming or training facility L L L L L L L L\nMOTOR VEHICLE USES\nLight Motor Vehicle\nSales facility N N S S S Y Y S\nRental facility L L L L L Y Y Y\nRepair facility N N S S S S S S\nBody shop N N S S S S S S\nOutdoor storage N N S S S S S S\nWholesale facility L L L L L L L L\nHeavy Motor Vehicle\nSales facility N N S S S S S S\nRental facility N N S S S S S S\nRepair facility N N N N N S S N\nBody shop N N N N N S S N\nOutdoor storage N N N N N S S N\nGeneral Motor Vehicle\nFilling station N N S S S S S S\nCar wash N N L L L L L L\nNon-restaurant drive-through facility L L L L L L L L\nElectric vehicle charging facility L L S L L Y L L\nParking\nParking lot, principal use L L L L L Y L L\nParking lot, accessory use Y L Y L L Y Y Y\nParking structure, principal use S S L L L L L L\nParking structure, accessory use Y L Y L L Y Y Y\nHeavy motor vehicle parking lot, principal use N N S S S S S S\nHeavy motor vehicle parking lot, accessory use S S S S S S S S\nACCOMMODATION AND FOOD SERVICE USES\nBed and breakfast Y Y Y Y Y Y Y Y\nHotel, commercial Y Y Y Y Y Y Y Y\nHotel, residential Y Y Y Y Y Y Y Y\nTavern L L Y Y Y Y Y Y\nBrewpub S S Y Y Y Y Y Y\nAssembly hall L L L L L L L L\nRestaurant without drive-through facility Y Y Y Y Y Y Y Y\nRestaurant with drive-through facility S S S S S S S S\nENTERTAINMENT AND RECREATION USE\nPark or playground Y Y Y Y Y Y Y Y\nNS1\nNS2\nLB1\nLB2\nLB3\nRB1\nRB2\nCS\nTable 295-603-1\nCOMMERCIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUSES\nFestival grounds N N N N N N N N\nRecreation facility, indoor S S S S S S S S\nRecreation facility, outdoor S S S S S S S S\nHealth club Y Y Y Y Y Y Y Y\nSports facility N N S S S S S S\nGaming facility N N N N N N N N\nTheater L L Y Y Y Y Y Y\nConvention and exposition center N N S S S S S S\nMarina Y Y Y Y Y Y Y Y\nOutdoor racing facility N N N N N N N N\nSTORAGE, RECYCLING AND WHOLESALE TRADE USES\nRecycling collection facility S S S S S S S S\nMixed-waste processing facility N N N N N N N N\nMaterial reclamation facility N N N N N N N N\nSalvage operation, indoor N N N N N N N S\nSalvage operation, outdoor N N N N N N N N\nWholesale and distribution facility, indoor S S L L L L L L\nWholesale and distribution facility, outdoor N N S S S S S S\nStorage Facilities\nIndoor S S L L L L L L\nSelf-service N N N N N N N S\nOutdoor N N S S S S S S\nHazardous materials N N N N N N N N\nTRANSPORTATION USES\nAmbulance service N N S S S Y Y S\nGround transportation service N N S S S S S L\nPassenger terminal N N Y Y Y Y Y Y\nHelicopter landing facility N N S S S S S S\nAirport N N N N N N N N\nShip terminal or docking facility N N N N N N N N\nTruck freight terminal N N N N N N N N\nRailroad switching, classification yard or freight terminal N N N N N N N N\nINDUSTRIAL USES\nAlcohol beverage facility, micro N N L L L L L Y\nAlcohol beverage facility, large N N N N N N N N\nFood processing N N L L L L L L\nManufacturing, light N N L L L L L L\nManufacturing, heavy N N N N N N N N\nManufacturing, intense N N N N N N N N\nResearch and development N N S S S S S S\nProcessing or recycling of mined materials N N N N N N N N\nIndustrial wastewater treatment facility N N N N N N N N\nContractor’s shop N N L L L L L L\nContractor’s yard N N S S S S S S\nNS1\nNS2\nLB1\nLB2\nLB3\nRB1\nRB2\nCS\nTable 295-603-1\nCOMMERCIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUSES\nAGRICULTURAL USES\nPlant, nursey or greenhouse S S S S S S S S\nRaising of livestock S S S S S S S S\nCommunity garden S S S S S S S S\nCommercial farming enterprise S S S S S S S S\nUTILITY AND PUBLIC SERVICE USES\nBroadcasting or recording studio N N Y Y Y Y Y Y\nTransmission tower L L L L L L L L\nWater treatment plant S S Y Y Y Y Y Y\nSewage treatment plant N N N N N N N N\nPower generation plant N N N N N N N N\nSmall wind energy system S S S S S S S S\nSolar farm S S S S S S S Y\nSubstation/distribution equipment, indoor S S S S S S S S\nSubstation/distribution equipment, outdoor L L L L L L L L\nTEMPORARY USES\nSeasonal market L L L L L L L L\nTemporary real estate sales office L L L L L L L L\nConcrete/batch plant, temporary L L L L L L L L\nLive entertainment special event L L L L L L L L\nNS1\nNS2\nLB1\nLB2\nLB3\nRB1\nRB2\nCS"
   },
   {
    "id": "unlabeled-p476",
@@ -12441,7 +12775,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-605-5",
@@ -12470,7 +12806,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-703-1",
@@ -12504,7 +12842,55 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     486,
+     [
+      103.7,
+      109.2,
+      508.4,
+      584.5
+     ]
+    ],
+    [
+     487,
+     [
+      100.1,
+      74.8,
+      491.3,
+      711.5
+     ]
+    ],
+    [
+     488,
+     [
+      100.1,
+      63.2,
+      491.3,
+      711.5
+     ]
+    ],
+    [
+     489,
+     [
+      100.1,
+      74.8,
+      491.3,
+      699.2
+     ]
+    ],
+    [
+     490,
+     [
+      100.1,
+      76.9,
+      491.3,
+      597.1
+     ]
+    ]
+   ],
+   "region_text": "Table 295-703-1\nDOWNTOWN DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUses\nRESIDENTIAL USES\nSingle-family dwelling Y L L L L L L N\nTwo-family dwelling Y L L L L L L N\nMulti-family dwelling Y L L L L L L N\nPermanent supportive housing Y Y Y Y Y Y Y N\nTransitional housing S S S S S S S N\nAttached single-family dwelling Y Y L L L L L N\nLive-work unit Y Y L L L L L S\nMobile home N N N N N N N N\nWatchman/service quarters N N N N N N N Y\nFamily day care home L L L L L L L N\nAccessory dwelling unit N N N N N N N N\nGROUP RESIDENTIAL USES\nRooming house S S S S S S S N\nConvent, rectory or monastery Y Y Y Y Y Y Y N\nDormitory S S S S S S S N\nFraternity or sorority S S S S S S S N\nAdult family home L L L L L L L N\nFoster Homes\nFoster family home Y Y Y Y Y Y Y N\nSmall foster home L L L L L L L N\nGroup home or group foster home L L L L L L L N\nShelter Care Facilities\nFamily shelter care facility Y Y Y Y Y Y Y N\nSmall group shelter care facility L L L L L L L N\nLarge group shelter care facility S S S S S S S N\nCommunity living arrangement L L L L L L L N\nC9A\nC9B\nC9C\nC9D\nC9E\nC9F\nC9G\nC9H\nTable 295-703-1\nDOWNTOWN DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUses\nEDUCATIONAL USES\nDay care center S S S S S S S S\nSchool, elementary or secondary Y Y Y Y S Y Y S\nCollege S S S Y S S Y Y\nSchool, personal instruction S Y Y L L L Y L\nCOMMUNITY-SERVING USES\nLibrary Y Y Y Y S Y Y N\nCultural institution L L Y Y Y Y Y N\nCommunity center S S S S S S S S\nReligious assembly Y Y Y Y L Y L N\nCemetery or other place of interment N N N N N N N N\nPublic safety facility Y Y Y Y Y Y Y Y\nCorrectional facility N N N S N N N N\nCOMMERCIAL AND OFFICE USES\nGeneral office L Y Y Y Y Y Y Y\nGovernment office L Y Y Y Y Y Y Y\nBank or other financial institution L Y Y Y Y Y Y N\nCurrency exchange, payday loan or title loan agency N S S S S S S S\nInstallment loan agency N S S S S S S S\nCash-for-gold business N S S S S S S S\nPawn shop N S S S S S S S\nRetail establishment, general L Y Y Y Y Y Y S\nGarden supply or landscaping center N N N N N N S S\nHome improvement center N N N N N N N S\nSecondhand store S L L S L L Y S\nOutdoor merchandise sales S S S N S S Y S\nArtist studio L Y Y N L L Y S\nAdult retail establishment N N N N N N S S\nTobacco or E-cigarette retailer L L L L L L L L\nHEALTH CARE AND SOCIAL ASSISTANCE USES\nMedical office L Y Y Y Y Y Y Y\nHealth clinic S S S S L Y Y N\nHospital S S S S N S S N\nMedical research laboratory N S S S S Y Y Y\nMedical service facility N N N N S S S S\nSocial service facility S S S S S S S S\nEmergency residential shelter N S S S N N S N\nNursing home S S S N N N N N\nAdult day care S S S S S S S S\nGENERAL SERVICE USES\nPersonal service L Y Y Y Y Y Y N\nC9A\nC9B\nC9C\nC9D\nC9E\nC9F\nC9G\nC9H\nTable 295-703-1\nDOWNTOWN DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUses\nBusiness service S Y Y Y Y Y Y Y\nCatering service L L L L L L L Y\nFuneral home N S S N N N Y N\nLaundromat S Y Y N S Y Y N\nDry cleaning establishment L Y Y Y Y Y Y N\nFurniture and appliance rental and leasing N S S N S S S S\nHousehold maintenance and repair service N Y Y N Y N Y Y\nTool/equipment rental facility N S S N S N S S\nAnimal Services\nAnimal hospital/clinic N L L L L L L L\nAnimal boarding facility N N N N N N N N\nAnimal grooming or training facility N L L L L L L L\nMOTOR VEHICLE USES\nLight Motor Vehicle\nSales facility N N N N N N S Y\nRental facility N L L L L L L L\nRepair facility N S S N S S S S\nBody shop N N N N N N N S\nOutdoor storage N N N N N N N S\nWholesale facility N L L N L L L L\nHeavy Motor Vehicle\nSales facility N N N N N N N S\nRental facility N N N N N N S S\nRepair facility N N N N N N N S\nBody shop N N N N N N N S\nOutdoor storage N N N N N N N S\nGeneral Motor Vehicle\nFilling station N S S S S S S S\nCar wash N S S S S S S S\nNon-restaurant Drive-through facility N S S S S S S S\nElectric vehicle charging facility S S S S S S S S\nParking\nParking lot, principal use S S S S S S S S\nParking lot, accessory use S S S S S S S S\nParking structure, principal use S S L S L L S S\nParking structure, accessory use L L L L L L L L\nHeavy motor vehicle parking lot, principal N N S S S S S Y\nHeavy motor vehicle parking lot, accessory S S S S S S S Y\nACCOMMODATION AND FOOD SERVICE USES\nBed and breakfast S Y Y N L L Y N\nHotel, commercial L L L L L L L L\nC9A\nC9B\nC9C\nC9D\nC9E\nC9F\nC9G\nC9H\nTable 295-703-1\nDOWNTOWN DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUses\nHotel, residential Y Y Y Y Y Y Y N\nTavern S Y Y Y Y Y Y Y\nBrewpub N Y Y Y Y Y Y Y\nAssembly hall L Y Y Y Y Y Y Y\nRestaurant without drive-through facility L Y Y Y Y Y Y Y\nRestaurant with drive-through facility N N N N N N N N\nENTERTAINMENT AND RECREATION USES\nPark or playground Y Y Y Y Y Y Y Y\nFestival grounds N N N N N N N N\nRecreation facility, indoor S S Y Y Y Y Y Y\nRecreation facility, outdoor N S S S N N S S\nHealth club L Y Y Y Y Y Y Y\nSports facility S S Y Y Y Y Y Y\nGaming facility S S S S S S S S\nTheater N Y Y Y Y Y Y Y\nConvention and exposition center N N N Y Y Y Y N\nMarina N Y Y Y Y Y Y Y\nOutdoor racing facility N N N N N N N N\nSTORAGE, RECYCLING AND WHOLESALE TRADE USES\nRecycling collection facility N S S N N N S S\nMixed-waste processing facility N N N N N N N N\nMaterial reclamation facility N N N N N N N N\nSalvage operation, indoor N N N N N N N N\nSalvage operation, outdoor N N N N N N N N\nWholesale and distribution facility, indoor N S S N N S S Y\nWholesale and distribution facility, outdoor N N N N N N N N\nStorage Facilities\nIndoor N S S N N S L Y\nSelf-service N N N N N N L S\nOutdoor N N N N N N N N\nHazardous materials N N N N N N N N\nTRANSPORTATION USES\nAmbulance service N N N N N N S S\nGround transportation service N N N N N N L Y\nPassenger terminal S S S S S S Y Y\nHelicopter landing facility N S S S S S S S\nAirport N N N N N N N N\nShip terminal or docking facility N N N N N N Y Y\nTruck freight terminal N N N N N N N N\nRailroad switching, classification yard or freight terminal N N N N N N Y Y\nC9A\nC9B\nC9C\nC9D\nC9E\nC9F\nC9G\nC9H\nTable 295-703-1\nDOWNTOWN DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUses\nINDUSTRIAL USES\nAlcohol beverage facility, micro N L L L L L Y Y\nAlcohol beverage facility ,large N N N N N N L L\nFood processing N L L N L L Y Y\nManufacturing, light N L L N L L Y Y\nManufacturing, heavy N N N N N N N N\nManufacturing, intense N N N N N N N N\nResearch and development N Y Y N Y Y Y Y\nProcessing or recycling of mined materials N N N N N N N N\nIndustrial wastewater treatment facility N N N N N N N N\nContractor’s shop N N N N N N S Y\nContractor’s yard N N N N N N S Y\nAGRICULTURAL USES\nPlant nursery or greenhouse N N N N N N N S\nRaising of livestock N N N N N N N N\nCommunity garden S S S S S S S S\nCommercial farming enterprises N N N N N N N N\nUTILITY AND PUBLIC SERVICE USES\nBroadcasting or recording studio N Y Y Y Y Y Y Y\nTransmission tower L L L L L L L L\nWater treatment plant S S S S S S S S\nSewage treatment plant S S S S S S S S\nPower generation plant N N N N N N N N\nSmall wind energy system Y Y Y Y Y Y Y Y\nSolar farm S S S S S S S S\nSubstation/distribution equipment, indoor S S S S S S S Y\nSubstation/distribution equipment, outdoor L L L L L L L Y\nTEMPORARY USES\nSeasonal market L L L L L L L L\nTemporary real estate sales office L L L L L L L L\nConcrete/batch plant, temporary L L L L L L L L\nLive entertainment special event L L L L L L L L\nC9A\nC9B\nC9C\nC9D\nC9E\nC9F\nC9G\nC9H"
   },
   {
    "id": "295-705-1",
@@ -12530,7 +12916,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-705-1-p496",
@@ -12559,7 +12947,19 @@
     "continuation_column_mismatch"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     496,
+     [
+      78.1,
+      61.3,
+      714.0,
+      459.4
+     ]
+    ]
+   ],
+   "region_text": "Table 295-705-1\nDOWNTOWN DISTRICTS DESIGN STANDARDS\nC9D C9E C9F C9F C9F C9G C9H\nsubdist. B subdist. A subdist. B subdist. C\nFront setback no no no no no no no\nrequirement requirement requirement requirement requirement requirement requirement\nSide setback no no no no no no no\nrequirement requirement requirement requirement requirement requirement requirement\nSide street setback no no no no no no no\nrequirement requirement requirement requirement requirement requirement requirement\nRear setback no no no no no no no\nrequirement requirement requirement requirement requirement requirement requirement\nRear street setback no no no no no no no\nrequirement requirement requirement requirement requirement requirement requirement\nLot width, minimum 100 ft. none none none none none none\nLot area, minimum 20,000 sq. none none none none none none\nft.\nPermitted floor area 2(W)+ 7(W)+ 5.5(W)+ 8(W)+ 8(W)+ 5(W)+5(X) 5(W)+5(X)\n(when surface open space will 20(X)+ 13(X)+ 15(X)+ 20(X)+ 20(x)+ +2.5(Y) +2.5(Y)\ncomprise 40% or less of the 10(Y)+ 6.5(Y)+ 7.5(Y)+ 10(Y)+ 10(Y)+\ndevelopment site); see s. 295-705-4 0.05 (Z) 0.2(Z) 0.1(Z) 0.2(Z) 0.2(Z)\nPermitted floor area 4(W)+ 8.1(W)+ 7.5(W)+ 9(W)+ 9(W)+ 7(W) 7(W)\n(when surface open space will 10(X)+ 2(X)+1(Y) 5(X)+ 10(X)+ 10(X)+\ncomprise more than 40% but less than 5(Y)+ +0.2(Z) 2.5(Y)+ 5(Y)+ 5(Y)+\n80% of the development site); see s. 0.05(Z) 0.1(Z) 0.2(Z) 0.2(Z)\n295-705-4\nPermitted floor area 8(W)+ 8.5(W)+ 9.5(W)+ 12(W)+ 12(W)+ 14(W)- 14(W)-\n(when surface open space will 0.05(Z) 0.2(Z) 0.1(Z) 0.2(Z) 0.2(Z) 14(X) 14(X)\ncomprise 80% or more of the\ndevelopment site); see s. 295-705-4\nBuilding height, minimum 30 ft. 40 ft. 30 ft. 40 ft. 30 ft. 20 ft. 20 ft.\nBuilding height, maximum none none none none 50 ft. none none"
   },
   {
    "id": "295-705-7",
@@ -12587,7 +12987,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-803-1",
@@ -12615,7 +13017,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     504,
+     [
+      125.9,
+      41.8,
+      486.3,
+      709.9
+     ]
+    ]
+   ],
+   "region_text": "Table 295-803-1\nINDUSTRIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Zoning Districts\nS=Special Use N=Prohibited\nUses I01/ IL1/ IC IM IH\nI02 IL2\nRESIDENTIAL USES\nSingle-family dwelling N N N L N\nTwo-family dwelling N N N L N\nMulti-family dwelling N N N L N\nPermanent supportive housing N N N L N\nTransitional housing N N N S N\nAttached single-family dwelling N N N L N\nLive-work unit N N N Y N\nMobile home N N N N N\nWatchman/service quarters Y Y Y Y Y\nFamily day care home N N N L N\nAccessory dwelling unit N N N L N\nGROUP RESIDENTIAL USES\nRooming house N N N S N\nConvent, rectory or monastery N N N L N\nDormitory N N N S N\nFraternity or sorority N N N S N\nAdult family home N N N L N\nFoster Homes\nFoster family home N N N L N\nSmall foster home N N N L N\nGroup home or group foster home N N N L N\nShelter Care Facilities\nFamily shelter care facility N N N L N\nSmall group shelter care facility N N N L N\nLarge group shelter care facility N N N S N\nCommunity living arrangement N N N L N\nEDUCATIONAL USES\nDay care center S S N S S\nSchool, elementary or secondary N N N S N\nCollege S S N S N\nSchool, personal instruction S S Y Y N\nCOMMUNITY-SERVING USES\nLibrary N N N Y N\nCultural institution N N L L N\nCommunity center N N N S N\nReligious assembly N N S S N\nCemetery or other place of interment N N N N N\nPublic safety facility Y Y Y Y Y\nCorrectional facility N N N N N\nCOMMERCIAL AND OFFICE USES\nGeneral office Y Y Y Y L\nGovernment office Y Y Y Y L"
   },
   {
    "id": "295-803-1-p505",
@@ -12643,7 +13057,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     505,
+     [
+      118.2,
+      43.8,
+      507.1,
+      752.1
+     ]
+    ]
+   ],
+   "region_text": "Table 295-803-1\nINDUSTRIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Zoning Districts\nS=Special Use N=Prohibited\nUses I01/ IL1/ IC IM IH\nI02 IL2\nBank or other financial institution S S N Y N\nCurrency exchange, payday loan or title loan agency N N N S N\nInstallment loan agency N N N S N\nCash-for-gold business N N N S N\nPawn shop N N N S N\nRetail establishment, general N N L Y N\nGarden supply or landscaping center N Y Y Y N\nHome improvement center N Y L Y N\nSecondhand store N N L L N\nOutdoor merchandise sales N N N L N\nArtist studio Y Y Y Y Y\nAdult retail establishment N N N S N\nTobacco or e-cigarette retailer N N N L N\nHEALTH CARE AND SOCIAL ASSISTANCE\nMedical office S N N Y N\nHealth clinic L N N S N\nHospital N N N N N\nMedical service facility N S N N N\nSocial service facility N S N S N\nEmergency residential shelter N N N N N\nNursing home N N N N N\nAdult day care S S N S S\nGENERAL SERVICE USES\nPersonal service N N N Y N\nBusiness service Y S Y Y N\nCatering service Y Y Y Y Y\nFuneral home N N N Y N\nLaundromat N N N Y N\nDry cleaning establishment N N N Y N\nFurniture and appliance rental and leasing N N N Y N\nHousehold maintenance and repair service N Y Y Y N\nTool/equipment rental facility N Y N Y N\nAnimal Services\nAnimal hospital/clinic Y Y N L Y\nAnimal boarding facility Y Y N L Y\nAnimal grooming or training facility Y Y N L Y\nMOTOR VEHICLE USES\nLight Motor Vehicle\nSales facility L S N S S\nRental facility L S N S S\nRepair facility L S N S L\nBody shop L S N S L\nOutdoor storage L Y N S Y\nWholesale facility Y Y N Y Y\nHeavy Motor Vehicle\nSales facility L Y N S Y"
   },
   {
    "id": "295-803-1-p506",
@@ -12671,7 +13097,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     506,
+     [
+      95.7,
+      52.2,
+      509.1,
+      744.4
+     ]
+    ]
+   ],
+   "region_text": "Table 295-803-1\nINDUSTRIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Zoning Districts\nS=Special Use N=Prohibited\nUses I01/ IL1/ IC IM IH\nI02 IL2\nRental facility L Y N S Y\nRepair facility L L N S L\nBody shop L L N S L\nOutdoor storage L S N S Y\nGeneral Motor Vehicle\nFilling station S S N S S\nCar wash S S N S S\nNon-restaurant drive-through facility S S N S S\nElectric vehicle charging facility Y Y S L Y\nParking\nParking lot, principal use Y Y S L Y\nParking lot, accessory use Y Y L L Y\nParking structure, principal use Y Y S L Y\nParking structures, accessory use Y Y L L Y\nHeavy motor vehicle parking lot, principal use S L N L Y\nHeavy motor vehicle parking lot, accessory use Y Y L Y Y\nACCOMMODATION AND FOOD SERVICE USES\nBed and breakfast N N N Y N\nHotel, commercial L N N Y N\nHotel, residential N N N Y N\nTavern L L L Y L\nBrewpub L L L Y L\nAssembly Hall N N S L N\nRestaurant without drive-through facility L L L Y L\nRestaurant with drive-through facility S S N S N\nENTERTAINMENT AND RECREATION USES\nPark or playground S S S S S\nFestival grounds N N N N N\nRecreation facility, indoor S S S S N\nRecreation facility, outdoor N N N S N\nHealth club L L N Y N\nSports facility N S N S N\nGaming facility N S N N N\nTheater N N N Y N\nConvention and exposition S N N S N\nMarina Y Y L Y Y\nOutdoor racing facility N N N N S\nSTORAGE, RECYCLING AND WHOLESALE TRADE USES\nRecycling collection facility S Y N S Y\nMixed-waste processing facility N L N S L\nMaterial reclamation facility N N N N L\nSalvage operation, indoor L L N L L\nSalvage operation, outdoor N S N S S\nWholesale and distribution facility, indoor Y Y Y L Y\nWholesale and distribution facility, outdoor S Y S S Y"
   },
   {
    "id": "295-803-1-p507",
@@ -12699,7 +13137,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": [
+    [
+     507,
+     [
+      67.5,
+      52.1,
+      544.5,
+      742.1
+     ]
+    ]
+   ],
+   "region_text": "Table 295-803-1\nINDUSTRIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Zoning Districts\nS=Special Use N=Prohibited\nUses I01/I02 IL1/IL2 IC IM IH\nStorage Facilities\nIndoor Y Y L L Y\nSelf-service S S N N S\nOutdoor N Y N S Y\nHazardous materials N N N N S\nTRANSPORTATION USES\nAmbulance service Y Y N S Y\nGround transportation service S Y N S Y\nPassenger terminal Y Y Y Y Y\nHelicopter landing facility S S S S S\nAirport N Y N N N\nShip terminal or docking facility N Y N N Y\nTruck freight terminal N S N S L\nRailroad switching, classification yard or freight terminal N Y Y Y Y\nINDUSTRIAL USES\nAlcohol beverage facility, micro Y Y Y Y Y\nAlcohol beverage facility, large S L Y S Y\nFood processing Y Y Y Y Y\nManufacturing, light Y Y Y Y Y\nManufacturing, heavy N S S S Y\nManufacturing, intense N N N N S\nResearch and development Y Y Y Y Y\nProcessing or recycling of mined materials N N N N S\nIndustrial wastewater treatment facility N S N N S\nContractor’s shop Y Y Y Y Y\nContractor’s yard Y Y N Y Y\nAGRICULTURAL USES\nPlant nursery or greenhouse Y Y Y Y Y\nRaising of livestock L L L L L\nCommunity garden Y Y Y Y Y\nCommercial farming enterprise Y Y Y Y Y\nUTILITY AND PUBLIC SERVICE USES\nBroadcasting or recording studio Y S Y Y S\nTransmission tower L L L L L\nWater treatment plant Y Y Y Y Y\nSewerage treatment plant N Y N N Y\nPower generation plant N S N N Y\nSmall wind energy system Y Y Y Y Y\nSolar farm Y Y Y Y Y\nSubstation/distribution equipment, indoor S Y Y S Y\nSubstation/distribution equipment, outdoor L Y L L Y\nTEMPORARY USES\nSeasonal market L L L L L\nTemporary real estate sales office L L L L L\nConcrete/batch plant, temporary L L L L L\nLive entertainment special event L L L L L"
   },
   {
    "id": "295-805-2",
@@ -12727,7 +13177,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-805-4-d",
@@ -12756,7 +13208,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-805-5",
@@ -12782,7 +13236,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-903-2-a",
@@ -12807,7 +13263,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-903-3-d-5",
@@ -12828,7 +13286,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-905-2-a",
@@ -12853,7 +13313,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-905-3-b",
@@ -12874,7 +13336,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-905-3-d-5",
@@ -12895,7 +13359,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-1015-3-a",
@@ -12916,7 +13382,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-1015-3-c-4-e",
@@ -12937,7 +13405,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch222",
@@ -12961,7 +13431,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "history-ch222"
+   "merged_into": "history-ch222",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch222",
@@ -12985,7 +13457,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "history-ch222"
+   "merged_into": "history-ch222",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch222",
@@ -13009,7 +13483,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "history-ch222"
+   "merged_into": "history-ch222",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch244",
@@ -13033,7 +13509,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "history-ch244"
+   "merged_into": "history-ch244",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch244",
@@ -13057,7 +13535,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "history-ch244"
+   "merged_into": "history-ch244",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-403-2-a",
@@ -13078,7 +13558,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-403-2-a"
+   "merged_into": "295-403-2-a",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-403-2-a",
@@ -13099,7 +13581,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-403-2-a"
+   "merged_into": "295-403-2-a",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-403-2-a",
@@ -13120,7 +13604,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-403-2-a"
+   "merged_into": "295-403-2-a",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-403-2-a",
@@ -13141,7 +13627,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-403-2-a"
+   "merged_into": "295-403-2-a",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-404-1",
@@ -13163,7 +13651,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-404-1"
+   "merged_into": "295-404-1",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-404-1",
@@ -13185,7 +13675,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-404-1"
+   "merged_into": "295-404-1",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-404-1",
@@ -13207,7 +13699,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-404-1"
+   "merged_into": "295-404-1",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-404-1",
@@ -13231,7 +13725,19 @@
     "fidelity_fail"
    ],
    "number_repairs": 0,
-   "merged_into": "295-404-1"
+   "merged_into": "295-404-1",
+   "page_bboxes": [
+    [
+     398,
+     [
+      99.0,
+      74.8,
+      553.7,
+      706.2
+     ]
+    ]
+   ],
+   "region_text": "Table 295-404-1\nNUMBER OF BICYCLE PARKING SPACES REQUIRED, BY USE\nLong-Term Bicycle Parking Short-Term Bicycle Parking\nUse\nSpaces Required Spaces Required\nSalvage operation, outdoor none none\nWholesale and distribution facility, indoor none none\nWholesale and distribution facility, outdoor none none\nStorage Facilities\nIndoor none none\nSelf-service none none\nOutdoor none none\nHazardous materials none none\nTRANSPORTATION USES\nAmbulance service see general office see general office\nGround transportation service see general office see general office\nPassenger terminal none none\nHelicopter landing facility none none\nAirport none none\nShip terminal or docking facility none none nonneone\nTruck freight terminal none none nonneone\nRailroad switching, classification yard or freight terminal none none nonneone\nINDUSTRIAL USES\nAlcohol beverage facility, micro for office space, see general one for every 24,000 sq. ft. of\noffice; no requirement for non- gross floor area; min. of 2 spaces\noffice areas\nAlcohol beverage facility, large for office space, see general one for every 24,000 sq. ft. of\noffice; no requirement for non- gross floor area; min. of 2 spaces\noffice areas\nFood processing for office space, see general one for every 24,000 sq. ft. of\noffice; no requirement for non- gross floor area; min. of 2 spaces\noffice areas\nManufacturing, light for office space, see general one for every 24,000 sq. ft. of\noffice; no requirement for non- gross floor area; min. of 2 spaces\noffice areas\nManufacturing, heavy for office space, see general one for every 24,000 sq. ft. of\noffice; no requirement for non- gross floor area; min. of 2 spaces\noffice areas\nManufacturing, intense for office space, see general one for every 24,000 sq. ft. of\noffice; no requirement for non- gross floor area; min. of 2 spaces\noffice areas\nResearch and development see general office see general office\nProcessing or recycling of mined materials none none\nIndustrial wastewater treatment facility none one for every 24,000 sq. ft. of\ngross floor area; min. of 2 spaces\nContractor’s shop none none\nContractor’s yard none none\nAGRICULTURAL USES\nPlant nursery or greenhouse none none\nRaising of livestock none none\nCommunity garden none none\nCommercial farming enterprises none none"
   },
   {
    "id": "295-404-1",
@@ -13253,7 +13759,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-404-1"
+   "merged_into": "295-404-1",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-505-2",
@@ -13287,7 +13795,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": "295-505-2"
+   "merged_into": "295-505-2",
+   "page_bboxes": [
+    [
+     441,
+     [
+      72.0,
+      55.9,
+      760.7,
+      527.4
+     ]
+    ]
+   ],
+   "region_text": "Table 295-505-2\nPRINCIPAL BUILDING DESIGN STANDARDS\nSingle -family Districts Two-family Districts\nRS1 RS2 RS3 RS4 RS5 RS6 RT1 RT2 RT3 RT4 RT5\naverage or average or\nFront setback, minimum (ft.) 25 ft., 25 ft.,\naverage average average average average average average average average\n(see s. 295-505-2-b) whichever is whichever is\nless less\nFront setback, maximum (ft.)\nnone none none none average average none none average but never more than 20 ft.\n(see s. 295-505-2-b)\n10% of lot\n10% of lot width 10% of lot width 20% of lot width\n20% of lot width but width but\nSide street setback, minimum (ft.) but never more but never more but never more 3 3\nnever more than 20 ft. never more\nthan 15 ft. than 6 ft. than 20 ft.\nthan 6 ft.\nSide street setback, maximum (ft.) none none none none none none none none none 15 15\nNorth or west side setback, minimum (ft.) 3 3 3 3 3 1.5 3 3 1.5 1.5 3\nSouth or east side setback, minimum (ft.) 6 6 6 6 6 3 6 6 3 3 3\nCombined side setback, minimum (ft.) 12 12 12 12 12 4.5 12 12 4.5 4.5 6\nMaximum depth of building\n50 50 50 50 50 75 50 50 75 100 100\nwithout side setback adjustment\nMax. no. of stories without\n2 2 2 3 3 3 2 2 3 4 4\nside or rear setback adjustment\nRear setback, minimum (ft.) interior lot 25 25 25 20 15 15 25 25 15 15 15\nRear setback, minimum (ft.) corner lot 25 25 25 15 10 10 20 20 10 10 10\nRear street setback, minimum (ft.)\naverage average average average average average average average average average average\n(see s. 295-505-2-e)\nRear street setback, maximum (ft.) none none none none none none none none none none none\nyes, if in\nMultiple principal residential buildings permitted? existence on\nsame as\nno no no no no no no no Nov. 22, 2003; yes\n*** RT4 otherwise,\nspecial use\n*** In addition to the principal residential building, one detached accessory dwelling unit is permitted on a parcel in any RS or RT district.\nRear Setback Side Setback Primary Frontage"
   },
   {
    "id": "295-505-3",
@@ -13315,7 +13835,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-505-3"
+   "merged_into": "295-505-3",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-603-1",
@@ -13345,7 +13867,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": "295-603-1"
+   "merged_into": "295-603-1",
+   "page_bboxes": [
+    [
+     463,
+     [
+      72.0,
+      63.2,
+      562.7,
+      712.9
+     ]
+    ]
+   ],
+   "region_text": "Table 295-603-1\nCOMMERCIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUSES\nEDUCATIONAL USES\nDay care center L L L L L L L L\nSchool, elementary or secondary S S S S S S S S\nCollege Y Y Y Y Y Y Y Y\nSchool, personal instruction Y Y Y Y Y Y Y Y\nCOMMUNITY-SERVING USES\nLibrary Y Y Y Y Y Y Y Y\nCultural institution Y Y Y Y Y Y Y Y\nCommunity center S S S S S S S S\nReligious assembly S S S S S Y Y Y\nCemetery or other place of interment N N N N N N N N\nPublic safety facility Y Y Y Y Y Y Y Y\nCorrectional facility N N N N N N N N\nCOMMERCIAL AND OFFICE USES\nGeneral office Y Y Y Y Y Y Y Y\nGovernment office Y Y Y Y Y Y Y Y\nBank or other financial institution Y Y Y Y Y Y Y Y\nCurrency exchange, payday loan or title loan agency S S S S S S S S\nInstallment loan agency S S S S S S S S\nCash-for-gold business S S S S S S S S\nPawn shop S S S S S S S S\nRetail establishment, general L L L L L L L L\nGarden supply or landscaping center N N Y Y Y Y Y Y\nHome improvement center N N S S S Y Y Y\nSecondhand store L L L L L L L L\nOutdoor merchandise sales S S S S S S S S\nArtist studio Y Y Y Y Y Y Y Y\nAdult retail establishment N N N N N S S N\nTobacco or e-cigarette retailer L L L L L L L L\nHEALTH CARE AND SOCIAL ASSISTANCE USES\nMedical office Y Y Y Y Y Y Y Y\nHealth clinic S S S S S S S S\nHospital N N S S S S S S\nMedical service facility N N S S S S S S\nSocial service facility S S S S S S S S\nEmergency residential shelter S S S S S S S S\nNursing home S S Y Y Y Y Y Y\nAdult day care L L L L L L L L\nGENERAL SERVICE USES\nPersonal service Y Y Y Y Y Y Y Y\nBusiness service Y Y Y Y Y Y Y Y\nCatering service Y Y Y Y Y Y Y Y\nFuneral home Y Y Y Y Y Y Y Y\nLaundromat Y Y Y Y Y Y Y Y\nNS1\nNS2\nLB1\nLB2\nLB3\nRB1\nRB2\nCS"
   },
   {
    "id": "295-603-1",
@@ -13375,7 +13909,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": "295-603-1"
+   "merged_into": "295-603-1",
+   "page_bboxes": [
+    [
+     464,
+     [
+      72.0,
+      63.2,
+      562.7,
+      725.3
+     ]
+    ]
+   ],
+   "region_text": "Table 295-603-1\nCOMMERCIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUSES\nDry cleaning establishment Y Y Y Y Y Y Y Y\nFurniture and appliance rental and leasing S S Y Y Y Y Y Y\nHousehold maintenance and repair service Y Y Y Y Y Y Y Y\nTool/equipment rental facility Y Y Y Y Y Y Y Y\nAnimal Services\nAnimal hospital/clinic L L L L L L L L\nAnimal boarding facility L L L L L L L L\nAnimal grooming or training facility L L L L L L L L\nMOTOR VEHICLE USES\nLight Motor Vehicle\nSales facility N N S S S Y Y S\nRental facility L L L L L Y Y Y\nRepair facility N N S S S S S S\nBody shop N N S S S S S S\nOutdoor storage N N S S S S S S\nWholesale facility L L L L L L L L\nHeavy Motor Vehicle\nSales facility N N S S S S S S\nRental facility N N S S S S S S\nRepair facility N N N N N S S N\nBody shop N N N N N S S N\nOutdoor storage N N N N N S S N\nGeneral Motor Vehicle\nFilling station N N S S S S S S\nCar wash N N L L L L L L\nNon-restaurant drive-through facility L L L L L L L L\nElectric vehicle charging facility L L S L L Y L L\nParking\nParking lot, principal use L L L L L Y L L\nParking lot, accessory use Y L Y L L Y Y Y\nParking structure, principal use S S L L L L L L\nParking structure, accessory use Y L Y L L Y Y Y\nHeavy motor vehicle parking lot, principal use N N S S S S S S\nHeavy motor vehicle parking lot, accessory use S S S S S S S S\nACCOMMODATION AND FOOD SERVICE USES\nBed and breakfast Y Y Y Y Y Y Y Y\nHotel, commercial Y Y Y Y Y Y Y Y\nHotel, residential Y Y Y Y Y Y Y Y\nTavern L L Y Y Y Y Y Y\nBrewpub S S Y Y Y Y Y Y\nAssembly hall L L L L L L L L\nRestaurant without drive-through facility Y Y Y Y Y Y Y Y\nRestaurant with drive-through facility S S S S S S S S\nENTERTAINMENT AND RECREATION USE\nPark or playground Y Y Y Y Y Y Y Y\nNS1\nNS2\nLB1\nLB2\nLB3\nRB1\nRB2\nCS"
   },
   {
    "id": "295-603-1",
@@ -13405,7 +13951,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": "295-603-1"
+   "merged_into": "295-603-1",
+   "page_bboxes": [
+    [
+     465,
+     [
+      72.0,
+      63.2,
+      562.7,
+      712.3
+     ]
+    ]
+   ],
+   "region_text": "Table 295-603-1\nCOMMERCIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUSES\nFestival grounds N N N N N N N N\nRecreation facility, indoor S S S S S S S S\nRecreation facility, outdoor S S S S S S S S\nHealth club Y Y Y Y Y Y Y Y\nSports facility N N S S S S S S\nGaming facility N N N N N N N N\nTheater L L Y Y Y Y Y Y\nConvention and exposition center N N S S S S S S\nMarina Y Y Y Y Y Y Y Y\nOutdoor racing facility N N N N N N N N\nSTORAGE, RECYCLING AND WHOLESALE TRADE USES\nRecycling collection facility S S S S S S S S\nMixed-waste processing facility N N N N N N N N\nMaterial reclamation facility N N N N N N N N\nSalvage operation, indoor N N N N N N N S\nSalvage operation, outdoor N N N N N N N N\nWholesale and distribution facility, indoor S S L L L L L L\nWholesale and distribution facility, outdoor N N S S S S S S\nStorage Facilities\nIndoor S S L L L L L L\nSelf-service N N N N N N N S\nOutdoor N N S S S S S S\nHazardous materials N N N N N N N N\nTRANSPORTATION USES\nAmbulance service N N S S S Y Y S\nGround transportation service N N S S S S S L\nPassenger terminal N N Y Y Y Y Y Y\nHelicopter landing facility N N S S S S S S\nAirport N N N N N N N N\nShip terminal or docking facility N N N N N N N N\nTruck freight terminal N N N N N N N N\nRailroad switching, classification yard or freight terminal N N N N N N N N\nINDUSTRIAL USES\nAlcohol beverage facility, micro N N L L L L L Y\nAlcohol beverage facility, large N N N N N N N N\nFood processing N N L L L L L L\nManufacturing, light N N L L L L L L\nManufacturing, heavy N N N N N N N N\nManufacturing, intense N N N N N N N N\nResearch and development N N S S S S S S\nProcessing or recycling of mined materials N N N N N N N N\nIndustrial wastewater treatment facility N N N N N N N N\nContractor’s shop N N L L L L L L\nContractor’s yard N N S S S S S S\nNS1\nNS2\nLB1\nLB2\nLB3\nRB1\nRB2\nCS"
   },
   {
    "id": "295-603-1",
@@ -13435,7 +13993,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": "295-603-1"
+   "merged_into": "295-603-1",
+   "page_bboxes": [
+    [
+     466,
+     [
+      72.0,
+      63.2,
+      562.7,
+      417.5
+     ]
+    ]
+   ],
+   "region_text": "Table 295-603-1\nCOMMERCIAL DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUSES\nAGRICULTURAL USES\nPlant, nursey or greenhouse S S S S S S S S\nRaising of livestock S S S S S S S S\nCommunity garden S S S S S S S S\nCommercial farming enterprise S S S S S S S S\nUTILITY AND PUBLIC SERVICE USES\nBroadcasting or recording studio N N Y Y Y Y Y Y\nTransmission tower L L L L L L L L\nWater treatment plant S S Y Y Y Y Y Y\nSewage treatment plant N N N N N N N N\nPower generation plant N N N N N N N N\nSmall wind energy system S S S S S S S S\nSolar farm S S S S S S S Y\nSubstation/distribution equipment, indoor S S S S S S S S\nSubstation/distribution equipment, outdoor L L L L L L L L\nTEMPORARY USES\nSeasonal market L L L L L L L L\nTemporary real estate sales office L L L L L L L L\nConcrete/batch plant, temporary L L L L L L L L\nLive entertainment special event L L L L L L L L\nNS1\nNS2\nLB1\nLB2\nLB3\nRB1\nRB2\nCS"
   },
   {
    "id": "295-605-5",
@@ -13463,7 +14033,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-605-5"
+   "merged_into": "295-605-5",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-703-1",
@@ -13493,7 +14065,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": "295-703-1"
+   "merged_into": "295-703-1",
+   "page_bboxes": [
+    [
+     487,
+     [
+      100.1,
+      74.8,
+      491.3,
+      711.5
+     ]
+    ]
+   ],
+   "region_text": "Table 295-703-1\nDOWNTOWN DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUses\nEDUCATIONAL USES\nDay care center S S S S S S S S\nSchool, elementary or secondary Y Y Y Y S Y Y S\nCollege S S S Y S S Y Y\nSchool, personal instruction S Y Y L L L Y L\nCOMMUNITY-SERVING USES\nLibrary Y Y Y Y S Y Y N\nCultural institution L L Y Y Y Y Y N\nCommunity center S S S S S S S S\nReligious assembly Y Y Y Y L Y L N\nCemetery or other place of interment N N N N N N N N\nPublic safety facility Y Y Y Y Y Y Y Y\nCorrectional facility N N N S N N N N\nCOMMERCIAL AND OFFICE USES\nGeneral office L Y Y Y Y Y Y Y\nGovernment office L Y Y Y Y Y Y Y\nBank or other financial institution L Y Y Y Y Y Y N\nCurrency exchange, payday loan or title loan agency N S S S S S S S\nInstallment loan agency N S S S S S S S\nCash-for-gold business N S S S S S S S\nPawn shop N S S S S S S S\nRetail establishment, general L Y Y Y Y Y Y S\nGarden supply or landscaping center N N N N N N S S\nHome improvement center N N N N N N N S\nSecondhand store S L L S L L Y S\nOutdoor merchandise sales S S S N S S Y S\nArtist studio L Y Y N L L Y S\nAdult retail establishment N N N N N N S S\nTobacco or E-cigarette retailer L L L L L L L L\nHEALTH CARE AND SOCIAL ASSISTANCE USES\nMedical office L Y Y Y Y Y Y Y\nHealth clinic S S S S L Y Y N\nHospital S S S S N S S N\nMedical research laboratory N S S S S Y Y Y\nMedical service facility N N N N S S S S\nSocial service facility S S S S S S S S\nEmergency residential shelter N S S S N N S N\nNursing home S S S N N N N N\nAdult day care S S S S S S S S\nGENERAL SERVICE USES\nPersonal service L Y Y Y Y Y Y N\nC9A\nC9B\nC9C\nC9D\nC9E\nC9F\nC9G\nC9H"
   },
   {
    "id": "295-703-1",
@@ -13523,7 +14107,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": "295-703-1"
+   "merged_into": "295-703-1",
+   "page_bboxes": [
+    [
+     488,
+     [
+      100.1,
+      63.2,
+      491.3,
+      711.5
+     ]
+    ]
+   ],
+   "region_text": "Table 295-703-1\nDOWNTOWN DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUses\nBusiness service S Y Y Y Y Y Y Y\nCatering service L L L L L L L Y\nFuneral home N S S N N N Y N\nLaundromat S Y Y N S Y Y N\nDry cleaning establishment L Y Y Y Y Y Y N\nFurniture and appliance rental and leasing N S S N S S S S\nHousehold maintenance and repair service N Y Y N Y N Y Y\nTool/equipment rental facility N S S N S N S S\nAnimal Services\nAnimal hospital/clinic N L L L L L L L\nAnimal boarding facility N N N N N N N N\nAnimal grooming or training facility N L L L L L L L\nMOTOR VEHICLE USES\nLight Motor Vehicle\nSales facility N N N N N N S Y\nRental facility N L L L L L L L\nRepair facility N S S N S S S S\nBody shop N N N N N N N S\nOutdoor storage N N N N N N N S\nWholesale facility N L L N L L L L\nHeavy Motor Vehicle\nSales facility N N N N N N N S\nRental facility N N N N N N S S\nRepair facility N N N N N N N S\nBody shop N N N N N N N S\nOutdoor storage N N N N N N N S\nGeneral Motor Vehicle\nFilling station N S S S S S S S\nCar wash N S S S S S S S\nNon-restaurant Drive-through facility N S S S S S S S\nElectric vehicle charging facility S S S S S S S S\nParking\nParking lot, principal use S S S S S S S S\nParking lot, accessory use S S S S S S S S\nParking structure, principal use S S L S L L S S\nParking structure, accessory use L L L L L L L L\nHeavy motor vehicle parking lot, principal N N S S S S S Y\nHeavy motor vehicle parking lot, accessory S S S S S S S Y\nACCOMMODATION AND FOOD SERVICE USES\nBed and breakfast S Y Y N L L Y N\nHotel, commercial L L L L L L L L\nC9A\nC9B\nC9C\nC9D\nC9E\nC9F\nC9G\nC9H"
   },
   {
    "id": "295-703-1",
@@ -13553,7 +14149,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": "295-703-1"
+   "merged_into": "295-703-1",
+   "page_bboxes": [
+    [
+     489,
+     [
+      100.1,
+      74.8,
+      491.3,
+      699.2
+     ]
+    ]
+   ],
+   "region_text": "Table 295-703-1\nDOWNTOWN DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUses\nHotel, residential Y Y Y Y Y Y Y N\nTavern S Y Y Y Y Y Y Y\nBrewpub N Y Y Y Y Y Y Y\nAssembly hall L Y Y Y Y Y Y Y\nRestaurant without drive-through facility L Y Y Y Y Y Y Y\nRestaurant with drive-through facility N N N N N N N N\nENTERTAINMENT AND RECREATION USES\nPark or playground Y Y Y Y Y Y Y Y\nFestival grounds N N N N N N N N\nRecreation facility, indoor S S Y Y Y Y Y Y\nRecreation facility, outdoor N S S S N N S S\nHealth club L Y Y Y Y Y Y Y\nSports facility S S Y Y Y Y Y Y\nGaming facility S S S S S S S S\nTheater N Y Y Y Y Y Y Y\nConvention and exposition center N N N Y Y Y Y N\nMarina N Y Y Y Y Y Y Y\nOutdoor racing facility N N N N N N N N\nSTORAGE, RECYCLING AND WHOLESALE TRADE USES\nRecycling collection facility N S S N N N S S\nMixed-waste processing facility N N N N N N N N\nMaterial reclamation facility N N N N N N N N\nSalvage operation, indoor N N N N N N N N\nSalvage operation, outdoor N N N N N N N N\nWholesale and distribution facility, indoor N S S N N S S Y\nWholesale and distribution facility, outdoor N N N N N N N N\nStorage Facilities\nIndoor N S S N N S L Y\nSelf-service N N N N N N L S\nOutdoor N N N N N N N N\nHazardous materials N N N N N N N N\nTRANSPORTATION USES\nAmbulance service N N N N N N S S\nGround transportation service N N N N N N L Y\nPassenger terminal S S S S S S Y Y\nHelicopter landing facility N S S S S S S S\nAirport N N N N N N N N\nShip terminal or docking facility N N N N N N Y Y\nTruck freight terminal N N N N N N N N\nRailroad switching, classification yard or freight terminal N N N N N N Y Y\nC9A\nC9B\nC9C\nC9D\nC9E\nC9F\nC9G\nC9H"
   },
   {
    "id": "295-703-1",
@@ -13583,7 +14191,19 @@
     "sparse_header"
    ],
    "number_repairs": 0,
-   "merged_into": "295-703-1"
+   "merged_into": "295-703-1",
+   "page_bboxes": [
+    [
+     490,
+     [
+      100.1,
+      76.9,
+      491.3,
+      597.1
+     ]
+    ]
+   ],
+   "region_text": "Table 295-703-1\nDOWNTOWN DISTRICTS USE TABLE\nY=Permitted Use L=Limited Use Zoning Districts\nS=Special Use N=Prohibited Use\nUses\nINDUSTRIAL USES\nAlcohol beverage facility, micro N L L L L L Y Y\nAlcohol beverage facility ,large N N N N N N L L\nFood processing N L L N L L Y Y\nManufacturing, light N L L N L L Y Y\nManufacturing, heavy N N N N N N N N\nManufacturing, intense N N N N N N N N\nResearch and development N Y Y N Y Y Y Y\nProcessing or recycling of mined materials N N N N N N N N\nIndustrial wastewater treatment facility N N N N N N N N\nContractor’s shop N N N N N N S Y\nContractor’s yard N N N N N N S Y\nAGRICULTURAL USES\nPlant nursery or greenhouse N N N N N N N S\nRaising of livestock N N N N N N N N\nCommunity garden S S S S S S S S\nCommercial farming enterprises N N N N N N N N\nUTILITY AND PUBLIC SERVICE USES\nBroadcasting or recording studio N Y Y Y Y Y Y Y\nTransmission tower L L L L L L L L\nWater treatment plant S S S S S S S S\nSewage treatment plant S S S S S S S S\nPower generation plant N N N N N N N N\nSmall wind energy system Y Y Y Y Y Y Y Y\nSolar farm S S S S S S S S\nSubstation/distribution equipment, indoor S S S S S S S Y\nSubstation/distribution equipment, outdoor L L L L L L L Y\nTEMPORARY USES\nSeasonal market L L L L L L L L\nTemporary real estate sales office L L L L L L L L\nConcrete/batch plant, temporary L L L L L L L L\nLive entertainment special event L L L L L L L L\nC9A\nC9B\nC9C\nC9D\nC9E\nC9F\nC9G\nC9H"
   },
   {
    "id": "295-805-5",
@@ -13608,7 +14228,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-805-5"
+   "merged_into": "295-805-5",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-903-2-a",
@@ -13629,7 +14251,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-903-2-a"
+   "merged_into": "295-903-2-a",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-903-2-a",
@@ -13650,7 +14274,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-903-2-a"
+   "merged_into": "295-903-2-a",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-903-2-a",
@@ -13671,7 +14297,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-903-2-a"
+   "merged_into": "295-903-2-a",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-903-2-a",
@@ -13692,7 +14320,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-903-2-a"
+   "merged_into": "295-903-2-a",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-905-2-a",
@@ -13713,7 +14343,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-905-2-a"
+   "merged_into": "295-905-2-a",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-905-2-a",
@@ -13734,7 +14366,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-905-2-a"
+   "merged_into": "295-905-2-a",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-905-2-a",
@@ -13755,7 +14389,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-905-2-a"
+   "merged_into": "295-905-2-a",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "295-905-2-a",
@@ -13776,7 +14412,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "295-905-2-a"
+   "merged_into": "295-905-2-a",
+   "page_bboxes": null,
+   "region_text": null
   }
  ],
  "stats": {

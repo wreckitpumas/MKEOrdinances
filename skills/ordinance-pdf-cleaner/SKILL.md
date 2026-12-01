@@ -14,7 +14,7 @@ The person gets back **one file: the cleaned `.txt`**. Add a short note only whe
 Copy the bundled code to a writable folder and check its dependencies:
 
 ```bash
-mkdir -p /tmp/opc && cp -r <skill-dir>/scripts/pdf_cleaner /tmp/opc/ && cd /tmp/opc
+WORK=$(mktemp -d /tmp/opc-XXXX) && cp -r <skill-dir>/scripts/pdf_cleaner "$WORK"/ && cd "$WORK" && echo "$WORK"
 python3 -c "import pdfplumber, pypdf, yaml; print('ok')"
 which pdftotext || echo "pdftotext missing"
 ```
@@ -22,7 +22,7 @@ which pdftotext || echo "pdftotext missing"
 - **Python packages:** if any import fails, try `pip install pdfplumber pypdf PyYAML`.
 - **pdftotext (poppler-utils):** the independent completeness check needs it. If it's missing, try `apt-get install -y poppler-utils`. If neither works, the cleaner still runs and the character-level check still works, but section completeness can't be verified. Tell the person so in your note.
 
-Run every command from `/tmp/opc`, so that `python3 -m pdf_cleaner ...` finds the package. Keep the person's file paths in quotes, because they often contain spaces.
+Run every command from that work folder (a fresh one each time, so parallel jobs never collide), so that `python3 -m pdf_cleaner ...` finds the package. Keep the person's file paths in quotes, because they often contain spaces.
 
 ## 2. Pick or write a profile
 

@@ -8762,7 +8762,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch302",
@@ -8783,7 +8785,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch302",
@@ -8807,7 +8811,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch303",
@@ -8828,7 +8834,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch304",
@@ -8849,7 +8857,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch307",
@@ -8870,7 +8880,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch308",
@@ -8891,7 +8903,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch308",
@@ -8916,7 +8930,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch309",
@@ -8937,7 +8953,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch310",
@@ -8958,7 +8976,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch311",
@@ -8979,7 +8999,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch312",
@@ -9000,7 +9022,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch313",
@@ -9021,7 +9045,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch314",
@@ -9042,7 +9068,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch315",
@@ -9063,7 +9091,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch315",
@@ -9087,7 +9117,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch316",
@@ -9108,7 +9140,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch316",
@@ -9132,7 +9166,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch320",
@@ -9153,7 +9189,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch330",
@@ -9174,7 +9212,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch330",
@@ -9199,7 +9239,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch335",
@@ -9220,7 +9262,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch340",
@@ -9241,7 +9285,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch345",
@@ -9262,7 +9308,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch350",
@@ -9284,7 +9332,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch355",
@@ -9305,7 +9355,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch365",
@@ -9326,7 +9378,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch365",
@@ -9351,7 +9405,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch370",
@@ -9372,7 +9428,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch375",
@@ -9393,7 +9451,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch380",
@@ -9414,7 +9474,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch385",
@@ -9435,7 +9497,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "toc-ch390",
@@ -9456,7 +9520,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch308",
@@ -9480,7 +9546,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "history-ch308"
+   "merged_into": "history-ch308",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch330",
@@ -9504,7 +9572,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "history-ch330"
+   "merged_into": "history-ch330",
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "history-ch365",
@@ -9528,7 +9598,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": "history-ch365"
+   "merged_into": "history-ch365",
+   "page_bboxes": null,
+   "region_text": null
   }
  ],
  "stats": {

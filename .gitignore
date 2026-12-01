@@ -19,3 +19,6 @@ __pycache__/
 
 # Built zip package (scripts/build_zip.py)
 dist/
+
+# Skill test runs
+skills/*-workspace/

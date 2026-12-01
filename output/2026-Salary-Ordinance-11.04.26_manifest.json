@@ -4648,7 +4648,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p1-2",
@@ -4670,7 +4672,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p1-3",
@@ -4692,7 +4696,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p3",
@@ -4714,7 +4720,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p3-2",
@@ -4735,7 +4743,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p3-3",
@@ -4757,7 +4767,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p3-4",
@@ -4778,7 +4790,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p3-5",
@@ -4799,7 +4813,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p4",
@@ -4821,7 +4837,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p4-2",
@@ -4842,7 +4860,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p4-3",
@@ -4864,7 +4884,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p4-4",
@@ -4885,7 +4907,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p4-5",
@@ -4906,7 +4930,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p4-6",
@@ -4927,7 +4953,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p5",
@@ -4949,7 +4977,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p5-2",
@@ -4970,7 +5000,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p5-3",
@@ -4991,7 +5023,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p5-4",
@@ -5012,7 +5046,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p5-5",
@@ -5033,7 +5069,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p6",
@@ -5055,7 +5093,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p6-2",
@@ -5076,7 +5116,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p6-3",
@@ -5097,7 +5139,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p6-4",
@@ -5118,7 +5162,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p6-5",
@@ -5139,7 +5185,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p6-6",
@@ -5160,7 +5208,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p7",
@@ -5181,7 +5231,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p8",
@@ -5203,7 +5255,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p8-2",
@@ -5224,7 +5278,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p8-3",
@@ -5245,7 +5301,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p8-4",
@@ -5266,7 +5324,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p8-5",
@@ -5287,7 +5347,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p8-6",
@@ -5308,7 +5370,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p8-7",
@@ -5329,7 +5393,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p8-8",
@@ -5350,7 +5416,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p8-9",
@@ -5371,7 +5439,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p8-10",
@@ -5392,7 +5462,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p9",
@@ -5414,7 +5486,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p10",
@@ -5435,7 +5509,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p10-2",
@@ -5456,7 +5532,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p10-3",
@@ -5477,7 +5555,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p10-4",
@@ -5498,7 +5578,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p10-5",
@@ -5519,7 +5601,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p10-6",
@@ -5540,7 +5624,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p10-7",
@@ -5561,7 +5647,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p10-8",
@@ -5582,7 +5670,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p10-9",
@@ -5603,7 +5693,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p10-10",
@@ -5624,7 +5716,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p10-11",
@@ -5645,7 +5739,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p10-12",
@@ -5666,7 +5762,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p11",
@@ -5687,7 +5785,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p11-2",
@@ -5708,7 +5808,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p11-3",
@@ -5729,7 +5831,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p12",
@@ -5751,7 +5855,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p12-2",
@@ -5772,7 +5878,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p12-3",
@@ -5793,7 +5901,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p12-4",
@@ -5814,7 +5924,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p12-5",
@@ -5835,7 +5947,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p12-6",
@@ -5856,7 +5970,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p12-7",
@@ -5877,7 +5993,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p12-8",
@@ -5898,7 +6016,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p12-9",
@@ -5919,7 +6039,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p12-10",
@@ -5940,7 +6062,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p12-11",
@@ -5961,7 +6085,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p12-12",
@@ -5982,7 +6108,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p13",
@@ -6003,7 +6131,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p13-2",
@@ -6025,7 +6155,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p13-3",
@@ -6046,7 +6178,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p13-4",
@@ -6067,7 +6201,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p14",
@@ -6088,7 +6224,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p14-2",
@@ -6109,7 +6247,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p14-3",
@@ -6130,7 +6270,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p14-4",
@@ -6151,7 +6293,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p14-5",
@@ -6172,7 +6316,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p14-6",
@@ -6193,7 +6339,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p15",
@@ -6215,7 +6363,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p16",
@@ -6236,7 +6386,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p16-2",
@@ -6257,7 +6409,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p16-3",
@@ -6278,7 +6432,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p16-4",
@@ -6299,7 +6455,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p16-5",
@@ -6320,7 +6478,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p16-6",
@@ -6341,7 +6501,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p16-7",
@@ -6362,7 +6524,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p16-8",
@@ -6383,7 +6547,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p16-9",
@@ -6404,7 +6570,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p17",
@@ -6426,7 +6594,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p17-2",
@@ -6447,7 +6617,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p17-3",
@@ -6468,7 +6640,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p17-4",
@@ -6489,7 +6663,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p18",
@@ -6510,7 +6686,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p18-2",
@@ -6531,7 +6709,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p18-3",
@@ -6552,7 +6732,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p18-4",
@@ -6573,7 +6755,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p19",
@@ -6595,7 +6779,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p19-2",
@@ -6616,7 +6802,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p19-3",
@@ -6637,7 +6825,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p19-4",
@@ -6658,7 +6848,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p19-5",
@@ -6679,7 +6871,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p19-6",
@@ -6700,7 +6894,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p19-7",
@@ -6721,7 +6917,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p19-8",
@@ -6742,7 +6940,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p19-9",
@@ -6763,7 +6963,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p20",
@@ -6784,7 +6986,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p20-2",
@@ -6806,7 +7010,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p20-3",
@@ -6827,7 +7033,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p20-4",
@@ -6848,7 +7056,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p20-5",
@@ -6869,7 +7079,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p20-6",
@@ -6890,7 +7102,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p21",
@@ -6911,7 +7125,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p21-2",
@@ -6932,7 +7148,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p21-3",
@@ -6953,7 +7171,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p21-4",
@@ -6975,7 +7195,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p21-5",
@@ -6996,7 +7218,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p21-6",
@@ -7017,7 +7241,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p21-7",
@@ -7038,7 +7264,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p22",
@@ -7059,7 +7287,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p22-2",
@@ -7080,7 +7310,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p22-3",
@@ -7102,7 +7334,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p22-4",
@@ -7123,7 +7357,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p22-5",
@@ -7144,7 +7380,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p22-6",
@@ -7165,7 +7403,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p23",
@@ -7187,7 +7427,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p23-2",
@@ -7208,7 +7450,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p23-3",
@@ -7230,7 +7474,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p23-4",
@@ -7251,7 +7497,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p23-5",
@@ -7272,7 +7520,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p24",
@@ -7294,7 +7544,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p24-2",
@@ -7315,7 +7567,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p24-3",
@@ -7337,7 +7591,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p25",
@@ -7359,7 +7615,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p25-2",
@@ -7381,7 +7639,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p25-3",
@@ -7403,7 +7663,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p25-4",
@@ -7425,7 +7687,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p26",
@@ -7447,7 +7711,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p26-2",
@@ -7468,7 +7734,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p26-3",
@@ -7490,7 +7758,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p26-4",
@@ -7512,7 +7782,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p27-5",
@@ -7533,7 +7805,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p27",
@@ -7554,7 +7828,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p27-2",
@@ -7575,7 +7851,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p27-6",
@@ -7597,7 +7875,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p27-7",
@@ -7618,7 +7898,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p27-8",
@@ -7639,7 +7921,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p27-9",
@@ -7660,7 +7944,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p27-3",
@@ -7681,7 +7967,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p27-4",
@@ -7702,7 +7990,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p28",
@@ -7723,7 +8013,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p28-2",
@@ -7744,7 +8036,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p28-3",
@@ -7766,7 +8060,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p28-4",
@@ -7787,7 +8083,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p28-5",
@@ -7809,7 +8107,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p29-6",
@@ -7830,7 +8130,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p29-7",
@@ -7851,7 +8153,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p29-8",
@@ -7872,7 +8176,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p29-9",
@@ -7893,7 +8199,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p29-10",
@@ -7914,7 +8222,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p29",
@@ -7935,7 +8245,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p29-2",
@@ -7956,7 +8268,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p29-3",
@@ -7977,7 +8291,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p29-4",
@@ -7998,7 +8314,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p29-5",
@@ -8019,7 +8337,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p29-11",
@@ -8041,7 +8361,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p30",
@@ -8062,7 +8384,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p30-2",
@@ -8083,7 +8407,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p30-3",
@@ -8105,7 +8431,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p30-4",
@@ -8126,7 +8454,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p31-5",
@@ -8147,7 +8477,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p31-6",
@@ -8168,7 +8500,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p31-7",
@@ -8189,7 +8523,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p31-8",
@@ -8210,7 +8546,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p31-9",
@@ -8231,7 +8569,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p31",
@@ -8252,7 +8592,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p31-2",
@@ -8273,7 +8615,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p31-3",
@@ -8294,7 +8638,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p31-4",
@@ -8315,7 +8661,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p32",
@@ -8337,7 +8685,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p32-2",
@@ -8358,7 +8708,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p32-3",
@@ -8379,7 +8731,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p32-4",
@@ -8400,7 +8754,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p33",
@@ -8422,7 +8778,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p33-2",
@@ -8443,7 +8801,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p33-3",
@@ -8464,7 +8824,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p33-4",
@@ -8485,7 +8847,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p33-5",
@@ -8506,7 +8870,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p33-6",
@@ -8527,7 +8893,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p33-7",
@@ -8548,7 +8916,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p33-8",
@@ -8569,7 +8939,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p33-9",
@@ -8590,7 +8962,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p33-10",
@@ -8611,7 +8985,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p33-11",
@@ -8632,7 +9008,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p33-12",
@@ -8653,7 +9031,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p34",
@@ -8674,7 +9054,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p34-2",
@@ -8695,7 +9077,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p34-3",
@@ -8717,7 +9101,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p34-4",
@@ -8738,7 +9124,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p35",
@@ -8760,7 +9148,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p35-2",
@@ -8781,7 +9171,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p35-3",
@@ -8802,7 +9194,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p35-4",
@@ -8823,7 +9217,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p35-5",
@@ -8844,7 +9240,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p35-6",
@@ -8865,7 +9263,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p35-7",
@@ -8886,7 +9286,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p35-8",
@@ -8907,7 +9309,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p36",
@@ -8929,7 +9333,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p36-2",
@@ -8950,7 +9356,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p36-3",
@@ -8971,7 +9379,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p36-4",
@@ -8992,7 +9402,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p37",
@@ -9014,7 +9426,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p37-2",
@@ -9035,7 +9449,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p37-3",
@@ -9056,7 +9472,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p37-4",
@@ -9077,7 +9495,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p37-5",
@@ -9098,7 +9518,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p37-6",
@@ -9119,7 +9541,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p37-7",
@@ -9140,7 +9564,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p37-8",
@@ -9161,7 +9587,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p38",
@@ -9182,7 +9610,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p38-2",
@@ -9203,7 +9633,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p38-3",
@@ -9224,7 +9656,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p39",
@@ -9246,7 +9680,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p39-2",
@@ -9267,7 +9703,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p39-3",
@@ -9288,7 +9726,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p39-4",
@@ -9309,7 +9749,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p39-5",
@@ -9330,7 +9772,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p39-6",
@@ -9351,7 +9795,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p39-7",
@@ -9372,7 +9818,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p39-8",
@@ -9393,7 +9841,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p40",
@@ -9414,7 +9864,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p40-2",
@@ -9435,7 +9887,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p40-3",
@@ -9457,7 +9911,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p40-4",
@@ -9478,7 +9934,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p40-5",
@@ -9499,7 +9957,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p41",
@@ -9520,7 +9980,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p41-2",
@@ -9541,7 +10003,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p41-3",
@@ -9562,7 +10026,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p41-4",
@@ -9583,7 +10049,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p41-5",
@@ -9604,7 +10072,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p41-6",
@@ -9625,7 +10095,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p41-7",
@@ -9646,7 +10118,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p41-8",
@@ -9667,7 +10141,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p43",
@@ -9689,7 +10165,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p43-2",
@@ -9710,7 +10188,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p43-3",
@@ -9731,7 +10211,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p43-4",
@@ -9752,7 +10234,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p43-5",
@@ -9773,7 +10257,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p43-6",
@@ -9794,7 +10280,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p43-7",
@@ -9815,7 +10303,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p44",
@@ -9837,7 +10327,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p44-2",
@@ -9858,7 +10350,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p44-3",
@@ -9879,7 +10373,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p44-4",
@@ -9900,7 +10396,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p44-5",
@@ -9921,7 +10419,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p44-6",
@@ -9942,7 +10442,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p44-7",
@@ -9963,7 +10465,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p44-8",
@@ -9984,7 +10488,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p44-9",
@@ -10005,7 +10511,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p44-10",
@@ -10026,7 +10534,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p45",
@@ -10048,7 +10558,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p46",
@@ -10069,7 +10581,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p46-2",
@@ -10090,7 +10604,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p46-3",
@@ -10111,7 +10627,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p46-4",
@@ -10132,7 +10650,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p46-5",
@@ -10153,7 +10673,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p46-6",
@@ -10174,7 +10696,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p46-7",
@@ -10195,7 +10719,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p46-8",
@@ -10216,7 +10742,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p46-9",
@@ -10237,7 +10765,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p46-10",
@@ -10258,7 +10788,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p46-11",
@@ -10279,7 +10811,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p47",
@@ -10300,7 +10834,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p47-2",
@@ -10321,7 +10857,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p47-3",
@@ -10343,7 +10881,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p47-4",
@@ -10364,7 +10904,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p47-5",
@@ -10385,7 +10927,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p47-6",
@@ -10406,7 +10950,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p47-7",
@@ -10427,7 +10973,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p49",
@@ -10449,7 +10997,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p49-2",
@@ -10470,7 +11020,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p49-3",
@@ -10491,7 +11043,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p49-4",
@@ -10512,7 +11066,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p49-5",
@@ -10533,7 +11089,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p49-6",
@@ -10554,7 +11112,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p49-7",
@@ -10575,7 +11135,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p49-8",
@@ -10596,7 +11158,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p49-9",
@@ -10617,7 +11181,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p49-10",
@@ -10638,7 +11204,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p49-11",
@@ -10659,7 +11227,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p49-12",
@@ -10680,7 +11250,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p50",
@@ -10701,7 +11273,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p50-2",
@@ -10722,7 +11296,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p50-3",
@@ -10744,7 +11320,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p50-4",
@@ -10765,7 +11343,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p50-5",
@@ -10786,7 +11366,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p50-6",
@@ -10807,7 +11389,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p50-7",
@@ -10828,7 +11412,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p51",
@@ -10850,7 +11436,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p51-2",
@@ -10871,7 +11459,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p51-3",
@@ -10892,7 +11482,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p51-4",
@@ -10913,7 +11505,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p51-5",
@@ -10934,7 +11528,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p51-6",
@@ -10955,7 +11551,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p51-7",
@@ -10976,7 +11574,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p52",
@@ -10998,7 +11598,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p52-2",
@@ -11019,7 +11621,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p52-3",
@@ -11041,7 +11645,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p52-4",
@@ -11063,7 +11669,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p53",
@@ -11085,7 +11693,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p53-2",
@@ -11106,7 +11716,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p53-3",
@@ -11128,7 +11740,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p54",
@@ -11149,7 +11763,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p54-2",
@@ -11171,7 +11787,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p54-3",
@@ -11193,7 +11811,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p54-4",
@@ -11215,7 +11835,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p54-5",
@@ -11237,7 +11859,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p55",
@@ -11259,7 +11883,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p55-2",
@@ -11281,7 +11907,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p55-3",
@@ -11302,7 +11930,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p55-4",
@@ -11324,7 +11954,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p55-5",
@@ -11346,7 +11978,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p56",
@@ -11368,7 +12002,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p56-2",
@@ -11389,7 +12025,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p56-3",
@@ -11410,7 +12048,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p56-4",
@@ -11431,7 +12071,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p56-5",
@@ -11452,7 +12094,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p56-6",
@@ -11474,7 +12118,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p56-7",
@@ -11495,7 +12141,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p57",
@@ -11516,7 +12164,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p57-2",
@@ -11538,7 +12188,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p57-3",
@@ -11560,7 +12212,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p57-4",
@@ -11581,7 +12235,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p57-5",
@@ -11602,7 +12258,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p57-6",
@@ -11623,7 +12281,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p58",
@@ -11645,7 +12305,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p58-2",
@@ -11666,7 +12328,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p58-3",
@@ -11687,7 +12351,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p58-4",
@@ -11708,7 +12374,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p58-5",
@@ -11729,7 +12397,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p59",
@@ -11751,7 +12421,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p59-2",
@@ -11772,7 +12444,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p59-3",
@@ -11793,7 +12467,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p59-4",
@@ -11814,7 +12490,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p59-5",
@@ -11835,7 +12513,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p59-6",
@@ -11857,7 +12537,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p59-7",
@@ -11878,7 +12560,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p59-8",
@@ -11899,7 +12583,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p60",
@@ -11921,7 +12607,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p60-2",
@@ -11942,7 +12630,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p60-3",
@@ -11963,7 +12653,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p60-4",
@@ -11984,7 +12676,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p60-5",
@@ -12006,7 +12700,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p60-6",
@@ -12027,7 +12723,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p60-7",
@@ -12048,7 +12746,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p61",
@@ -12069,7 +12769,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p61-2",
@@ -12090,7 +12792,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p61-3",
@@ -12112,7 +12816,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p61-4",
@@ -12133,7 +12839,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p61-5",
@@ -12160,7 +12868,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p62",
@@ -12187,7 +12897,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p62-2",
@@ -12215,7 +12927,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p62-3",
@@ -12242,7 +12956,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p63",
@@ -12269,7 +12985,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p63-2",
@@ -12296,7 +13014,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p63-3",
@@ -12324,7 +13044,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p63-4",
@@ -12351,7 +13073,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p64",
@@ -12378,7 +13102,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p64-2",
@@ -12405,7 +13131,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p64-3",
@@ -12433,7 +13161,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p64-4",
@@ -12460,7 +13190,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p65-3",
@@ -12485,7 +13217,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p65-4",
@@ -12510,7 +13244,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p65-5",
@@ -12535,7 +13271,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p65",
@@ -12560,7 +13298,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p65-2",
@@ -12586,7 +13326,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p66",
@@ -12612,7 +13354,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p66-2",
@@ -12638,7 +13382,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p66-3",
@@ -12663,7 +13409,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p66-4",
@@ -12686,7 +13434,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p66-5",
@@ -12709,7 +13459,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p67",
@@ -12732,7 +13484,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p67-2",
@@ -12755,7 +13509,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p67-3",
@@ -12778,7 +13534,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p67-4",
@@ -12801,7 +13559,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p67-5",
@@ -12824,7 +13584,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p67-6",
@@ -12847,7 +13609,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p68",
@@ -12872,7 +13636,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p68-2",
@@ -12897,7 +13663,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p68-3",
@@ -12922,7 +13690,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p68-4",
@@ -12947,7 +13717,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p69",
@@ -12972,7 +13744,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p69-3",
@@ -12997,7 +13771,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p69-4",
@@ -13022,7 +13798,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p69-2",
@@ -13047,7 +13825,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p70-3",
@@ -13072,7 +13852,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p70-4",
@@ -13097,7 +13879,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p70",
@@ -13122,7 +13906,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p70-2",
@@ -13147,7 +13933,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p71",
@@ -13172,7 +13960,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p71-2",
@@ -13197,7 +13987,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p72",
@@ -13222,7 +14014,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p72-3",
@@ -13247,7 +14041,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p72-2",
@@ -13272,7 +14068,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p73",
@@ -13297,7 +14095,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p73-2",
@@ -13322,7 +14122,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p73-3",
@@ -13347,7 +14149,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p74",
@@ -13372,7 +14176,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p74-2",
@@ -13397,7 +14203,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p74-3",
@@ -13422,7 +14230,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p74-4",
@@ -13447,7 +14257,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p75-3",
@@ -13470,7 +14282,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p75-4",
@@ -13493,7 +14307,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p75-5",
@@ -13516,7 +14332,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p75",
@@ -13539,7 +14357,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p75-2",
@@ -13562,7 +14382,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p76-2",
@@ -13585,7 +14407,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p76-3",
@@ -13608,7 +14432,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p76-4",
@@ -13631,7 +14457,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p76-5",
@@ -13657,7 +14485,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p76",
@@ -13683,7 +14513,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p76-6",
@@ -13709,7 +14541,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p77",
@@ -13735,7 +14569,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p77-3",
@@ -13761,7 +14597,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p77-4",
@@ -13787,7 +14625,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p77-5",
@@ -13813,7 +14653,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p77-6",
@@ -13839,7 +14681,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p77-2",
@@ -13865,7 +14709,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p78-2",
@@ -13891,7 +14737,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p78",
@@ -13917,7 +14765,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p78-3",
@@ -13943,7 +14793,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p78-4",
@@ -13969,7 +14821,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p78-5",
@@ -13995,7 +14849,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p78-6",
@@ -14021,7 +14877,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p78-7",
@@ -14047,7 +14905,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p79",
@@ -14070,7 +14930,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p79-2",
@@ -14093,7 +14955,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p79-3",
@@ -14116,7 +14980,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p79-4",
@@ -14139,7 +15005,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p79-5",
@@ -14162,7 +15030,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p80",
@@ -14185,7 +15055,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p80-3",
@@ -14208,7 +15080,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p80-4",
@@ -14231,7 +15105,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p80-5",
@@ -14254,7 +15130,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p80-2",
@@ -14277,7 +15155,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p81",
@@ -14300,7 +15180,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p81-2",
@@ -14323,7 +15205,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p81-3",
@@ -14346,7 +15230,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p81-4",
@@ -14369,7 +15255,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p81-5",
@@ -14392,7 +15280,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p81-6",
@@ -14415,7 +15305,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p82-4",
@@ -14441,7 +15333,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p82",
@@ -14467,7 +15361,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p82-5",
@@ -14493,7 +15389,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p82-6",
@@ -14519,7 +15417,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p82-7",
@@ -14545,7 +15445,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p82-2",
@@ -14571,7 +15473,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p82-3",
@@ -14597,7 +15501,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p83",
@@ -14623,7 +15529,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p83-2",
@@ -14649,7 +15557,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p83-3",
@@ -14675,7 +15585,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p83-4",
@@ -14701,7 +15613,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p83-5",
@@ -14727,7 +15641,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p83-6",
@@ -14753,7 +15669,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p83-7",
@@ -14779,7 +15697,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p84",
@@ -14805,7 +15725,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p84-3",
@@ -14831,7 +15753,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p84-2",
@@ -14857,7 +15781,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p85-2",
@@ -14883,7 +15809,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p85-3",
@@ -14909,7 +15837,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p85",
@@ -14935,7 +15865,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p86",
@@ -14961,7 +15893,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p86-2",
@@ -14987,7 +15921,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p87-2",
@@ -15010,7 +15946,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p87-3",
@@ -15033,7 +15971,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p87-4",
@@ -15056,7 +15996,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p87",
@@ -15079,7 +16021,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p88",
@@ -15102,7 +16046,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p88-4",
@@ -15125,7 +16071,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p88-5",
@@ -15148,7 +16096,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p88-6",
@@ -15171,7 +16121,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p88-2",
@@ -15197,7 +16149,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p88-3",
@@ -15223,7 +16177,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p89-2",
@@ -15249,7 +16205,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p89",
@@ -15275,7 +16233,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p89-3",
@@ -15301,7 +16261,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p89-4",
@@ -15327,7 +16289,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p89-5",
@@ -15353,7 +16317,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p89-6",
@@ -15379,7 +16345,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p90",
@@ -15405,7 +16373,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p90-5",
@@ -15431,7 +16401,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p90-2",
@@ -15457,7 +16429,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p90-6",
@@ -15483,7 +16457,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p90-7",
@@ -15509,7 +16485,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p90-8",
@@ -15535,7 +16513,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p90-3",
@@ -15561,7 +16541,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p90-4",
@@ -15587,7 +16569,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p91-3",
@@ -15613,7 +16597,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p91-4",
@@ -15639,7 +16625,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p91-5",
@@ -15665,7 +16653,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p91",
@@ -15691,7 +16681,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p91-2",
@@ -15717,7 +16709,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p92-2",
@@ -15740,7 +16734,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p92-3",
@@ -15763,7 +16759,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p92-4",
@@ -15786,7 +16784,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p92-5",
@@ -15808,7 +16808,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p92",
@@ -15834,7 +16836,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p93-4",
@@ -15860,7 +16864,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p93",
@@ -15886,7 +16892,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p93-2",
@@ -15912,7 +16920,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p93-5",
@@ -15938,7 +16948,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p93-6",
@@ -15964,7 +16976,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p93-7",
@@ -15990,7 +17004,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p93-3",
@@ -16016,7 +17032,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p94",
@@ -16042,7 +17060,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p94-5",
@@ -16068,7 +17088,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p94-2",
@@ -16094,7 +17116,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p94-6",
@@ -16120,7 +17144,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p94-7",
@@ -16146,7 +17172,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p94-8",
@@ -16172,7 +17200,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p94-3",
@@ -16198,7 +17228,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p94-4",
@@ -16224,7 +17256,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p95-3",
@@ -16248,7 +17282,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p95-4",
@@ -16274,7 +17310,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p95-5",
@@ -16300,7 +17338,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p95",
@@ -16326,7 +17366,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p95-2",
@@ -16352,7 +17394,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p96",
@@ -16378,7 +17422,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p96-2",
@@ -16404,7 +17450,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p96-5",
@@ -16430,7 +17478,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p96-6",
@@ -16456,7 +17506,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p96-7",
@@ -16482,7 +17534,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p96-3",
@@ -16508,7 +17562,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p96-4",
@@ -16534,7 +17590,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p97",
@@ -16560,7 +17618,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p97-2",
@@ -16586,7 +17646,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p97-3",
@@ -16612,7 +17674,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p97-4",
@@ -16638,7 +17702,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p97-5",
@@ -16664,7 +17730,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p97-6",
@@ -16686,7 +17754,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p98",
@@ -16708,7 +17778,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p98-2",
@@ -16730,7 +17802,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p98-3",
@@ -16752,7 +17826,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p99",
@@ -16774,7 +17850,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p99-2",
@@ -16796,7 +17874,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p99-3",
@@ -16818,7 +17898,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p100-2",
@@ -16843,7 +17925,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p100-3",
@@ -16865,7 +17949,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p100",
@@ -16887,7 +17973,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p101",
@@ -16909,7 +17997,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p101-2",
@@ -16930,7 +18020,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p101-3",
@@ -16951,7 +18043,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p101-4",
@@ -16973,7 +18067,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p101-5",
@@ -16994,7 +18090,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p101-6",
@@ -17015,7 +18113,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p101-7",
@@ -17037,7 +18137,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p102",
@@ -17058,7 +18160,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p102-2",
@@ -17080,7 +18184,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p102-3",
@@ -17101,7 +18207,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p102-4",
@@ -17122,7 +18230,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p102-5",
@@ -17143,7 +18253,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p102-6",
@@ -17165,7 +18277,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p103",
@@ -17186,7 +18300,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p103-2",
@@ -17207,7 +18323,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p103-3",
@@ -17228,7 +18346,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p103-4",
@@ -17250,7 +18370,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p103-5",
@@ -17271,7 +18393,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p103-6",
@@ -17292,7 +18416,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p103-7",
@@ -17313,7 +18439,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p104",
@@ -17334,7 +18462,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p104-2",
@@ -17355,7 +18485,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p104-3",
@@ -17377,7 +18509,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p104-4",
@@ -17398,7 +18532,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p104-5",
@@ -17419,7 +18555,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p104-6",
@@ -17440,7 +18578,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p105-7",
@@ -17462,7 +18602,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p105",
@@ -17483,7 +18625,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p105-2",
@@ -17504,7 +18648,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p105-3",
@@ -17525,7 +18671,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p105-4",
@@ -17546,7 +18694,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p105-5",
@@ -17567,7 +18717,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p105-6",
@@ -17588,7 +18740,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p106",
@@ -17610,7 +18764,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p106-2",
@@ -17631,7 +18787,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p106-3",
@@ -17652,7 +18810,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p106-4",
@@ -17673,7 +18833,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p106-5",
@@ -17694,7 +18856,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p107",
@@ -17716,7 +18880,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p107-2",
@@ -17737,7 +18903,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p107-3",
@@ -17758,7 +18926,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p107-4",
@@ -17779,7 +18949,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p107-5",
@@ -17801,7 +18973,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p107-6",
@@ -17822,7 +18996,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p108",
@@ -17844,7 +19020,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p108-2",
@@ -17865,7 +19043,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p108-3",
@@ -17887,7 +19067,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p108-4",
@@ -17908,7 +19090,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p109-2",
@@ -17930,7 +19114,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p109",
@@ -17951,7 +19137,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p109-3",
@@ -17973,7 +19161,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p109-4",
@@ -17995,7 +19185,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p109-5",
@@ -18017,7 +19209,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p110-2",
@@ -18039,7 +19233,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p110-3",
@@ -18061,7 +19257,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p110-4",
@@ -18083,7 +19281,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p110",
@@ -18104,7 +19304,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p111-5",
@@ -18126,7 +19328,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p111",
@@ -18147,7 +19351,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p111-2",
@@ -18169,7 +19375,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p111-3",
@@ -18190,7 +19398,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p111-6",
@@ -18212,7 +19422,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p111-4",
@@ -18233,7 +19445,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p112",
@@ -18255,7 +19469,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p112-2",
@@ -18276,7 +19492,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p112-3",
@@ -18297,7 +19515,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p112-4",
@@ -18318,7 +19538,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p112-5",
@@ -18339,7 +19561,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p112-6",
@@ -18361,7 +19585,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p113",
@@ -18382,7 +19608,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p113-2",
@@ -18403,7 +19631,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p113-3",
@@ -18425,7 +19655,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p113-4",
@@ -18446,7 +19678,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p114",
@@ -18468,7 +19702,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p114-2",
@@ -18489,7 +19725,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p114-3",
@@ -18510,7 +19748,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p114-4",
@@ -18531,7 +19771,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p114-5",
@@ -18552,7 +19794,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p114-6",
@@ -18573,7 +19817,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p114-7",
@@ -18595,7 +19841,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p114-8",
@@ -18616,7 +19864,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p115",
@@ -18637,7 +19887,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p115-2",
@@ -18658,7 +19910,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p115-3",
@@ -18680,7 +19934,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p115-4",
@@ -18701,7 +19957,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p115-5",
@@ -18722,7 +19980,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p115-6",
@@ -18743,7 +20003,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p116",
@@ -18764,7 +20026,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p116-2",
@@ -18786,7 +20050,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p116-3",
@@ -18807,7 +20073,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p116-4",
@@ -18828,7 +20096,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p116-5",
@@ -18849,7 +20119,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p116-6",
@@ -18870,7 +20142,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p116-7",
@@ -18894,7 +20168,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p117",
@@ -18916,7 +20192,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p117-2",
@@ -18937,7 +20215,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p117-3",
@@ -18958,7 +20238,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p118",
@@ -18979,7 +20261,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p118-2",
@@ -19000,7 +20284,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p118-3",
@@ -19021,7 +20307,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p118-4",
@@ -19042,7 +20330,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p118-5",
@@ -19064,7 +20354,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p119",
@@ -19085,7 +20377,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p119-2",
@@ -19106,7 +20400,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p119-3",
@@ -19127,7 +20423,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p119-4",
@@ -19148,7 +20446,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p119-5",
@@ -19169,7 +20469,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p120",
@@ -19191,7 +20493,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p120-2",
@@ -19212,7 +20516,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p120-3",
@@ -19233,7 +20539,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p120-4",
@@ -19254,7 +20562,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p120-5",
@@ -19275,7 +20585,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p120-6",
@@ -19296,7 +20608,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p120-7",
@@ -19317,7 +20631,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p120-8",
@@ -19338,7 +20654,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p120-9",
@@ -19359,7 +20677,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p120-10",
@@ -19380,7 +20700,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p121",
@@ -19402,7 +20724,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p121-2",
@@ -19423,7 +20747,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p121-3",
@@ -19444,7 +20770,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p121-4",
@@ -19465,7 +20793,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p121-5",
@@ -19486,7 +20816,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p121-6",
@@ -19507,7 +20839,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p121-7",
@@ -19528,7 +20862,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p122",
@@ -19550,7 +20886,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p122-2",
@@ -19571,7 +20909,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p122-3",
@@ -19592,7 +20932,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p122-4",
@@ -19613,7 +20955,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p123",
@@ -19634,7 +20978,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p123-2",
@@ -19655,7 +21001,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p123-3",
@@ -19676,7 +21024,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p123-4",
@@ -19697,7 +21047,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p123-5",
@@ -19718,7 +21070,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p123-6",
@@ -19739,7 +21093,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p123-7",
@@ -19760,7 +21116,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p123-8",
@@ -19781,7 +21139,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p123-9",
@@ -19802,7 +21162,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p123-10",
@@ -19823,7 +21185,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p124",
@@ -19845,7 +21209,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p124-2",
@@ -19866,7 +21232,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p124-3",
@@ -19887,7 +21255,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p124-4",
@@ -19908,7 +21278,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p124-5",
@@ -19929,7 +21301,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p124-6",
@@ -19950,7 +21324,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p124-7",
@@ -19974,7 +21350,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p125",
@@ -19995,7 +21373,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p125-2",
@@ -20016,7 +21396,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p125-3",
@@ -20037,7 +21419,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p125-4",
@@ -20059,7 +21443,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p125-5",
@@ -20080,7 +21466,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p126",
@@ -20101,7 +21489,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p126-2",
@@ -20122,7 +21512,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p126-3",
@@ -20143,7 +21535,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p126-4",
@@ -20164,7 +21558,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p126-5",
@@ -20185,7 +21581,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p126-6",
@@ -20206,7 +21604,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p126-7",
@@ -20227,7 +21627,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p126-8",
@@ -20248,7 +21650,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p126-9",
@@ -20269,7 +21673,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p126-10",
@@ -20290,7 +21696,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p127",
@@ -20312,7 +21720,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p127-2",
@@ -20333,7 +21743,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p127-3",
@@ -20354,7 +21766,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p127-4",
@@ -20375,7 +21789,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p127-5",
@@ -20396,7 +21812,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p127-6",
@@ -20417,7 +21835,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p127-7",
@@ -20438,7 +21858,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p127-8",
@@ -20459,7 +21881,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p127-9",
@@ -20480,7 +21904,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p128",
@@ -20501,7 +21927,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p128-2",
@@ -20523,7 +21951,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p128-3",
@@ -20544,7 +21974,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p128-4",
@@ -20565,7 +21997,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p128-5",
@@ -20586,7 +22020,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p128-6",
@@ -20607,7 +22043,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p128-7",
@@ -20628,7 +22066,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p128-8",
@@ -20649,7 +22089,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p129",
@@ -20671,7 +22113,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p129-2",
@@ -20692,7 +22136,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p129-3",
@@ -20713,7 +22159,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p129-4",
@@ -20734,7 +22182,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p129-5",
@@ -20755,7 +22205,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p129-6",
@@ -20776,7 +22228,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p129-7",
@@ -20798,7 +22252,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p130",
@@ -20820,7 +22276,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p130-2",
@@ -20841,7 +22299,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p130-3",
@@ -20862,7 +22322,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p131",
@@ -20884,7 +22346,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p131-2",
@@ -20905,7 +22369,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p131-3",
@@ -20926,7 +22392,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p132",
@@ -20948,7 +22416,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p132-2",
@@ -20969,7 +22439,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p132-3",
@@ -20990,7 +22462,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p132-4",
@@ -21012,7 +22486,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p133",
@@ -21034,7 +22510,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p133-2",
@@ -21055,7 +22533,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p134",
@@ -21077,7 +22557,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p134-2",
@@ -21098,7 +22580,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p134-3",
@@ -21119,7 +22603,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p134-4",
@@ -21141,7 +22627,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p134-5",
@@ -21162,7 +22650,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p135",
@@ -21184,7 +22674,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p135-2",
@@ -21206,7 +22698,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p136",
@@ -21227,7 +22721,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p136-2",
@@ -21249,7 +22745,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p136-3",
@@ -21270,7 +22768,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p137",
@@ -21292,7 +22792,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p137-2",
@@ -21313,7 +22815,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p137-3",
@@ -21335,7 +22839,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p138-4",
@@ -21356,7 +22862,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p138",
@@ -21377,7 +22885,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p138-2",
@@ -21399,7 +22909,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p138-3",
@@ -21420,7 +22932,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p138-5",
@@ -21441,7 +22955,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p139-2",
@@ -21463,7 +22979,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p139-3",
@@ -21484,7 +23002,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p139-4",
@@ -21505,7 +23025,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p139-5",
@@ -21526,7 +23048,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p139",
@@ -21547,7 +23071,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p140",
@@ -21568,7 +23094,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p140-5",
@@ -21589,7 +23117,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p140-6",
@@ -21611,7 +23141,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p140-2",
@@ -21632,7 +23164,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p140-3",
@@ -21654,7 +23188,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p140-4",
@@ -21675,7 +23211,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p141",
@@ -21696,7 +23234,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p141-2",
@@ -21718,7 +23258,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p142-5",
@@ -21739,7 +23281,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p142-6",
@@ -21761,7 +23305,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p142",
@@ -21783,7 +23329,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p142-2",
@@ -21804,7 +23352,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p142-3",
@@ -21825,7 +23375,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p142-4",
@@ -21846,7 +23398,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p143-2",
@@ -21868,7 +23422,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p143-3",
@@ -21889,7 +23445,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p143-4",
@@ -21910,7 +23468,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p143-5",
@@ -21931,7 +23491,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p143-6",
@@ -21952,7 +23514,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p143",
@@ -21973,7 +23537,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p144",
@@ -21994,7 +23560,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p144-2",
@@ -22016,7 +23584,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p144-3",
@@ -22037,7 +23607,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p144-4",
@@ -22059,7 +23631,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p145",
@@ -22080,7 +23654,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p146",
@@ -22101,7 +23677,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p146-2",
@@ -22122,7 +23700,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p146-3",
@@ -22143,7 +23723,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p146-4",
@@ -22164,7 +23746,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p146-5",
@@ -22185,7 +23769,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p146-6",
@@ -22206,7 +23792,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   },
   {
    "id": "unlabeled-p151",
@@ -22228,7 +23816,9 @@
    "llm_status": null,
    "quality_issues": [],
    "number_repairs": 0,
-   "merged_into": null
+   "merged_into": null,
+   "page_bboxes": null,
+   "region_text": null
   }
  ],
  "stats": {
