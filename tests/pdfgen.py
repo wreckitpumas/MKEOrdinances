@@ -16,14 +16,16 @@ FONT, BOLD, SIZE, LEADING = "Helvetica", "Helvetica-Bold", 10, 12
 class Doc:
     """A tiny layout helper. y is measured from the top of the page."""
 
-    def __init__(self, path: Path):
+    def __init__(self, path: Path, header: str = "PLACEHOLDER CODE {page}", header_size: float = 9):
         self.c = canvas.Canvas(str(path), pagesize=letter)
         self.page = 1
         self.y = 80
+        self.header = header
+        self.header_size = header_size
 
     def header_footer(self):
-        self.c.setFont(FONT, 9)
-        self.c.drawString(LEFT, PAGE_H - 40, f"PLACEHOLDER CODE {self.page}")
+        self.c.setFont(FONT, self.header_size)
+        self.c.drawString(LEFT, PAGE_H - 40, self.header.format(page=self.page))
         self.c.drawCentredString(PAGE_W / 2, 30, f"- {self.page} -")
 
     def new_page(self):

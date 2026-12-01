@@ -59,12 +59,18 @@ def norm_text(s: str) -> str:
 # 1. Inventory
 
 
-def inventory(pages: list[str], profile: Profile) -> list[dict]:
+# A section number at the start of a line is a citation, not a heading, when
+# the previous line ends with a citing word: "... as specified in s." / "99-9-9. Next".
+CITATION_END = re.compile(r"\b(?:s|ss|sub|subs|subd|par|pars|ch|chs|table|tables|section|sections|and|or|to|of|in|under|see)\.?$", re.I)
+
+
+def inventory(pages: list[str], profile: Profile, cross_refs: list[dict] | None = None) -> list[dict]:
     cfg = profile.section("inventory")
     out = []
     for spec in cfg.get("section_lines") or []:
         rx = re.compile(spec["pattern"])
         kind = spec.get("match", "id")
+        after_rx = re.compile(spec["exclude_after"]) if spec.get("exclude_after") else None
         for pno, text in enumerate(pages, start=1):
             lines = text.splitlines()
             for i, line in enumerate(lines):
@@ -72,6 +78,13 @@ def inventory(pages: list[str], profile: Profile) -> list[dict]:
                 if not m:
                     continue
                 key = norm_id(m.group(1)) if kind == "id" else norm_text(m.group(1))
+                prev = next((l.strip() for l in reversed(lines[:i]) if l.strip()), "")
+                if kind == "id" and CITATION_END.search(prev):
+                    if cross_refs is not None:
+                        cross_refs.append({"key": key, "page": pno, "line": line.strip()[:120], "previous_line": prev[-80:]})
+                    continue
+                if after_rx and after_rx.search(prev):
+                    continue
                 out.append(
                     {
                         "key": key,
@@ -100,7 +113,10 @@ def missing_from_inventory(cands: list[dict], manifest: dict) -> list[dict]:
     seen = set()
     missing = []
     for c in cands:
-        ok = c["key"] in (ids if c["match"] == "id" else texts)
+        if c["match"] == "id":
+            ok = c["key"] in ids
+        else:  # "PART II" matches the heading "PART II – ADMINISTRATION"
+            ok = any(t == c["key"] or t.startswith(c["key"] + " ") for t in texts)
         if ok or (c["key"], c["page"]) in seen:
             continue
         seen.add((c["key"], c["page"]))
@@ -179,30 +195,48 @@ def toc_missing(text: str, manifest: dict, cands: list[dict]) -> list[dict]:
 
 def _tokens(text: str) -> list[str]:
     # Join words broken at a line-end hyphen in the raw text ("accomplish-\nments").
-    text = re.sub(r"(\w)-\n\s*(\w)", r"\1\2", text)
+    # Letters only, so "-505-" and a date on the next line are not joined.
+    text = re.sub(r"([A-Za-z])-\n\s*([a-z])", r"\1\2", text)
     return [t.lower() for t in _TOK.findall(text)]
 
 
-def page_coverage(pages: list[str], doc_text: str, page_map: list[dict], removed_by_page: dict[int, list[str]]) -> list[dict]:
-    by_page: dict[int, list[tuple[int, int]]] = {}
-    for m in page_map:
-        by_page.setdefault(m["page"], []).append((m["start"], m["end"]))
+def page_windows(doc_text: str, page_map: list[dict], tables: list[dict]) -> dict[int, str]:
+    """Output text that can hold each page's words: from the paragraph in
+    progress when the page starts, through the next page, plus every table
+    block (merged tables are written once, at their first page)."""
+    pages = sorted({m["page"] for m in page_map})
+    out: dict[int, list[str]] = {}
+    for p in pages:
+        before = [m for m in page_map if m["page"] < p]
+        start = max((m["start"] for m in before), default=0)
+        upto = [m for m in page_map if m["page"] <= p + 1]
+        end = max((m["end"] for m in upto), default=0)
+        out[p] = [doc_text[start:end]] if end > start else []
+    for t in tables:
+        off = t.get("offset")
+        if off is None or t.get("merged_into"):
+            continue
+        close = doc_text.find("[/TABLE]", off)
+        block = doc_text[off : close if close != -1 else off]
+        for p in t.get("pages") or []:
+            out.setdefault(p, []).append(block)
+    return {p: "\n".join(v) for p, v in out.items()}
+
+
+def page_coverage(pages: list[str], doc_text: str, page_map: list[dict], removed_by_page: dict[int, list[str]], tables: list[dict] | None = None) -> list[dict]:
+    windows = page_windows(doc_text, page_map, tables or [])
     results = []
     for pno, raw in enumerate(pages, start=1):
-        need = Counter(_tokens(raw))
+        seq = _tokens(raw)
+        need = Counter(seq)
         for line in removed_by_page.get(pno, []):
             need -= Counter(_tokens(line))
         total = sum(need.values())
         if total == 0:
             continue
-        window = []
-        for q in (pno - 1, pno, pno + 1):  # paragraphs and tables cross page breaks
-            for s, e in by_page.get(q, []):
-                window.append(doc_text[s:e])
-        have = Counter(_tokens("\n".join(window)))
+        have = Counter(_tokens(windows.get(pno, "")))
         found = 0
         missing: list[str] = []
-        seq = [t for t in _tokens(raw)]
         need_left = need.copy()
         i = 0
         while i < len(seq):
@@ -214,14 +248,26 @@ def page_coverage(pages: list[str], doc_text: str, page_map: list[dict], removed
             if have[t] > 0:
                 have[t] -= 1
                 found += 1
-            elif i + 1 < len(seq) and have[t + seq[i + 1]] > 0:
-                # A number or word split by a stray space in the text layer.
-                have[t + seq[i + 1]] -= 1
-                found += 2
-                if need_left[seq[i + 1]] > 0:
-                    need_left[seq[i + 1]] -= 1
                 i += 1
-            elif any(have[t[:k]] > 0 and have[t[k:]] > 0 for k in range(1, len(t))):
+                continue
+            # A word or number split by stray spaces in the text layer ("provi d ed").
+            joined, used = t, 1
+            for k in range(1, 4):
+                if i + k >= len(seq):
+                    break
+                joined += seq[i + k]
+                if have[joined] > 0:
+                    used = k + 1
+                    break
+            if used > 1:
+                have[joined] -= 1
+                found += used
+                for k in range(1, used):
+                    if need_left[seq[i + k]] > 0:
+                        need_left[seq[i + k]] -= 1
+                i += used
+                continue
+            if any(have[t[:k]] > 0 and have[t[k:]] > 0 for k in range(1, len(t))):
                 found += 1  # hyphenated compound kept as two words in the output
             else:
                 missing.append(t)
@@ -238,14 +284,17 @@ def page_coverage(pages: list[str], doc_text: str, page_map: list[dict], removed
 def audit_removed(removed: list[dict], profile: Profile) -> list[dict]:
     cfg = profile.section("inventory")
     heading_rx = [re.compile(s["pattern"]) for s in cfg.get("section_lines") or []]
+    # Running headers and footers repeat (with page numbers varying); content does not.
+    template = lambda t: re.sub(r"\d+", "#", t)
+    freq = Counter(template(r["text"]) for r in removed)
     out = []
     for r in removed:
         text = r["text"]
         reasons = []
         if any(rx.search(text) for rx in heading_rx):
             reasons.append("contains a section heading")
-        if len(text.split()) > 12 and r["kind"] in ("header", "footer"):
-            reasons.append("long for a running header or footer")
+        if r["kind"] in ("header", "footer") and freq[template(text)] == 1 and len(text.split()) > 10:
+            reasons.append("long line that appears only once, unlike a running header or footer")
         out.append({**r, "suspicious": "; ".join(reasons)})
     return out
 
@@ -273,7 +322,8 @@ def run_checks(pdf: Path, profile: Profile, doc_text: str, manifest: dict, remov
             "skipped": "pdftotext not installed; section inventory, gaps and coverage were not checked",
             "removed": audited,
         }
-    cands = inventory(pages, profile)
+    cross_refs: list[dict] = []
+    cands = inventory(pages, profile, cross_refs)
     toc_ids = {norm_id(s) for _, s in toc_entries(doc_text)}
     removed_by_page: dict[int, list[str]] = {}
     for r in removed:
@@ -281,10 +331,12 @@ def run_checks(pdf: Path, profile: Profile, doc_text: str, manifest: dict, remov
     missing = missing_from_inventory(cands, manifest)
     gaps = numbering_gaps(manifest, cands, toc_ids)
     toc_miss = toc_missing(doc_text, manifest, cands)
-    cov = page_coverage(pages, doc_text, manifest["page_map"], removed_by_page)
+    cov = page_coverage(pages, doc_text, manifest["page_map"], removed_by_page, manifest.get("tables"))
     low = [c for c in cov if c["coverage"] < COVERAGE_THRESHOLD and c["words"] >= 20]
     return {
         "inventory_candidates": len(cands),
+        "cross_references_skipped": len(cross_refs),
+        "cross_references_sample": cross_refs[:20],
         "missing_sections": missing,
         "gaps": gaps,
         "gap_counts": dict(Counter(g["label"] for g in gaps)),

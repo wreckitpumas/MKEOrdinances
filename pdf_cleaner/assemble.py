@@ -152,7 +152,10 @@ def build_paragraphs(lines: list[Line], profile: Profile, vocab: Counter, stats:
     sec_cfg = profile.section("headings").get("section") or {}
     section_rx = re.compile(sec_cfg["first_word"]) if sec_cfg.get("first_word") else None
     hcfg = profile.section("headings")
+    # Heading lines ("CHAPTER 59", "Pay Range 9XX") always stand alone: never
+    # joined to the line before or after, even across a page break.
     standalone = [re.compile(hcfg[k]["line"]) for k in ("chapter", "subchapter") if hcfg.get(k)]
+    standalone += [re.compile(b["line"]) for b in hcfg.get("bold_lines") or []]
     dehyph = bool(profile.get("dehyphenate", True))
     paras: list[Para] = []
     prev: Line | None = None
@@ -232,6 +235,8 @@ def extract_tocs(lines: list[Line], profile: Profile, warnings: list[str]) -> li
                     break
                 t = c.text
                 first = c.words[0]
+                if t.startswith("["):
+                    break  # an editorial note such as "[Pages 97 to 100 are blank]" ends the TOC
                 if (first.bold and sec_rx.match(first.text)) or (first.bold and chap_rx.match(t)):
                     break
                 if entry_rx.match(t) and t.startswith("SUBCHAPTER") and _subchapter_starts_body(lines, j, sec_rx, entry_rx):
@@ -388,7 +393,15 @@ def classify(paras: list[Para], profile: Profile, warnings: list[str], stats: St
     sub_rx = re.compile(hcfg["subchapter"]["line"]) if hcfg.get("subchapter") else None
     chap_bold = bool((hcfg.get("chapter") or {}).get("require_bold", True))
     sub_bold = bool((hcfg.get("subchapter") or {}).get("require_bold", True))
-    bold_lines = [(int(b["level"]), re.compile(b["line"])) for b in hcfg.get("bold_lines") or []]
+    bold_lines = [
+        (
+            int(b["level"]),
+            re.compile(b["line"]),
+            bool(b.get("require_bold", True)),
+            re.compile(b["not_after"]) if b.get("not_after") else None,
+        )
+        for b in hcfg.get("bold_lines") or []
+    ]
     hist = profile.section("history")
     h_start = [re.compile(p) for p in hist.get("start_patterns") or []]
     h_inline = [re.compile(p) for p in hist.get("inline_patterns") or []]
@@ -471,13 +484,13 @@ def classify(paras: list[Para], profile: Profile, warnings: list[str], stats: St
                 continue
             # Bold whole-line headings (positions, salary).
             matched = False
-            if all_bold:
-                for level, rx in bold_lines:
-                    if rx.match(text):
-                        els.append(Element("heading", text, p.page, p.pages, level=level, section=text))
-                        section = text
-                        matched = True
-                        break
+            prev_text = paras[i - 1].text if i > 0 and paras[i - 1].table is None else ""
+            for level, rx, need_bold, not_after in bold_lines:
+                if (all_bold or not need_bold) and rx.match(text) and not (not_after and not_after.search(prev_text)):
+                    els.append(Element("heading", text, p.page, p.pages, level=level, section=text))
+                    section = text
+                    matched = True
+                    break
             if matched:
                 i += 1
                 continue

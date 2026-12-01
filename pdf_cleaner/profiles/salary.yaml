@@ -29,6 +29,8 @@ headings:
       line: '^SECTION \d+[:.].*$'
     - level: 3
       line: '^(?:\S+-)?Pay Range \S+$'
+      # Some pay range headings are set in regular weight (for example "Pay Range 850").
+      require_bold: false
 
 history: {}
 text_tables: []

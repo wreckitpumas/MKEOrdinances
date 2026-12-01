@@ -5,9 +5,16 @@ match_filenames: ['^Master-Charter']
 header:
   zone_top_pt: 62
   max_rows: 2
+  # Running headers are at most 8 words (survey). A longer row in the header zone
+  # is body text (often both columns on one row) and is never removed.
+  max_words: 10
   patterns:
-    - '^\d+[A-Za-z]?(?:-[\w.()]*)+\s+\S.*$'
-    - '^\S.*\s\d+[A-Za-z]?(?:-[\w.()]*)+(?:\s*\((?:HISTORY|History)\))?$'
+    # Lenient (matches every running header in the survey) but never a section
+    # heading: the negative lookahead rejects "99-9. Title" and "99-9.5. Title".
+    - '^(?!\d+[A-Za-z]?(?:-[\w()]+(?:\.\d+)*)+\.\s)\d+[A-Za-z]?(?:-[\w.()]*)+\s+\S.*$'
+    # Text, then the number at the end. Never a body line ending in a citation
+    # ("... in s. 99-9") and never a number followed by a period.
+    - '^(?!.*\bss?\.\s+\d[\w.\-]*$)\S.*\s\d+[A-Za-z]?(?:-[\w.()]*)+(?:\s*\((?:HISTORY|History)\))?(?<!\.)$'
     - '^\S.*\((?:HISTORY|History)\)\s+\d+-*$'
     # "63-Parks and Parkways", "59 - Health Department"
     - '^\d+[A-Za-z]?\s*-\s*[A-Z][^.]*$'
@@ -86,3 +93,5 @@ inventory:
   section_lines:
     - pattern: '^(\d{1,3}[A-Z]?(?:\s?-\s?\d+[A-Za-z]?(?:\.\d+)?[a-z]?)+)\s?\.\s+[A-Z“"(\[]'
       match: id
+    - pattern: '^(CHAPTER \d+[A-Z]?)$'
+      match: text

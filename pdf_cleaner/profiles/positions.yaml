@@ -25,6 +25,13 @@ headings:
     # Bold all-caps lines without digits ("DEPARTMENT OF ADMINISTRATION").
     - level: 2
       line: '^[A-Z][A-Z &''’,./()\-–]+$'
+    # Division and unit names are all-caps lines, some in regular weight
+    # ("CENTRAL ADMINISTRATION DIVISION"). The value after an ordinance metadata
+    # field ("..Sponsor" then "THE CHAIR") is not a heading.
+    - level: 3
+      line: '^[A-Z][A-Z &''’,./()\-–]{6,}$'
+      require_bold: false
+      not_after: '^\.\.'
 
 history: {}
 text_tables: []
@@ -41,3 +48,5 @@ inventory:
   section_lines:
     - pattern: '^([A-Z][A-Z &''’,./()\-–]{6,})$'
       match: text
+      # Values of the ordinance's metadata fields ("..Sponsor" / "THE CHAIR") are not headings.
+      exclude_after: '^\.\.'

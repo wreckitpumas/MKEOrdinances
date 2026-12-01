@@ -373,6 +373,25 @@ def build_rows(chars: list[dict]) -> list[Row]:
     return rows
 
 
+def _looks_like_content(row: "Row", profile: Profile) -> bool:
+    """A header-zone row that is really content and must never be removed:
+    it holds a bold section heading ("99-9. Title"), it is a chapter,
+    subchapter or other heading line, or it is longer than any running header
+    (often because both columns share the row)."""
+    hcfg = profile.section("headings")
+    sec = (hcfg.get("section") or {}).get("first_word")
+    if sec:
+        rx = re.compile(sec)
+        if any(w.bold and rx.match(w.text) for w in row.words):
+            return True
+    line_rxs = [hcfg[k]["line"] for k in ("chapter", "subchapter") if hcfg.get(k)]
+    line_rxs += [b["line"] for b in hcfg.get("bold_lines") or []]
+    if any(re.match(rx, row.text) for rx in line_rxs):
+        return True
+    max_words = profile.section("header").get("max_words")
+    return bool(max_words and len(row.words) > int(max_words))
+
+
 def strip_running_text(rows: list[Row], profile: Profile, result: PageResult) -> list[Row]:
     hdr = profile.section("header")
     ftr = profile.section("footer")
@@ -384,13 +403,16 @@ def strip_running_text(rows: list[Row], profile: Profile, result: PageResult) ->
     max_rows = int(hdr.get("max_rows", 0) or 0)
     if h_pats and zone > 0 and max_rows > 0:
         cands = [i for i, r in enumerate(rows[:max_rows]) if r.top < zone]
-        matched = [i for i in cands if any(p.match(rows[i].text) for p in h_pats)]
+        protected = {i for i in cands if _looks_like_content(rows[i], profile)}
+        for i in protected:
+            result.warnings.append(f"p{result.page}: header-zone row kept because it looks like content: {rows[i].text[:80]!r}")
+        matched = [i for i in cands if i not in protected and any(p.match(rows[i].text) for p in h_pats)]
         if matched:
             remove.update(matched)
             # A two-line running header: an adjacent row in the zone just above
             # or below a matched row belongs to the same header block.
             for i in cands:
-                if i in remove:
+                if i in remove or i in protected:
                     continue
                 for j in matched:
                     gap = abs(rows[i].top - rows[j].top)
