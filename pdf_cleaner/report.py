@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import re
+
 from pathlib import Path
 
 
@@ -27,7 +29,7 @@ def write_report(results: list, out_dir: Path, *, llm_mode: str, model: str, dry
     a("| --- | --- | --- | --- | --- | --- | --- |")
     for r in results:
         m = r.manifest
-        secs = [s for s in m["sections"] if s["level"] == 3] or m["sections"]
+        secs = [s for s in m["sections"] if re.match(r"^\d+[A-Za-z]?-", s["id"])] or m["sections"]  # numbered sections, else all headings
         tables = [t for t in m["tables"] if not t["merged_into"]]
         sec_notes = sum(1 for h in m["history_notes"] if h.get("section") is not None or ("chapter" not in h))
         ch_notes = sum(1 for h in m["history_notes"] if "chapter" in h)
