@@ -73,7 +73,9 @@ history:
   inline_patterns:
     - '\((?:HISTORY|History):'
     # Old-style source citation ending a paragraph: "(File #9722, Oct. 25, 1915.)"
-    - '\((?:File|Ch\. Ord\.) #[\w\-]+,[^()]*\d{4}\.\)\s*$'
+    - '\(\s?(?:File|Ch\. Ord\.) #[\w\-]+,[^()]*\d{4}\.\)\s*$'
+    # "(Ord. 50, July 23, 1906.)" ending a paragraph (s. 73-12)
+    - '\(Ord\. \d+, [^()]*\d{4}\.\)\s*$'
     # Subsection history at the end of a paragraph: "(Sub. 8 rc. File #900632, ... 1990.)"
     - '\(Subs?\. [\w.,&\- ]+ (?:am|rc|cr|rn|ra|rp|rec|ren)\.[^()]*\)\s*$'
     # A statute source note that ends the paragraph, e.g. "... passage. (S. 10, Subch. 1, ...)"
