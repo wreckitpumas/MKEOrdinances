@@ -111,6 +111,7 @@ def merge_tables(lines: list[Line], warnings: list[str], repeated_text: list[tup
             for p in t.pages:
                 if p not in target.pages:
                     target.pages.append(p)
+            target.page_bboxes.extend(t.page_bboxes)
             target.region_text += "\n" + t.region_text
             target.quality_issues = sorted(set(target.quality_issues) | set(t.quality_issues))
             target.number_repairs += t.number_repairs
@@ -280,6 +281,9 @@ def process_pdf(pdf: Path, profile: Profile, structurer: TableStructurer, max_pa
                 "quality_issues": t.quality_issues,
                 "number_repairs": t.number_repairs,
                 "merged_into": t.merged_into,
+                # For review of flagged tables (pdf_cleaner.table_review).
+                "page_bboxes": [[pg, [round(v, 1) for v in bb]] for pg, bb in t.page_bboxes] if t.quality_issues else None,
+                "region_text": t.region_text if t.quality_issues else None,
             }
             for t in tables
         ],

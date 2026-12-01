@@ -1,0 +1,66 @@
+# Starter profile for a municipal code that has no profile yet.
+#
+# It is never chosen automatically (match_filenames is empty): pass
+# --profile generic, or better, copy this file, run the survey on the new PDF,
+# and replace each block with what the survey shows. See README "Writing a
+# profile for a new code". Every rule here is a guess until the survey and the
+# completeness check confirm it.
+name: generic
+match_filenames: []
+
+header:
+  zone_top_pt: 60
+  max_rows: 2
+  max_words: 10
+  # Fill in from the survey's HEADER CANDIDATES. Until then nothing is removed
+  # from the top of the page (safer than removing content).
+  patterns: []
+footer:
+  zone_top_pt: 720
+  last_rows_any_position: 2
+  patterns:
+    - '^(?:Page\s+)?\d+(?:\s+of\s+\d+)?$'
+    - '^-\s*\d+\s*-$'
+
+drop_line_patterns: []
+
+columns:
+  detect: true
+  min_side_chars: 10
+
+headings:
+  # "Sec. 12-34. Title.", "Section 2.04.010 Title.", "§ 5-1. Title." A section
+  # number has at least two parts, so numbered list items ("1.") never match.
+  section:
+    first_word: '^\d+[A-Za-z]?(?:[-.:]\d+[A-Za-z]?)+\.?$'
+    prefix_words: ['Sec.', 'Sec', 'SEC.', 'Section', 'SECTION', '§', '§§']
+    require_bold: true
+  chapter:
+    line: '^(?:CHAPTER|ARTICLE|TITLE|Chapter|Article|Title)\s+[\dIVXLC]+[A-Z]?$'
+    require_bold: true
+
+history:
+  # Common source notes: "(Ord. No. 00-00, § 1, 1-1-2000)", "(Code 1990, § 2-1)".
+  start_patterns:
+    - '^\((?:Ord\.|Ord |Ords\.|Code \d{4}|Prior code|Res\.|HISTORY|History|Source)'
+  inline_patterns:
+    - '\((?:Ord\.|Ord |Ords\.|Code \d{4}|Prior code|Res\.)[^()]*(?:\([^()]*\)[^()]*)*\)\s*$'
+
+text_tables: []
+
+tables:
+  ruled: true
+  edges: visible
+  min_rows: 2
+  min_cols: 2
+
+dehyphenate: true
+collapse_dot_leaders: true
+
+# Independent completeness check: deliberately lenient, separate from `headings`.
+inventory:
+  section_lines:
+    - pattern: '^(?:Sec\.?|SEC\.|Section|SECTION|§)?\s*(\d{1,4}[A-Za-z]?(?:[-.:]\d+[A-Za-z]?)+)\.?\s+[A-Z“"(\[]'
+      match: id
+    - pattern: '^((?:CHAPTER|ARTICLE|TITLE)\s+[\dIVXLC]+[A-Z]?)$'
+      match: text

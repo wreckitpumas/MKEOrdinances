@@ -35,11 +35,14 @@ class Table:
     chapter: str | None = None
     has_title: bool = False
     header_copied: bool = False  # header row copied from the previous page's table
+    page_bboxes: list = field(default_factory=list)  # [(page, bbox)] for every page piece
     column_starts: list[float] | None = None  # legislative history column x positions
 
     def __post_init__(self):
         if not self.pages:
             self.pages = [self.page]
+        if not self.page_bboxes and self.bbox:
+            self.page_bboxes = [(self.page, tuple(self.bbox))]
 
     @property
     def ncols(self) -> int:

@@ -110,14 +110,46 @@ def _ends_sentence(text: str) -> bool:
 DOT_LEADER_END = re.compile(r"\.{4,}\s*[\dA-Za-z-]+$")
 
 
-def starts_new(prev: Line | None, cur: Line, section_rx: re.Pattern | None, standalone: list[re.Pattern] = ()) -> bool:
+class SectionRule:
+    """How a section heading starts, from the profile's headings.section block:
+    the number word (`first_word`), optional words that may come before it
+    (`prefix_words`, for "Sec. 12-34." or "§ 2.04.010"), and whether the number
+    must be bold (`require_bold`, default true)."""
+
+    def __init__(self, cfg: dict):
+        self.rx = re.compile(cfg["first_word"]) if cfg.get("first_word") else None
+        self.prefixes = set(cfg.get("prefix_words") or [])
+        self.need_bold = bool(cfg.get("require_bold", True))
+
+    def number_index(self, words: list[tuple[str, bool]]) -> int | None:
+        """Index of the section number word if the words start a section heading."""
+        if not self.rx or not words:
+            return None
+        t0, b0 = words[0]
+        if (b0 or not self.need_bold) and self.rx.match(t0):
+            return 0
+        if self.prefixes and len(words) > 1 and t0 in self.prefixes:
+            t1, b1 = words[1]
+            if (b1 or not self.need_bold) and self.rx.match(t1):
+                return 1
+        return None
+
+
+def section_rule(profile: Profile) -> SectionRule:
+    return SectionRule(profile.section("headings").get("section") or {})
+
+
+def starts_new(prev: Line | None, cur: Line, section_rx: "SectionRule | re.Pattern | None", standalone: list[re.Pattern] = ()) -> bool:
     if prev is None or cur.table is not None or prev.table is not None:
         return True
     if cur.rotated or prev.rotated:
         return True
     size = cur.size
     first_w = cur.words[0]
-    if first_w.bold and section_rx and section_rx.match(first_w.text):
+    if isinstance(section_rx, SectionRule):
+        if section_rx.number_index([(w.text, w.bold) for w in cur.words[:2]]) is not None:
+            return True
+    elif first_w.bold and section_rx and section_rx.match(first_w.text):
         return True
     # Lines such as "CHAPTER 59" always stand alone, except that a heading line
     # ending in a broken word ("... AND LONGEV-") continues on the next line.
@@ -154,8 +186,7 @@ def starts_new(prev: Line | None, cur: Line, section_rx: re.Pattern | None, stan
 
 
 def build_paragraphs(lines: list[Line], profile: Profile, vocab: Counter, stats: Stats) -> list[Para]:
-    sec_cfg = profile.section("headings").get("section") or {}
-    section_rx = re.compile(sec_cfg["first_word"]) if sec_cfg.get("first_word") else None
+    section_rx = section_rule(profile)
     hcfg = profile.section("headings")
     # Heading lines ("CHAPTER 59", "Pay Range 9XX") always stand alone: never
     # joined to the line before or after, even across a page break.
@@ -394,6 +425,7 @@ def classify(paras: list[Para], profile: Profile, warnings: list[str], stats: St
     hcfg = profile.section("headings")
     sec_cfg = hcfg.get("section") or {}
     sec_rx = re.compile(sec_cfg["first_word"]) if sec_cfg.get("first_word") else None
+    srule = SectionRule(sec_cfg)
     chap_rx = re.compile(hcfg["chapter"]["line"]) if hcfg.get("chapter") else None
     sub_rx = re.compile(hcfg["subchapter"]["line"]) if hcfg.get("subchapter") else None
     chap_bold = bool((hcfg.get("chapter") or {}).get("require_bold", True))
@@ -469,18 +501,28 @@ def classify(paras: list[Para], profile: Profile, warnings: list[str], stats: St
                 break
         else:
             # Section heading: bold "59-11." + bold title, cut before "1." style markers.
-            if sec_rx and words and words[0][1] and sec_rx.match(words[0][0]):
-                n = 1
-                while n < len(words) and words[n][1] and not SUBSECTION_WORD.match(words[n][0]):
+            idx = srule.number_index(words[:2])
+            if idx is not None:
+                # The title is the bold run after the number, ending at its closing
+                # period. Without bold, it ends at the first closing period within
+                # 20 words, else the heading is just the number.
+                n = idx + 1
+                closed = False
+                while n < len(words) and (words[n][1] or not srule.need_bold) and not SUBSECTION_WORD.match(words[n][0]):
                     n += 1
                     if _closes_title(words[n - 1][0]):
+                        closed = True
                         break
+                    if not srule.need_bold and n - idx > 20:
+                        break
+                if not srule.need_bold and not closed:
+                    n = idx + 1
                 title = norm(" ".join(w for w, _ in words[:n]))
                 body = norm(" ".join(w for w, _ in words[n:]))
                 if depth > 0:
-                    warnings.append(f"p{p.page}: history note before s. {words[0][0]} has unbalanced parentheses")
+                    warnings.append(f"p{p.page}: history note before s. {words[idx][0]} has unbalanced parentheses")
                     depth = 0
-                section = words[0][0].rstrip(".")
+                section = words[idx][0].rstrip(".")
                 els.append(Element("heading", title, p.page, p.pages, level=3, section=section))
                 if body:
                     els.extend(_split_history(body, p, section, h_start, h_inline))

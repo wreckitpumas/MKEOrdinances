@@ -384,7 +384,8 @@ def _looks_like_content(row: "Row", profile: Profile) -> bool:
         rx = re.compile(sec)
         # Only the period form ("99-9.") counts here: bold running headers in the
         # Code use the same number without a period ("99-9 Chapter Title").
-        if any(w.bold and w.text.endswith(".") and rx.match(w.text) for w in row.words):
+        need_bold = bool((hcfg.get("section") or {}).get("require_bold", True))
+        if any((w.bold or not need_bold) and w.text.endswith(".") and rx.match(w.text) for w in row.words):
             return True
     line_rxs = [hcfg[k]["line"] for k in ("chapter", "subchapter") if hcfg.get(k)]
     line_rxs += [b["line"] for b in hcfg.get("bold_lines") or []]
