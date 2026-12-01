@@ -106,7 +106,28 @@ def main(argv: list[str] | None = None) -> int:
 
     report = write_report(results, out_dir, llm_mode=mode, model=args.model)
     print(f"wrote {report}", file=sys.stderr)
-    return 0
+    return completeness_verdict(results)
+
+
+def completeness_verdict(results) -> int:
+    """Print a clear warning when any section in a PDF is missing from the output.
+    Exit code 3 means the run finished but the output is incomplete."""
+    problems = []
+    for r in results:
+        c = r.manifest.get("completeness") or {}
+        miss = c.get("missing_sections") or []
+        if miss:
+            problems.append(f"  {r.name}: {len(miss)} missing (for example {', '.join(m['key'] for m in miss[:5])})")
+    if not problems:
+        print("Completeness check: every section found in the PDFs is in the output.", file=sys.stderr)
+        return 0
+    print("\n" + "!" * 70, file=sys.stderr)
+    print("WARNING: sections found in the PDF are MISSING from the cleaned output:", file=sys.stderr)
+    for p in problems:
+        print(p, file=sys.stderr)
+    print("See output/extraction_report.md and each manifest's 'completeness' block.", file=sys.stderr)
+    print("!" * 70, file=sys.stderr)
+    return 3
 
 
 if __name__ == "__main__":

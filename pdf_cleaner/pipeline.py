@@ -11,6 +11,7 @@ from pathlib import Path
 import pdfplumber
 
 from . import checks
+from . import completeness as section_checks
 from .assemble import Stats, build_paragraphs, build_vocab, classify, extract_row_tables, extract_tocs, write_document
 from .layout import Line, PageResult, extract_page
 from .llm import TableStructurer
@@ -27,6 +28,7 @@ class Result:
     doc: object
     manifest: dict
     usage: dict
+    removed: list | None = None
 
 
 def sha256_file(path: Path) -> str:
@@ -62,7 +64,7 @@ def assign_ids(tables: list[Table], used: set[str] | None = None) -> None:
             used.add(cand)
 
 
-def merge_tables(lines: list[Line], warnings: list[str], repeated_text: list[str]) -> list[Line]:
+def merge_tables(lines: list[Line], warnings: list[str], repeated_text: list[tuple[int, str]]) -> list[Line]:
     """Merge tables that continue across pages.
 
     A table continues the previous one when it is the next element in reading
@@ -94,12 +96,12 @@ def merge_tables(lines: list[Line], warnings: list[str], repeated_text: list[str
             # Repeated titles, captions and header rows on continuation pages are
             # dropped like running headers, and recorded for the completeness check.
             if t.has_title and t.title:
-                repeated_text.append(t.title)
-            repeated_text.extend(n for n in t.notes if n in target.notes)
+                repeated_text.append((t.page, t.title))
+            repeated_text.extend((t.page, n) for n in t.notes if n in target.notes)
             target.notes.extend(n for n in t.notes if n not in target.notes)
             if t.header == target.header:
                 if not t.header_copied:
-                    repeated_text.extend(t.header)
+                    repeated_text.extend((t.page, h) for h in t.header)
                 target.rows.extend(t.rows)
             elif not any(t.header):
                 target.rows.extend(t.rows)
@@ -186,7 +188,7 @@ def process_pdf(pdf: Path, profile: Profile, structurer: TableStructurer, max_pa
 
     structurer.process(pdf, tables)
 
-    repeated_text: list[str] = []
+    repeated_text: list[tuple[int, str]] = []
     all_lines = merge_tables(all_lines, warnings, repeated_text)
     all_lines = extract_tocs(all_lines, profile, warnings)
     all_lines = extract_row_tables(all_lines, profile, warnings)
@@ -205,7 +207,14 @@ def process_pdf(pdf: Path, profile: Profile, structurer: TableStructurer, max_pa
     document = write_document(els, tables, warnings, stats)
 
     char_text = {pr.page: pr.char_text for pr in page_results}
-    removed = [t for pr in page_results for t in pr.removed_header + pr.removed_footer + pr.dropped_lines] + repeated_text
+    removed_records = (
+        [{"page": pr.page, "kind": "header", "text": t} for pr in page_results for t in pr.removed_header]
+        + [{"page": pr.page, "kind": "footer", "text": t} for pr in page_results for t in pr.removed_footer]
+        + [{"page": pr.page, "kind": "placeholder", "text": t} for pr in page_results for t in pr.dropped_lines]
+        + [{"page": pg, "kind": "repeated table text", "text": t} for pg, t in repeated_text if t]
+    )
+    removed_records.sort(key=lambda r: r["page"])
+    removed = [r["text"] for r in removed_records]
     completeness = checks.completeness(char_text, removed, document.text)
     if completeness["lost_chars"]:
         warnings.append(
@@ -292,7 +301,12 @@ def process_pdf(pdf: Path, profile: Profile, structurer: TableStructurer, max_pa
         },
         "warnings": warnings,
     }
-    return Result(pdf, output_name(pdf), profile.name, len(page_results), document, manifest, structurer.usage.to_dict())
+    comp = section_checks.run_checks(pdf, profile, document.text, manifest, removed_records, {pr.page for pr in page_results})
+    removed_audit = comp.pop("removed")
+    manifest["completeness"] = comp
+    if comp.get("missing_sections"):
+        warnings.append(f"completeness: {len(comp['missing_sections'])} section(s) found in the PDF are missing from the output")
+    return Result(pdf, output_name(pdf), profile.name, len(page_results), document, manifest, structurer.usage.to_dict(), removed_audit)
 
 
 def _template(text: str) -> str:
@@ -307,4 +321,6 @@ def write_outputs(res: Result, out_dir: Path) -> tuple[Path, Path]:
     man = out_dir / f"{res.name}_manifest.json"
     txt.write_text(res.doc.text, encoding="utf-8")
     man.write_text(json.dumps(res.manifest, indent=1, ensure_ascii=False), encoding="utf-8")
+    if res.removed is not None:
+        section_checks.write_removed_lines(out_dir / f"{res.name}_removed_lines.txt", res.removed)
     return txt, man

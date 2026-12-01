@@ -34,3 +34,10 @@ tables:
 dehyphenate: true
 # Dot leaders such as "Program Assistant III ......... 1" are shortened to " .... ".
 collapse_dot_leaders: true
+
+# Independent completeness check (pdf_cleaner/completeness.py): every all-caps
+# line without digits, bold or not, is a heading candidate.
+inventory:
+  section_lines:
+    - pattern: '^([A-Z][A-Z &''’,./()\-–]{6,})$'
+      match: text

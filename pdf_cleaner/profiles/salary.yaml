@@ -49,3 +49,13 @@ tables:
 dehyphenate: true
 # Dot leaders (TOC and index pages) are shortened to " .... ".
 collapse_dot_leaders: true
+
+# Independent completeness check (pdf_cleaner/completeness.py).
+inventory:
+  section_lines:
+    - pattern: '^((?:\S+-)?Pay Range \S+)$'
+      match: text
+    - pattern: '^(PART [IVX]+\b.*)$'
+      match: text
+    - pattern: '^(SECTION \d+[:.].*)$'
+      match: text

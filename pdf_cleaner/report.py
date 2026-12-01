@@ -37,6 +37,43 @@ def write_report(results: list, out_dir: Path, *, llm_mode: str, model: str, dry
     a("Lost chars: alphanumeric characters in the PDF text layer (after removing running headers, footers and blank-page notes) that do not appear in the output. 0 means nothing was dropped.")
     a("")
 
+    a("## Section completeness (independent check)")
+    a("")
+    a("Checked with pdftotext and lenient patterns, not the cleaner's own heading detection (pdf_cleaner/completeness.py).")
+    a("")
+    a("| Source | Raw section candidates | Missing from output | Numbering gaps: missing / TOC only / not in PDF | TOC entries missing | Pages below 98% word coverage | Removed lines (suspicious) |")
+    a("| --- | --- | --- | --- | --- | --- | --- |")
+    for r in results:
+        c = r.manifest.get("completeness") or {}
+        if c.get("skipped"):
+            a(f"| {r.name} | skipped: {c['skipped']} | | | | | |")
+            continue
+        g = c.get("gap_counts", {})
+        toc_miss = sum(1 for t in c.get("toc_missing", []) if t["label"] == "missing from output")
+        removed_n = sum(c.get("removed_counts", {}).values())
+        a(
+            f"| {r.name} | {c.get('inventory_candidates', 0)} | {len(c.get('missing_sections', []))} | "
+            f"{g.get('missing from output', 0)} / {g.get('listed in a table of contents, no section heading in the PDF text', 0)} / {g.get('not in PDF', 0)} | "
+            f"{toc_miss} | {len(c.get('low_coverage_pages', []))} | {removed_n} ({c.get('suspicious_removals', 0)}) |"
+        )
+    a("")
+    for r in results:
+        c = r.manifest.get("completeness") or {}
+        miss = c.get("missing_sections") or []
+        if miss:
+            a(f"- **{r.name}: sections in the PDF but missing from the output ({len(miss)})**")
+            for m in miss[:60]:
+                a(f"  - `{m['key']}` p{m['page']}: {m['line'][:100]}")
+            if len(miss) > 60:
+                a(f"  - ... {len(miss) - 60} more in the manifest (`completeness.missing_sections`)")
+        low = c.get("low_coverage_pages") or []
+        if low:
+            shown = ", ".join(f"p{x['page']} ({x['coverage']:.0%})" for x in sorted(low, key=lambda x: x["coverage"])[:12])
+            a(f"- **{r.name}: pages below 98% word coverage ({len(low)})**: {shown}{' ...' if len(low) > 12 else ''}")
+        if c.get("suspicious_removals"):
+            a(f"- **{r.name}: {c['suspicious_removals']} removed line(s) look like content**; see `{r.name}_removed_lines.txt` (lines marked SUSPICIOUS).")
+    a("")
+
     a("## History notes")
     a("")
     for r in results:

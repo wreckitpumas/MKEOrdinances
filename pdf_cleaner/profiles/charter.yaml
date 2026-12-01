@@ -79,3 +79,10 @@ tables:
 dehyphenate: true
 # Dot leaders (TOC and index pages) are shortened to " .... ".
 collapse_dot_leaders: true
+
+# Independent completeness check (pdf_cleaner/completeness.py). Deliberately
+# lenient and separate from `headings`.
+inventory:
+  section_lines:
+    - pattern: '^(\d{1,3}[A-Z]?(?:\s?-\s?\d+[A-Za-z]?(?:\.\d+)?[a-z]?)+)\s?\.\s+[A-Z“"(\[]'
+      match: id
