@@ -34,7 +34,7 @@ _LOCK = threading.Lock()  # one PDF at a time keeps memory use predictable
 
 def summarize(res) -> dict:
     m = res.manifest
-    secs = [s for s in m["sections"] if re.match(r"^\d+[A-Za-z]?-", s["id"])] or m["sections"]  # numbered sections, else all headings
+    secs = [s for s in m["sections"] if re.fullmatch(r"\d+[A-Za-z]?(?:-\d+[A-Za-z]?(?:\.\d+)?[a-z]?)+", s["id"])] or m["sections"]  # numbered sections, else all headings
     tables = [t for t in m["tables"] if not t["merged_into"]]
     return {
         "pages": m["pages"],
