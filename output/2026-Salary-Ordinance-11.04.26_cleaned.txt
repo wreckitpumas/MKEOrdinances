@@ -3667,7 +3667,9 @@ Wage Rate:
 
 (1) Appointment may be at any rate in the pay range with the approval of the ERS Director and the Annuity and Pension Board.
 (2) Eligible for annual performance-based increases upon approval of the ERS Director and the Annuity and Pension Board.
-Pay Range 2SX Official Rate Biweekly
+
+### Pay Range 2SX
+Official Rate Biweekly
 ASSISTANT CITY ATTORNEY IV (3)
 CAPITAL FINANCE MANAGER (4)
 ERS DATABASE ADMINISTRATOR
@@ -3783,7 +3785,9 @@ Wage Rate:
 | Annual | 39,398.84 | 49,613.98 |
 [/TABLE]
 
-Pay Range 3FN Official Rate Biweekly
+
+### Pay Range 3FN
+Official Rate Biweekly
 DOCUMENT TECHNICIAN I
 RECORDS TECHNICIAN I
 Wage Rate:
@@ -4276,7 +4280,8 @@ FIREFIGHTER (1) (2) (3)
 FIRE PARAMEDIC (1) (2) (3)
 Effective Pay Period 1, 2025 (December 22, 2024)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
-Pay Range 850
+
+### Pay Range 850
 
 [TABLE unlabeled-p61-5: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4286,7 +4291,8 @@ Pay Range 850
 | Annual | 56,559.10 | 58,825.48 | 65,192.65 | 71,577.54 | 78,617.35 | 86,381.94 | 94,130.89 |
 [/TABLE]
 
-Pay Range 850P*
+
+### Pay Range 850P*
 
 [TABLE unlabeled-p62: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4299,7 +4305,8 @@ Pay Range 850P*
 *For those employees holding a current EMT-II certification, and who are available for assignment to paramedic duties
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do
 not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
-Pay Range 850
+
+### Pay Range 850
 
 [TABLE unlabeled-p62-2: (untitled)]
 |  |  |  |  |  |  |  |  |  |
@@ -4309,7 +4316,8 @@ Pay Range 850
 | Annual | 40,751.73 | 54,335.72 | 56,513.73 | 62,630.87 | 68,764.69 | 75,528.93 | 82,987.70 | 90,431.36 |
 [/TABLE]
 
-Pay Range 850P*
+
+### Pay Range 850P*
 
 [TABLE unlabeled-p62-3: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4325,7 +4333,8 @@ Pay Range 850P*
 (3) An employee shall advance from step 1 to step 2 and also from step 2 to step 3 after completing eight months of active service in step 1 and step 2 respectively. All additional pay steps shall be attained upon completing one year of active service.
 Effective Pay Period 1, 2026 (December 21, 2025)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
-Pay Range 850
+
+### Pay Range 850
 
 [TABLE unlabeled-p63: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4335,7 +4344,8 @@ Pay Range 850
 | Annual | 57,124.58 | 59,413.66 | 65,844.69 | 72,293.20 | 79,403.40 | 87,245.69 | 95,072.33 |
 [/TABLE]
 
-Pay Range 850P*
+
+### Pay Range 850P*
 
 [TABLE unlabeled-p63-2: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4348,7 +4358,8 @@ Pay Range 850P*
 *For those employees holding a current EMT-II certification, and who are available for assignment to paramedic duties
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do
 not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
-Pay Range 850
+
+### Pay Range 850
 
 [TABLE unlabeled-p63-3: (untitled)]
 |  |  |  |  |  |  |  |  |  |
@@ -4358,7 +4369,8 @@ Pay Range 850
 | Annual | 41,159.22 | 54,879.05 | 57,078.96 | 63,257.11 | 69,452.46 | 76,284.22 | 83,817.56 | 91,335.77 |
 [/TABLE]
 
-Pay Range 850P*
+
+### Pay Range 850P*
 
 [TABLE unlabeled-p63-4: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4374,7 +4386,8 @@ Pay Range 850P*
 (3) An employee shall advance from step 1 to step 2 and also from step 2 to step 3 after completing eight months of active service in step 1 and step 2 respectively. All additional pay steps shall be attained upon completing one year of active service.
 Effective Pay Period 14, 2026 (June 21, 2026)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
-Pay Range 850
+
+### Pay Range 850
 
 [TABLE unlabeled-p64: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4384,7 +4397,8 @@ Pay Range 850
 | Annual | 57,695.81 | 60,007.82 | 66,503.26 | 73,016.16 | 80,197.54 | 88,118.04 | 96,023.16 |
 [/TABLE]
 
-Pay Range 850P*
+
+### Pay Range 850P*
 
 [TABLE unlabeled-p64-2: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4397,7 +4411,8 @@ Pay Range 850P*
 *For those employees holding a current EMT-II certification, and who are available for assignment to paramedic duties
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do
 not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
-Pay Range 850
+
+### Pay Range 850
 
 [TABLE unlabeled-p64-3: (untitled)]
 |  |  |  |  |  |  |  |  |  |
@@ -4407,7 +4422,8 @@ Pay Range 850
 | Annual | 41,570.89 | 55,427.86 | 57,649.66 | 63,889.60 | 70,147.00 | 77,047.07 | 84,655.75 | 92,249.06 |
 [/TABLE]
 
-Pay Range 850P*
+
+### Pay Range 850P*
 
 [TABLE unlabeled-p64-4: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4506,7 +4522,7 @@ For those employees hired on or after October 3, 2011or for those employees who 
 | Annual | 74,835.95 | 81,696.91 | 90,573.44 | 93,980.46 | 99,221.86 |
 [/TABLE]
 
-(7) Receives $20.00 additional biweekly while assigned to motorcycle duty in accordance with MO-TORCYCLE PAY provision of the labor contract.
+(7) Receives $20.00 additional biweekly while assigned to motorcycle duty in accordance with MOTORCYCLE PAY provision of the labor contract.
 (8) While in the Academy, an employee will be paid 75% of step 1. Upon graduation from the Fire and Police Academy, an employee will move to step 1.
 
 ### 4CN-Pay Range 804
@@ -4601,7 +4617,8 @@ HEAVY EQUIPMENT OPERATOR (1) (2)
 MILWAUKEE OVERDOSE RESPONSE INITIATIVE PRACTITIONER (1)
 Effective Pay Period 1, 2025 (December 22, 2024)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
-Pay Range 853
+
+### Pay Range 853
 
 [TABLE unlabeled-p68: (untitled)]
 |  |  |  |  |  |  |
@@ -4611,7 +4628,8 @@ Pay Range 853
 | Annual | 70,818.08 | 72,340.91 | 88,903.31 | 92,365.07 | 99,570.69 |
 [/TABLE]
 
-Pay Range 853P*
+
+### Pay Range 853P*
 
 [TABLE unlabeled-p68-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4623,7 +4641,8 @@ Pay Range 853P*
 
 *For those employees holding a current EMT-11 certification, and who are available for assignment to paramedic duties
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
-Pay Range 853
+
+### Pay Range 853
 
 [TABLE unlabeled-p68-3: (untitled)]
 |  |  |  |  |  |  |
@@ -4633,7 +4652,8 @@ Pay Range 853
 | Annual | 68,034.69 | 69,497.56 | 85,410.52 | 88,735.41 | 95,657.63 |
 [/TABLE]
 
-Pay Range 853P*
+
+### Pay Range 853P*
 
 [TABLE unlabeled-p68-4: (untitled)]
 |  |  |  |  |  |  |
@@ -4649,7 +4669,8 @@ funding for the Emergency Medical Services intergovernmental agreement between t
 (2) Employees who are promoted from the firefighter classification to the Heavy Equipment Operator classification shall be appointed at the top pay step.
 Effective Pay Period 1, 2026 (December 21, 2025)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
-Pay Range 853
+
+### Pay Range 853
 
 [TABLE unlabeled-p69: (untitled)]
 |  |  |  |  |  |  |
@@ -4659,7 +4680,8 @@ Pay Range 853
 | Annual | 71,526.18 | 73,064.39 | 89,792.34 | 93,288.78 | 100,566.36 |
 [/TABLE]
 
-Pay Range 853P*
+
+### Pay Range 853P*
 
 [TABLE unlabeled-p69-3: (untitled)]
 |  |  |  |  |  |  |
@@ -4671,7 +4693,8 @@ Pay Range 853P*
 
 *For those employees holding a current EMT-11 certification, and who are available for assignment to paramedic duties
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
-Pay Range 853
+
+### Pay Range 853
 
 [TABLE unlabeled-p69-4: (untitled)]
 |  |  |  |  |  |  |
@@ -4681,7 +4704,8 @@ Pay Range 853
 | Annual | 68,715.16 | 70,192.63 | 86,264.62 | 89,622.88 | 96,614.19 |
 [/TABLE]
 
-Pay Range 853P*
+
+### Pay Range 853P*
 
 [TABLE unlabeled-p69-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4695,7 +4719,8 @@ Pay Range 853P*
 (2) Employees who are promoted from the firefighter classification to the Heavy Equipment Operator classification shall be appointed at the top pay step.
 Effective Pay Period 14, 2026 (June 21, 2026)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
-Pay Range 853
+
+### Pay Range 853
 
 [TABLE unlabeled-p70-3: (untitled)]
 |  |  |  |  |  |  |
@@ -4705,7 +4730,8 @@ Pay Range 853
 | Annual | 72,241.32 | 73,794.92 | 90,690.24 | 94,221.62 | 101,571.94 |
 [/TABLE]
 
-Pay Range 853P*
+
+### Pay Range 853P*
 
 [TABLE unlabeled-p70-4: (untitled)]
 |  |  |  |  |  |  |
@@ -4717,7 +4743,8 @@ Pay Range 853P*
 
 *For those employees holding a current EMT-11 certification, and who are available for assignment to paramedic duties
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
-Pay Range 853
+
+### Pay Range 853
 
 [TABLE unlabeled-p70: (untitled)]
 |  |  |  |  |  |  |
@@ -4727,7 +4754,8 @@ Pay Range 853
 | Annual | 69,402.40 | 70,894.47 | 87,127.32 | 90,519.22 | 97,580.40 |
 [/TABLE]
 
-Pay Range 853P*
+
+### Pay Range 853P*
 
 [TABLE unlabeled-p70-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4748,7 +4776,8 @@ MOBILE INTEGRATED HEALTHCARE PROGRAM OPERATIONS COORDINATOR (2) (3) MOBILE INTEG
 VEHICLE OPERATIONS INSTRUCTOR (2)
 Effective Pay Period 1, 2025 (December 22, 2024)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
-Pay Range 856
+
+### Pay Range 856
 
 [TABLE unlabeled-p71: (untitled)]
 |  |  |  |  |  |  |
@@ -4758,7 +4787,8 @@ Pay Range 856
 | Annual | 90,761.94 | 94,243.78 | 97,863.80 | 101,626.43 | 105,543.92 |
 [/TABLE]
 
-Pay Range 856P*
+
+### Pay Range 856P*
 
 [TABLE unlabeled-p71-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4769,7 +4799,8 @@ Pay Range 856P*
 [/TABLE]
 
 *For those employees holding a current EMT-11 certification, and who are available for assignment to paramedic duties For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
-Pay Range 856
+
+### Pay Range 856
 
 [TABLE unlabeled-p72: (untitled)]
 |  |  |  |  |  |  |
@@ -4779,7 +4810,8 @@ Pay Range 856
 | Annual | 87,195.11 | 90,539.81 | 94,016.70 | 97,633.07 | 101,395.95 |
 [/TABLE]
 
-Pay Range 856P*
+
+### Pay Range 856P*
 
 [TABLE unlabeled-p72-3: (untitled)]
 |  |  |  |  |  |  |
@@ -4795,7 +4827,8 @@ Pay Range 856P*
 (3) Effective March 1, 1990, all Emergency Medical Technician-II's in this classification who are assigned by the Fire Chief to perform paramedic services shall receive a 5% annual lump sum pensionable premium payment. This premium shall be calculated as 5% of the employee's applicable annual base salary. This premium shall cease in the event that Milwaukee County eliminates its funding for the Emergency Medical Services intergovernmental agreement between the City of Milwaukee and Milwaukee County.
 Effective Pay Period 1, 2026 (December 21, 2025)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
-Pay Range 856
+
+### Pay Range 856
 
 [TABLE unlabeled-p72-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4805,7 +4838,8 @@ Pay Range 856
 | Annual | 91,669.49 | 95,186.26 | 98,842.52 | 102,642.69 | 106,599.29 |
 [/TABLE]
 
-Pay Range 856P*
+
+### Pay Range 856P*
 
 [TABLE unlabeled-p73: (untitled)]
 |  |  |  |  |  |  |
@@ -4817,7 +4851,8 @@ Pay Range 856P*
 
 *For those employees holding a current EMT-11 certification, and who are available for assignment to paramedic duties
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
-Pay Range 856
+
+### Pay Range 856
 
 [TABLE unlabeled-p73-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4827,7 +4862,8 @@ Pay Range 856
 | Annual | 88,066.94 | 91,445.27 | 94,956.83 | 98,609.44 | 102,409.87 |
 [/TABLE]
 
-Pay Range 856P*
+
+### Pay Range 856P*
 
 [TABLE unlabeled-p73-3: (untitled)]
 |  |  |  |  |  |  |
@@ -4843,7 +4879,8 @@ Pay Range 856P*
 (3) Effective March 1, 1990, all Emergency Medical Technician-II's in this classification who are assigned by the Fire Chief to perform paramedic services shall receive a 5% annual lump sum pensionable premium payment. This premium shall be calculated as 5% of the employee's applicable annual base salary. This premium shall cease in the event that Milwaukee County eliminates its funding for the Emergency Medical Services intergovernmental agreement between the City of Milwaukee and Milwaukee County.
 Effective Pay Period 14, 2026 (June 21, 2026)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
-Pay Range 856
+
+### Pay Range 856
 
 [TABLE unlabeled-p74: (untitled)]
 |  |  |  |  |  |  |
@@ -4853,7 +4890,8 @@ Pay Range 856
 | Annual | 92,586.16 | 96,138.13 | 99,830.89 | 103,669.12 | 107,665.35 |
 [/TABLE]
 
-Pay Range 856P*
+
+### Pay Range 856P*
 
 [TABLE unlabeled-p74-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4865,7 +4903,8 @@ Pay Range 856P*
 
 *For those employees holding a current EMT-11 certification, and who are available for assignment to paramedic duties
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
-Pay Range 856
+
+### Pay Range 856
 
 [TABLE unlabeled-p74-3: (untitled)]
 |  |  |  |  |  |  |
@@ -4875,7 +4914,8 @@ Pay Range 856
 | Annual | 88,947.63 | 92,359.60 | 95,906.36 | 99,595.46 | 103,433.96 |
 [/TABLE]
 
-Pay Range 856P*
+
+### Pay Range 856P*
 
 [TABLE unlabeled-p74-4: (untitled)]
 |  |  |  |  |  |  |
@@ -5504,7 +5544,8 @@ SURVIVE ALIVE HOUSE DIRECTOR (2) (3)
 VEHICLE OPERATIONS TRAINING COORDINATOR (1) (3)
 Effective Pay Period 1, 2025 (December 22, 2024)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
-Pay Range 857
+
+### Pay Range 857
 
 [TABLE unlabeled-p84-2: (untitled)]
 |  |  |  |  |  |  |  |
@@ -5515,7 +5556,8 @@ Pay Range 857
 [/TABLE]
 
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
-Pay Range 857
+
+### Pay Range 857
 
 [TABLE unlabeled-p85-2: (untitled)]
 |  |  |  |  |  |  |  |
@@ -5531,7 +5573,8 @@ Pay Range 857
 (4) Effective Pay Period 01, 2023 (December 25, 2022) the employee to be appointed at the fourth step of Pay Range 4JN.
 Effective Pay Period 1, 2026 (December 21, 2025)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
-Pay Range 857
+
+### Pay Range 857
 
 [TABLE unlabeled-p85-3: (untitled)]
 |  |  |  |  |  |  |  |
@@ -5542,7 +5585,8 @@ Pay Range 857
 [/TABLE]
 
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
-Pay Range 857
+
+### Pay Range 857
 
 [TABLE unlabeled-p85: (untitled)]
 |  |  |  |  |  |  |  |
@@ -5558,7 +5602,8 @@ Pay Range 857
 (4) Effective Pay Period 01, 2023 (December 25, 2022) the employee to be appointed at the fourth step of Pay Range 4JN.
 Effective Pay Period 14, 2026 (June 21, 2026)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
-Pay Range 857
+
+### Pay Range 857
 
 [TABLE unlabeled-p86: (untitled)]
 |  |  |  |  |  |  |  |
@@ -5569,7 +5614,8 @@ Pay Range 857
 [/TABLE]
 
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
-Pay Range 857
+
+### Pay Range 857
 
 [TABLE unlabeled-p86-2: (untitled)]
 |  |  |  |  |  |  |  |
@@ -6818,7 +6864,9 @@ Wage Rate:
 [/TABLE]
 
 (9) Incumbents in training for a higher Emergency Communications Officer title to receive a 3% incentive.
-Pay Range 5JN Official Rate Biweekly
+
+### Pay Range 5JN
+Official Rate Biweekly
 ADMINISTRATIVE ASSISTANT IV (2)
 ASSESSMENT SERVICES SPECIALIST (2)
 BENEFITS SERVICES SPECIALIST (2)
@@ -7013,7 +7061,9 @@ Wage Rate:
 
 (2) Incumbents assigned to provide intermittent on-the-job peer training to be paid an additional 5%.
 
-## SECTION 6: ADMINISTRATIVE SUPPORT Pay Range 6AN
+## SECTION 6: ADMINISTRATIVE SUPPORT
+
+### Pay Range 6AN
 Official Rate Biweekly
 FIRE CADET (1)
 POLICE AIDE (1)
@@ -7212,7 +7262,9 @@ Wage Rate:
 | Annual | 48,426.04 |
 [/TABLE]
 
-Pay Range 6KN Official Rate Biweekly
+
+### Pay Range 6KN
+Official Rate Biweekly
 ACCOUNTING ASSISTANT II (1)
 ADMINISTRATIVE ASSISTANT II (3)
 ASSESSMENT SERVICES ASSISTANT 3 (3)
@@ -7866,7 +7918,9 @@ Wage Rate:
 [/TABLE]
 
 (14) Positions within the Fire Department receive an additional 5% when performing special assignments.
-Pay Range 7HN Official Rate Biweekly
+
+### Pay Range 7HN
+Official Rate Biweekly
 CARPENTER 3 (2) (7)
 CEMENT FINISHER HELPER 3 (2) (7)
 EMERGENCY VEHICLE MECHANIC 4 (3) (9) ENVIRONMENTAL RISK OFFICER 3 (6)
@@ -8521,7 +8575,9 @@ Wage Rate:
 | Annual | 107,631.42 |
 [/TABLE]
 
-Pay Range 7NN Official Rate Biweekly
+
+### Pay Range 7NN
+Official Rate Biweekly
 ELECTRICAL INSPECTOR 6 (3)
 ELEVATOR INSPECTOR 5 (1)
 MECHANICAL PLAN EXAMINER 4 (2)
@@ -9557,7 +9613,7 @@ A listing of appointments made pursuant to this provision shall be maintained by
 C. Recruitment of Technicians (Section 3), Skilled Crafts (Section 7), and Paraprofessionals (5): In the event it becomes necessary to recruit at a rate above the minimum for positions classified as Technicians, Skilled Craft, or Paraprofessionals (Pay Ranges 5EN-5MN), recruitment may be authorized at any rate in the pay range based on credentials and relevant experience with the approval of the Department of Employee Relations.
 D. Part-time Service: Service of a part-time nature shall carry pro rata compensation. Such part-time service shall be treated as proportionately fractional for determining the number of incumbents allowed in any position. Where employment in any position is on a part-time basis the calculation of the pro rata compensation shall be made by the Comptroller.
 
-## SECTION 4: SALARY ADJUSTMENTS, SALARY ANNIVERSARY DATES, AND LONGEV-ITY INCENTIVE PAY
+## SECTION 4: SALARY ADJUSTMENTS, SALARY ANNIVERSARY DATES, AND LONGEVITY INCENTIVE PAY
 A. Salary Adjustments: General City employees shall receive a salary adjustment of 3% of the employee’s biweekly rate of pay effective on and after Pay Period 1, 2026.
 B. Salary Anniversary: The Department of Employee Relations shall be authorized to create and administer guidelines establishing and maintaining salary anniversary dates as necessary. An employee’s original salary anniversary date is established upon completion of 26 pay periods of service after appointment. In general, a new salary anniversary date is established upon promotion, demotion, or as determined by guidelines established by the Department of Employee Relations.
 C. Effective Pay Period 5, 2023, after 5 years of service, a 1% longevity incentive bonus will be added to an employee’s record. Longevity increases will happen once per year as allowed per the Budget Office, annually in Pay Period 5 of each year. Employees will only be eligible under this program for one longevity increase in their career.
@@ -9636,7 +9692,7 @@ L. Special OT Provisions MFD – Technical Communications Divisions: Eligible ci
 M. Certification Pay: Employees who are otherwise eligible for a salary adjustment after attaining and maintaining a certification or license shall be eligible to receive such adjustment as determined by the Department of Employee Relations. The effective date of such adjustment shall be the pay period after the certification or license is achieved.
 N. General Ice Control and Snow Plow Operation: In the Department of Public Works, employees holding positions designated as non-exempt under FLSA shall be paid an additional 1% biweekly when assigned to drive during a general ice control and snow plow operation (GIC).
 
-## SECTION 10: RATES OF PAY FOR POLICE LIAISON AND FIRE CONTRACT ADMINIS-TRATOR
+## SECTION 10: RATES OF PAY FOR POLICE LIAISON AND FIRE CONTRACT ADMINISTRATOR
 A. Police Liaison Officer: The salary rate of the position of Police Liaison Officer shall be equivalent to the pay step in the pay range the employee would normally occupy had he or she remained a member of the Milwaukee Police Department. In addition, effective Pay Period 1, 2004, an employee occupying the position of Police Liaison Officer shall receive $150 biweekly as compensation in lieu of overtime and certain other payments and allowances received by a member of the Milwaukee Police Department. Effective for employees retiring on normal service retirement between January 1, 2007 and December 31, 2009 such $150 biweekly payment shall be included in the final average salary for purposes of computing an employee's retirement allowance. The amount an employee is entitled to include in the final average salary shall be the total amount of the $150 biweekly payments the employee received in any twelve (12) month period.
 B. Fire Contract Administrator: Effective PP1, 2023, the salary rate of the Association Fire Contract Administrator, who is below the rank of Captain, shall be equivalent to the fourth (4) step in pay range 4JN the employee shall maintain that step and not be eligible for any annual increments, but shall be eligible for any across-the-board increases negotiated through contract negotiations with the City. For an employee who is at the rank of Captain shall be equivalent to the step in the pay range the employee would normally occupy had he/she remained a member of the Milwaukee Fire Department. The employee shall under no circumstances be eligible for any salary payments for any work performed outside his/her regularly scheduled work shift, on a holiday, on an off day, or on a vacation day.
 

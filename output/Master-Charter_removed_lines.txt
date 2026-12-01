@@ -1,0 +1,701 @@
+# Lines removed by pdf_cleaner (page, kind, flag, text). SUSPICIOUS lines may be content.
+
+p3	footer	ok	-i- 5/13/2025
+p4	footer	ok	5/13/2025 -ii-
+p5	footer	ok	-iii- 5/13/2025
+p6	footer	ok	5/13/2025 -iv-
+p7	footer	ok	-v-
+p8	footer	ok	-vi-
+p9	header	ok	City Boundaries And Property 1-01
+p9	footer	ok	-1- 12/17/96
+p10	header	ok	1-05 City Boundaries And Property
+p10	footer	ok	12/17/96 -2-
+p11	header	ok	City Officers 2-01
+p11	footer	ok	-3- 3/5/96
+p12	header	ok	2-City Officers
+p12	footer	ok	3/5/96 -4-
+p12	placeholder	ok	[This page blank]
+p13	header	ok	Duties and Authority of City Officers 3-01
+p13	footer	ok	-5- 6/3/2014
+p14	header	ok	3-03 Duties and Authority of City Officers
+p14	footer	ok	6/3/2014 -6-
+p15	header	ok	Duties and Authority of City Officers 3-04
+p15	footer	ok	-7- 6/3/2014
+p16	header	ok	3-15 Duties and Authority of City Officers
+p16	footer	ok	6/3/2014 -8-
+p17	header	ok	Duties and Authority of City Officers 3-17
+p17	footer	ok	-9- 4/9/2013
+p18	header	ok	3-19 Duties and Authority of City Officers
+p18	footer	ok	4/9/2013 -10-
+p19	header	ok	Duties and Authority of City Officers 3-21
+p19	footer	ok	-11- 5/22/2012
+p20	header	ok	3-25 Duties and Authority of City Officers
+p20	footer	ok	5/22/2012 -12-
+p21	header	ok	Duties and Authority of City Officers 3-28
+p21	footer	ok	-13- 9/24/2013
+p22	header	ok	3-30 Duties and Authority of City Officers
+p22	footer	ok	9/24/2013 -14-
+p23	header	ok	Duties and Authority of City Officers 3-32
+p23	footer	ok	-14a- 10/14/2014
+p24	header	ok	3-34-5 Duties and Authority of City Officers
+p24	footer	ok	10/14/2014 -14b-
+p25	header	ok	Common Council 4-01
+p25	footer	ok	-15- 5/9/2017
+p26	header	ok	4-04 Common Council
+p26	footer	ok	5/9/2017 -16-
+p27	header	ok	Common Council 4-08
+p27	footer	ok	-17- 6/16/98
+p28	header	ok	4-11 Common Council
+p28	footer	ok	6/16/98 -18-
+p29	header	ok	Common Council 4-18
+p29	footer	ok	-19- 4/9/2013
+p30	header	ok	4-23 Common Council
+p30	footer	ok	4/9/2013 -20-
+p31	header	ok	Common Council 4-25
+p31	footer	ok	-21- 4/9/2013
+p32	header	ok	4-29 Common Council
+p32	footer	ok	4/9/2013 -22-
+p33	header	ok	Common Council 4-32
+p33	footer	ok	-23- 4/9/2013
+p34	header	ok	4-- Common Council
+p34	footer	ok	4/9/2013 -24-
+p35	header	ok	City Employes And Officers 5-01
+p35	footer	ok	-25- 7/26/2016
+p36	header	ok	5-02-4 City Employes And Officers
+p36	footer	ok	7/26/2016 -26-
+p37	header	ok	City Employes And Officers 5-03
+p37	footer	ok	-27- 7/26/2016
+p38	header	ok	5-09 City Employes And Officers
+p38	footer	ok	7/26/2012 -28-
+p39	header	ok	City Employes And Officers 5-50
+p39	footer	ok	-29- 7/26/2016
+p40	header	ok	5-50-5-City Employes And Officers
+p40	footer	ok	7/26/2016 -30-
+p41	header	ok	Emergency Management And
+p41	header	ok	Homeland Security 6-01
+p41	footer	ok	-31- 7/27/2010
+p42	header	ok	6-05 Emergency Management And
+p42	header	ok	Homeland Security
+p42	footer	ok	7/27/2010 -32-
+p43	header	ok	Emergency Management And
+p43	header	ok	Homeland Security 6-07
+p43	footer	ok	-33- 7/27/2010
+p44	header	ok	Emergency Management And
+p44	header	ok	Homeland Security 6-11
+p44	footer	ok	7/27/2010 -34-
+p45	header	ok	Emergency Management And
+p45	header	ok	Homeland Security 6-13
+p45	footer	ok	-35- 7/27/2010
+p46	header	ok	6-21 Emergency Management And
+p46	header	ok	Homeland Security
+p46	footer	ok	7/27/2010 -36-
+p47	header	ok	Emergency Management And
+p47	header	ok	Homeland Security 6-33
+p47	footer	ok	-37- 7/27/2010
+p48	header	ok	6-37 Emergency Management And
+p48	header	ok	Homeland Security
+p48	footer	ok	7/27/2010 -38-
+p49	header	ok	Emergency Management And
+p49	header	ok	Homeland Security (History) 6--
+p49	footer	ok	-38a- 7/27/2010
+p50	header	ok	6-- Emergency Management And
+p50	header	ok	Homeland Security
+p50	footer	ok	-38b- 7/27/2010
+p51	header	ok	Commissioner of Public Works 7-01
+p51	footer	ok	-39- 5/10/2022
+p52	header	ok	7-05 Commissioner of Public Works
+p52	footer	ok	5/10/2022 -40-
+p53	header	ok	Commissioner of Public Works 7-10
+p53	footer	ok	-41- 1/18/2012
+p54	header	ok	7-14-2 Commissioner of Public Works
+p54	footer	ok	1/18/2012 -42-
+p55	header	ok	Commissioner of Public Works 7-14-3
+p55	footer	ok	-43- 4/30/2013
+p56	header	ok	7-15 Commissioner of Public Works
+p56	footer	ok	4/30/2013 -44-
+p57	header	ok	Commissioner of Public Works 7-19
+p57	footer	ok	-45- 4/30/2013
+p58	header	ok	7-23 Commissioner of Public Works
+p58	footer	ok	4/30/2013 -46-
+p59	header	ok	Commissioner of Public Works 7-26
+p59	footer	ok	-47- 7/23/2013
+p60	header	ok	7-27 Commissioner of Public Works
+p60	footer	ok	7/23/2013 -48-
+p61	header	ok	Commissioner of Public Works 7-31
+p61	footer	ok	-48a- 9/25/2012
+p62	header	ok	7-32 Commissioner of Public Works
+p62	footer	ok	9/25/2012 -48b-
+p63	header	ok	Commissioner of Building Inspection
+p63	header	ok	And City Engineer 8-01
+p63	footer	ok	-49- 7/26/2016
+p64	header	ok	8-03 Commissioner of Building Inspection
+p64	header	ok	And City Engineer
+p64	footer	ok	7/26/2016 -50-
+p65	header	ok	Commissioner of Building Inspection
+p65	header	ok	And City Engineer 8-06
+p65	footer	ok	-51- 6/16/98
+p66	header	ok	8-07 Commissioner of Building Inspection
+p66	header	ok	And City Engineer
+p66	footer	ok	6/16/98 -52-
+p67	header	ok	Public Lands 10-01
+p67	footer	ok	-53- 7/23/2013
+p68	header	ok	10-02 Public Lands
+p68	footer	ok	7/23/2013 -54-
+p69	header	ok	Public Lands 10-05
+p69	footer	ok	-55- 6/7/94
+p70	header	ok	10-08 Public Lands
+p70	footer	ok	6/7/94 -56-
+p71	header	ok	Improvements And Special Assessments 11-01
+p71	footer	ok	-57- 7/29/94
+p72	header	ok	11-03 Improvements And Special Assessments
+p72	footer	ok	7/29/94 -58-
+p73	header	ok	Improvements And Special Assessments 11-05
+p73	footer	ok	-59- 7/29/94
+p74	header	ok	11-07 Improvements And Special Assessments
+p74	footer	ok	7/29/94 -60-
+p75	header	ok	Improvements And Special Assessments 11-07-3
+p75	footer	ok	-61- 7/29/94
+p76	header	ok	11-08 Improvements And Special Assessments
+p76	footer	ok	7/29/94 -62-
+p77	header	ok	Improvements And Special Assessments 11-08-3
+p77	footer	ok	-63- 7/29/94
+p78	header	ok	11-09 Improvements And Special Assessments
+p78	footer	ok	7/29/94 -64-
+p79	header	ok	Improvements And Special Assessments 11-15
+p79	footer	ok	-65- 7/29/94
+p80	header	ok	11-16 Improvements And Special Assessments
+p80	footer	ok	7/29/94 -66-
+p81	header	ok	Improvements And Special Assessments 11-20-2
+p81	footer	ok	-67- 12/13/2016
+p82	header	ok	11-22 Improvements And Special Assessments
+p82	footer	ok	12/13/2016 -68-
+p83	header	ok	Improvements And Special Assessments 11-23
+p83	footer	ok	-69- 10/19/99
+p84	header	ok	11-29 Improvements And Special Assessments
+p84	footer	ok	10/19/99 -70-
+p85	header	ok	Improvements And Special Assessments 11-34
+p85	footer	ok	-71- 7/29/94
+p86	header	ok	11-37 Improvements And Special Assessments
+p86	footer	ok	7/29/94 -72-
+p87	header	ok	Improvements And Special Assessments 11-38-4
+p87	footer	ok	-72a- 9/27/94
+p88	header	ok	11-39 Improvements And Special Assessments
+p88	footer	ok	9/27/94 -72b-
+p89	header	ok	Sewerage Commission
+p89	header	ok	Sewers And Laterals 12-01
+p89	footer	ok	-73- 9/27/95
+p90	header	ok	12-04 Sewerage Commission;
+p90	header	ok	Sewers And Laterals
+p90	footer	ok	9/27/95 -74-
+p91	header	ok	Sewerage Commission
+p91	header	ok	Sewers And Laterals 12-09
+p91	footer	ok	-75- 9/27/95
+p92	header	ok	12-13 Sewerage Commission;
+p92	header	ok	Sewers And Laterals
+p92	footer	ok	9/27/95 -76-
+p93	header	ok	Sewerage Commission;
+p93	header	ok	Sewers And Laterals 12-16
+p93	footer	ok	-77- 12/13/2016
+p94	header	ok	12-20 Sewerage Commission;
+p94	header	ok	Sewers And Laterals
+p94	footer	ok	12/13/2016 -78-
+p95	header	ok	Harbor And Bridges 13-01
+p95	footer	ok	-79- 2/5/2008
+p96	header	ok	13-06 Harbor And Bridges
+p96	footer	ok	2/5/2008 -80-
+p97	header	ok	Harbor And Bridges 13-11
+p97	footer	ok	-81- 2/5/2008
+p98	header	ok	13--Harbor And Bridges
+p98	footer	ok	2/5/2008 -82-
+p98	placeholder	ok	[This page blank]
+p99	header	ok	Water Works 14-01
+p99	footer	ok	-83- 5/9/2017
+p100	header	ok	14-02 Water Works
+p100	footer	ok	5/9/2017 -84-
+p101	header	ok	Water Works 14-08
+p101	footer	ok	-85- 5/9/2017
+p102	header	ok	14-13 Water Works
+p102	footer	ok	5/9/2017 -86-
+p103	header	ok	Water Works 14-18
+p103	footer	ok	-87- 5/9/2017
+p104	header	ok	14-23 Water Works
+p104	footer	ok	5/9/2017 -88-
+p105	header	ok	Water Works 14-26
+p105	footer	ok	-89- 5/9/2017
+p106	header	ok	14-30-5 Water Works
+p106	footer	ok	5/9/2017 -90-
+p107	header	ok	Public Debt 15-01
+p107	footer	ok	-91- 10/16/2018
+p108	header	ok	15-05 Public Debt
+p108	footer	ok	10/16/2018 -92-
+p109	header	ok	Public Debt 15-08
+p109	footer	ok	-93- 10/16/2018
+p110	header	ok	15-11 Public Debt
+p110	footer	ok	10/16/2018 -94-
+p111	header	ok	Purchasing 16-01
+p111	footer	ok	-95- 3/29/2016
+p112	header	ok	16-05-2 Purchasing
+p112	footer	ok	3/29/2016 -96-
+p113	header	ok	Purchasing 16-05-5
+p113	footer	ok	-97- 4/2/2014
+p114	header	ok	16-07 Purchasing
+p114	footer	ok	4/2/2014 -98-
+p115	footer	ok	-99- 3/29/2016
+p116	header	ok	16--(HISTORY) Purchasing
+p116	footer	ok	3/29/2016 -100-
+p117	header	ok	Commissioner of Health 17-01
+p117	footer	ok	-101- 5/30/2018
+p118	header	ok	17-06 Commissioner Of Health
+p118	footer	ok	5/30/2018 -102-
+p119	header	ok	Commissioner Of Health 17-13
+p119	footer	ok	-103- 5/30/2018
+p120	header	ok	17-19 Commissioner Of Health
+p120	footer	ok	5/30/2018 -104-
+p121	header	ok	Commissioner Of Health (History) 17--
+p121	footer	ok	-105- 5/30/2018
+p122	header	ok	17-- Commissioner Of Health
+p122	footer	ok	5/30/2018 -106-
+p122	placeholder	ok	[Pages 106 to 108 are blank]
+p123	header	ok	Budget and Tax Levy 18-01
+p123	footer	ok	-109- 9/19/2023
+p124	header	ok	18-03 Budget and Tax Levy
+p124	footer	ok	9/19/2023 -110-
+p125	header	ok	Budget and Tax Levy 18-04
+p125	footer	ok	-111- 9/19/2023
+p126	header	ok	18-05 Budget and Tax Levy
+p126	footer	ok	9/19/2023 -112-
+p127	header	ok	Budget and Tax Levy 18-06
+p127	footer	ok	-113- 9/19/2023
+p128	header	ok	18-06-2 Budget and Tax Levy
+p128	footer	ok	9/19/2023 -114-
+p129	header	ok	Budget and Tax Levy 18-08
+p129	footer	ok	-115- 9/19/2023
+p130	header	ok	18-10 Budget and Tax Levy
+p130	footer	ok	9/19/2023 -116-
+p131	header	ok	Budget and Tax Levy 18-10-7
+p131	footer	ok	-116a- 9/19/2023
+p132	header	ok	18 - Budget and Tax Levy
+p132	footer	ok	9/19/2023 -116b-
+p133	header	ok	Taxation And Assessment 19-01
+p133	footer	ok	-117- 6/16/98
+p134	header	ok	19-06 Taxation And Assessment
+p134	footer	ok	6/16/98 -118-
+p135	header	ok	Taxation And Assessment 19-10
+p135	footer	ok	-119- 5/21/2024
+p136	header	ok	19-14 Taxation And Assessment
+p136	footer	ok	5/21/2024 -120-
+p137	header	ok	Taxation And Assessment 19-17
+p137	footer	ok	-121- 7/23/2013
+p138	header	ok	19-20 Taxation And Assessment
+p138	footer	ok	7/23/2013 -122-
+p139	header	ok	Taxation And Assessment 19-21
+p139	footer	ok	-123- 6/16/98
+p140	header	ok	19-26 Taxation And Assessment
+p140	footer	ok	6/16/98 -124-
+p141	header	ok	Taxation and Assessment 19-30
+p141	footer	ok	-124a- 6/16/98
+p142	header	ok	19-35 Taxation and Assessment
+p142	footer	ok	6/16/98 -124b-
+p143	header	ok	Miscellaneous Provisions 20-01
+p143	footer	ok	-125- 6/16/2009
+p144	header	ok	20-02-3 Miscellaneous Provisions
+p144	footer	ok	6/16/2009 -126-
+p145	header	ok	Miscellaneous Provisions 20-04
+p145	footer	ok	-127- 3/2/99
+p146	header	ok	20-04-2 Miscellaneous Provisions
+p146	footer	ok	3/2/99 -128-
+p147	header	ok	Miscellaneous Provisions 20-045
+p147	footer	ok	-129- 3/2/99
+p148	header	ok	20-06 Miscellaneous Provisions
+p148	footer	ok	3/2/99 -130-
+p149	header	ok	Miscellaneous Provisions 20-08
+p149	footer	ok	-131- 3/2/99
+p150	header	ok	20-12 Miscellaneous Provisions
+p150	footer	ok	3/2/99 -132-
+p151	header	ok	Miscellaneous Provisions 20-18
+p151	footer	ok	-133- 4/9/2008
+p152	header	ok	20-- Miscellaneous Provisions
+p152	footer	ok	4/9/2008 -134-
+p153	header	ok	Police And Fire Departments 22-03
+p153	footer	ok	-135- 6/7/94
+p154	header	ok	22-07 Police And Fire Departments
+p154	footer	ok	6/7/94 -136-
+p155	header	ok	Police And Fire Departments 22-13
+p155	footer	ok	-137- 5/13/2025
+p156	header	ok	22-- Police And Fire Departments
+p156	footer	ok	5/13/2025 -138-
+p156	placeholder	ok	[Pages 138 to 140 are blank]
+p157	footer	ok	-141- 05/13/2025
+p158	header	ok	34-01 Firefighters’ Annuity And Benefit Fund
+p158	footer	ok	05/13/2025 -142-
+p159	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-4
+p159	footer	ok	-143- 05/13/2025
+p160	header	ok	34-01-6 Firefighters’ Annuity And Benefit Fund
+p160	footer	ok	05/13/2025 -144-
+p161	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-7-f
+p161	footer	ok	-145- 05/13/2025
+p162	header	ok	34-01-8 Firefighters’ Annuity And Benefit Fund
+p162	footer	ok	05/13/2025 -146-
+p163	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-11
+p163	footer	ok	-147- 05/13/2025
+p164	header	ok	34-01-13 Firefighters’ Annuity And Benefit Fund
+p164	footer	ok	05/13/2025 -148-
+p165	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-15
+p165	footer	ok	-149- 05/13/2025
+p166	header	ok	34-01-18 Firefighters’ Annuity And Benefit Fund
+p166	footer	ok	05/13/2025 -150-
+p167	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-19
+p167	footer	ok	-151- 05/13/2025
+p168	header	ok	34-01-22 Firefighters’ Annuity And Benefit Fund
+p168	footer	ok	05/13/2025 -152-
+p169	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-24
+p169	footer	ok	-153- 05/13/2025
+p170	header	ok	34-01-26 Firefighters’ Annuity And Benefit Fund
+p170	footer	ok	05/13/2025 -154-
+p171	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-28
+p171	footer	ok	-155- 05/13/2025
+p172	header	ok	34-01-28-b Firefighters’ Annuity And Benefit Fund
+p172	footer	ok	05/13/2025 -156-
+p173	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-29
+p173	footer	ok	-157- 05/13/2025
+p174	header	ok	34-01-30 Firefighters’ Annuity And Benefit Fund
+p174	footer	ok	05/13/2025 -158-
+p175	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-31
+p175	footer	ok	-159- 05/13/2025
+p176	header	ok	34-01-31-d Firefighters’ Annuity And Benefit Fund
+p176	footer	ok	05/13/2025 -160-
+p177	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-32
+p177	footer	ok	-161- 05/13/2025
+p178	header	ok	34-01-32-d Firefighters’ Annuity And Benefit Fund
+p178	footer	ok	05/13/2025 -162-
+p179	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-33
+p179	footer	ok	-163- 05/13/2025
+p180	header	ok	34-01-33-f Firefighters’ Annuity And Benefit Fund
+p180	footer	ok	05/13/2025 -164-
+p181	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-34
+p181	footer	ok	-165- 05/13/2025
+p182	header	ok	34-01-35 Firefighters’ Annuity And Benefit Fund
+p182	footer	ok	05/13/2025 -166-
+p183	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-36
+p183	footer	ok	-167- 05/13/2025
+p184	header	ok	34-01-37-c Firefighters’ Annuity And Benefit Fund
+p184	footer	ok	05/13/2025 -168-
+p185	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-38
+p185	footer	ok	-169- 05/13/2025
+p186	header	ok	34-01-40 Firefighters’ Annuity And Benefit Fund
+p186	footer	ok	05/13/2025 -170-
+p187	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-42-b
+p187	footer	ok	-171- 05/13/2025
+p188	header	ok	34-01-43 Firefighters’ Annuity And Benefit Fund
+p188	footer	ok	05/13/2025 -172-
+p189	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-47
+p189	footer	ok	-173- 05/13/2025
+p190	header	ok	34-01-50 Firefighters’ Annuity And Benefit Fund
+p190	footer	ok	05/13/2025 -174-
+p191	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-50-d
+p191	footer	ok	-175- 05/13/2025
+p192	header	ok	34-01-51 Firefighters’ Annuity And Benefit Fund
+p192	footer	ok	05/13/2025 -176-
+p193	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-51-b
+p193	footer	ok	-177- 05/13/2025
+p194	header	ok	34-01-52 Firefighters’ Annuity And Benefit Fund
+p194	footer	ok	05/13/2025 -178-
+p195	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-53
+p195	footer	ok	-179- 05/13/2025
+p196	header	ok	34-01-55 Firefighters’ Annuity And Benefit Fund
+p196	footer	ok	05/13/2025 -180-
+p197	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-57
+p197	footer	ok	-181- 05/13/2025
+p198	header	ok	34-01-59-d Firefighters’ Annuity And Benefit Fund
+p198	footer	ok	05/13/2025 -182-
+p199	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-59-f
+p199	footer	ok	-182a- 05/13/2025
+p200	header	ok	34-01-60 Firefighters’ Annuity And Benefit Fund
+p200	footer	ok	05/13/2025 -182b-
+p201	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-60.1
+p201	footer	ok	-182c- 05/13/2025
+p202	header	ok	34-01-60.2 Firefighters’ Annuity And Benefit Fund
+p202	footer	ok	05/13/2025 -182d-
+p203	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-61
+p203	footer	ok	-182e- 05/13/2025
+p204	header	ok	34-01-66 Firefighters’ Annuity And Benefit Fund
+p204	footer	ok	05/13/2025 -182f-
+p205	header	ok	Firefighters’ Annuity And Benefit Fund 34-01-67
+p205	footer	ok	-182g- 05/13/2025
+p206	header	ok	34-01-70 Firefighters’ Annuity And Benefit Fund
+p206	footer	ok	05/13/2025 -182h-
+p207	header	ok	Firefighters’ Annuity And Benefit Fund 34-02
+p207	footer	ok	-182i- 05/13/2025
+p208	header	ok	34-04 Firefighters’ Annuity And Benefit Fund
+p208	footer	ok	05/13/2025 -182j-
+p209	header	ok	Firefighters’ Annuity And Benefit Fund 34-05
+p209	footer	ok	-182k- 05/13/2025
+p210	header	ok	34-06-3 Firefighters’ Annuity And Benefit Fund
+p210	footer	ok	05/13/2025 -182L-
+p211	footer	ok	-183- 12/12/2006
+p212	header	ok	35-01 Policemen's Annuity
+p212	footer	ok	12/12/2006 -184-
+p213	header	ok	Policemen's Annuity 35-01-3-c
+p213	footer	ok	-185- 10/18/2005
+p214	header	ok	35-01-4 Policemen's Annuity
+p214	footer	ok	10/18/2005 -186-
+p215	header	ok	Policemen's Annuity 35-01-7-c
+p215	footer	ok	-187- 10/18/2005
+p216	header	ok	35-01-7-f Policemen's Annuity
+p216	footer	ok	10/18/2005 -188-
+p217	header	ok	Policemen's Annuity 35-01-8
+p217	footer	ok	-189- 10/18/2005
+p218	header	ok	35-01-12 Policemen's Annuity
+p218	footer	ok	10/18/2005 -190-
+p219	header	ok	Policemen’s Annuity 35-01-13
+p219	footer	ok	-191- 6/14/2016
+p220	header	ok	35-01-15 Policemen’s Annuity
+p220	footer	ok	6/14/2016 -192-
+p221	header	ok	Policemen’s Annuity 35-01-18
+p221	footer	ok	-193- 10/14/97
+p222	header	ok	35-01-19 Policemen’s Annuity
+p222	footer	ok	10/14/97 -194-
+p223	header	ok	Policemen's Annuity 35--
+p223	footer	ok	-195- 10/14/97
+p224	footer	ok	10/14/97 -196-
+p225	header	ok	Policemen’s Annuity 35-01-21
+p225	footer	ok	-197- 7/28/95
+p226	header	ok	35-01-24 Policemen's Annuity
+p226	footer	ok	7/28/95 -198-
+p227	header	ok	Policemen's Annuity 35-01-26
+p227	footer	ok	-199- 7/28/95
+p228	header	ok	35-01-28 Policemen's Annuity
+p228	footer	ok	7/28/95 -200-
+p229	header	ok	Policemen's Annuity 35-01-28-c
+p229	footer	ok	-201- 7/28/95
+p230	header	ok	35-01-29 Policemen's Annuity
+p230	footer	ok	7/28/95 -202-
+p231	header	ok	Policemen's Annuity 35-01-30
+p231	footer	ok	-203- 7/28/95
+p232	header	ok	35-01-31 Policemen's Annuity
+p232	footer	ok	7/28/95 -204-
+p233	header	ok	Policemen's Annuity 35-01-31-e
+p233	footer	ok	-205- 7/28/95
+p234	header	ok	35-01-32 Policemen's Annuity
+p234	footer	ok	7/28/95 -206-
+p235	header	ok	Policemen's Annuity 35-01-33
+p235	footer	ok	-207- 7/28/95
+p236	header	ok	35-01-33-d Policemen's Annuity
+p236	footer	ok	7/28/95 -208-
+p237	header	ok	Policemen's Annuity 35-01-34
+p237	footer	ok	-209- 7/28/95
+p238	header	ok	35-01-35 Policemen's Annuity
+p238	footer	ok	7/28/95 -210-
+p239	header	ok	Policemen's Annuity 35-01-36
+p239	footer	ok	-211- 7/28/95
+p240	header	ok	35-01-37-d Policemen's Annuity
+p240	footer	ok	7/28/95 -212-
+p241	header	ok	Policemen's Annuity 35-01-38
+p241	footer	ok	-213- 7/28/95
+p242	footer	ok	-214- 7/28/95
+p243	header	ok	Policemen's Annuity 35-01-43
+p243	footer	ok	-215- 7/28/95
+p244	header	ok	35-01-44 Policemen's Annuity
+p244	footer	ok	7/28/95 -216-
+p245	header	ok	Policemen's Annuity 35-01-48
+p245	footer	ok	-217- 3/5/96
+p246	header	ok	35-01-50 Policemen's Annuity
+p246	footer	ok	3/5/96 -218-
+p247	header	ok	Policemen's Annuity 35-01-50-d
+p247	footer	ok	-219- 7/28/95
+p248	header	ok	35-01-51 Policemen's Annuity
+p248	footer	ok	7/28/95 -220-
+p249	header	ok	Policemen's Annuity 35-01-52
+p249	footer	ok	-221- 7/28/95
+p250	header	ok	35-01-53 Policemen's Annuity
+p250	footer	ok	7/28/95 -222-
+p251	header	ok	Policemen's Annuity 35-01-55
+p251	footer	ok	-223- 7/28/95
+p252	header	ok	35-01-57 Policemen's Annuity
+p252	footer	ok	7/28/95 -224-
+p253	header	ok	Policemen's Annuity 35-01-59-d
+p253	footer	ok	-225- 7/28/95
+p254	header	ok	35-01-59-f Policemen's Annuity
+p254	footer	ok	7/28/95 -226-
+p255	header	ok	Policemen's Annuity 35-01-60
+p255	footer	ok	-227- 1/19/2001
+p256	header	ok	35-01-60-b Policemen's Annuity
+p256	footer	ok	1/19/2001 -228-
+p257	header	ok	Policemen's Annuity 35-01-60.1
+p257	footer	ok	-229- 1/19/2001
+p258	header	ok	35-01-61 Policemen's Annuity
+p258	footer	ok	1/19/2001 -230-
+p259	header	ok	Policemen's Annuity 35-01-66
+p259	footer	ok	-231- 1/19/2001
+p260	header	ok	35-01-70 Policemen's Annuity
+p260	footer	ok	1/19/2001 -232-
+p261	header	ok	Policemen's Annuity 35-01-72
+p261	footer	ok	-233- 12/12/2006
+p262	header	ok	35-01-73 Policemen=s Annuity
+p262	footer	ok	12/12/2006 -234-
+p263	header	ok	Policemen's Annuity 35-04
+p263	footer	ok	-235- 12/12/2006
+p264	header	ok	35-- Policemen's Annuity
+p264	footer	ok	12/12/2006 -236-
+p264	placeholder	ok	[Pages 236-300 are blank]
+p265	header	ok	Employes’ Retirement System 36-01
+p265	footer	ok	- 301- 9/19/2023
+p266	header	ok	36-02-4 Employes’ Retirement System
+p266	footer	ok	9/19/2023 -302-
+p267	header	ok	Employes’ Retirement System 36-02-12
+p267	footer	ok	-303- 9/19/2023
+p268	header	ok	36-02-13 Employes’ Retirement System
+p268	footer	ok	9/19/2023 -304-
+p269	header	ok	Employes’ Retirement System 36-02-14
+p269	footer	ok	-305- 9/19/2023
+p270	header	ok	36-02-21 Employes’ Retirement System
+p270	footer	ok	9/19/2023 -306-
+p271	header	ok	Employes’ Retirement System 36-02.5
+p271	footer	ok	-306a- 9/19/2023
+p272	header	ok	36-04 Employes’ Retirement System
+p272	footer	ok	9/19/2023 -306b-
+p273	header	ok	Employes’ Retirement System 36-04 1-b
+p273	footer	ok	-307- 9/19/2023
+p274	header	ok	36-04-1-d Employes’ Retirement System
+p274	footer	ok	9/19/2023 -308-
+p275	header	ok	Employes’ Retirement System 36-04-1-e
+p275	footer	ok	-309- 7/27/2021
+p276	header	ok	36-04-2 Employes’ Retirement System
+p276	footer	ok	7/27/2021 -310-
+p277	header	ok	Employes’ Retirement System 36-05
+p277	footer	ok	-311- 6/11/2013
+p278	header	ok	36-05-1-d Employes’ Retirement System
+p278	footer	ok	6/11/2013 -312-
+p279	header	ok	Employes’ Retirement System 36-05-1-f
+p279	footer	ok	-313- 5/9/2017
+p280	header	ok	36-05-1-h Employes’ Retirement System
+p280	footer	ok	5/9/2017 -314-
+p281	header	ok	Employes’ Retirement System 36-05-1-h-5-a
+p281	footer	ok	-315- 2/9/2016
+p282	header	ok	36-05-1-h-6 Employes’ Retirement System
+p282	footer	ok	2/9/2016 -316-
+p283	header	ok	Employes’ Retirement System 36-05-1-h-6
+p283	footer	ok	-317- 2/9/2016
+p284	header	ok	36-05-1-i Employes’ Retirement System
+p284	footer	ok	2/9/2016 -318-
+p285	header	ok	Employes’ Retirement System 36-05-1-i-2-a
+p285	footer	ok	-319- 2/9/2016
+p286	header	ok	36-05-1-j Employes’ Retirement System
+p286	footer	ok	2/9/2016 -320-
+p287	header	ok	Employes’ Retirement System 36-05-1-j-2-a
+p287	footer	ok	-321- 6/2/2015
+p288	header	ok	36-05-1-j-5 Employes’ Retirement System
+p288	footer	ok	6/2/2015 -322-
+p289	header	ok	Employes’ Retirement System 36-05-1-j-8
+p289	footer	ok	-322a- 6/2/2015
+p290	header	ok	36-05-1-j-13-a Employes’ Retirement System
+p290	footer	ok	6/2/2015 -322b-
+p291	header	ok	Employes’ Retirement System 36-05-2
+p291	footer	ok	-322c- 12/15/2015
+p292	header	ok	36-05-2-b Employes’ Retirement System
+p292	footer	ok	12/15/2015 -322d-
+p293	header	ok	Employes’ Retirement System 36-05-3
+p293	footer	ok	-323- 9/20/2016
+p294	header	ok	36-05-3-c-1-a Employes’ Retirement System
+p294	footer	ok	9/20/2016 -324-
+p295	header	ok	Employes’ Retirement System 36-05-3-c-1-b
+p295	footer	ok	-325- 12/15/2015
+p296	header	ok	36-05-3-c-2 Employes’ Retirement System
+p296	footer	ok	12/15/2015 -326-
+p297	header	ok	Employes’ Retirement System 36-05-3-d
+p297	footer	ok	-326a- 6/11/2013
+p298	header	ok	36-05-3-i Employes’ Retirement System
+p298	footer	ok	6/11/2013 -326b-
+p299	header	ok	Employes’ Retirement System 36-05-5
+p299	footer	ok	-327- 11/5/2014
+p300	header	ok	36-05-6-b Employes’ Retirement System
+p300	footer	ok	11/5/2014 -328-
+p301	header	ok	Employes’ Retirement System 36-05-6-c
+p301	footer	ok	-329- 6/11/2013
+p302	header	ok	36-05-7 Employes’ Retirement System
+p302	footer	ok	6/11/2013 -330-
+p303	header	ok	Employes’ Retirement System 36-05-7-b-3
+p303	footer	ok	-331- 3/20/2012
+p304	header	ok	36-05-7-c Employes’ Retirement System
+p304	footer	ok	3/20/2012
+p304	footer	ok	-332-
+p305	header	ok	Employes’ Retirement System 36-05-8
+p305	footer	ok	-333- 9/24/2013
+p306	header	ok	36-05-8-b Employes’ Retirement System
+p306	footer	ok	9/24/2013 -334-
+p307	header	ok	Employes’ Retirement System 36-05-8-b-7
+p307	footer	ok	-335- 7/27/2010
+p308	header	ok	36-05-9 Employes’ Retirement System
+p308	footer	ok	7/27/2010
+p308	footer	ok	-336-
+p309	header	ok	Employes’ Retirement System 36-05-10
+p309	footer	ok	-337- 7/27/2010
+p310	header	ok	36-05-11-b Employes’ Retirement System
+p310	footer	ok	7/27/2010 -338-
+p311	header	ok	Employes’ Retirement System 36-05-11-c
+p311	footer	ok	-339- 6/2/2015
+p312	header	ok	36-05-12 Employes’ Retirement System
+p312	footer	ok	6/2/2015 -340-
+p313	header	ok	Employes’ Retirement System 36-055
+p313	footer	ok	-341- 6/2/2015
+p314	header	ok	36-06-4 Employes’ Retirement System
+p314	footer	ok	6/2/2015 -342-
+p315	header	ok	Employes’ Retirement System 36-06-7
+p315	footer	ok	-342a- 6/2/2015
+p316	header	ok	36- Employes’ Retirement System
+p316	footer	ok	6/2/2015 -342b-
+p316	placeholder	ok	[This page is blank.]
+p317	header	ok	Employes’ Retirement System 36-07
+p317	footer	ok	-343- 10/12/2010
+p318	header	ok	36-08 Employes’ Retirement System
+p318	footer	ok	10/12/2010 -344-
+p319	header	ok	Employes’ Retirement System 36-08-3
+p319	footer	ok	-345- 11/2/2015
+p320	header	ok	36-08-4 Employes’ Retirement System
+p320	footer	ok	11/2/2015 -346-
+p321	header	ok	Employes’ Retirement System 36-08-6-b
+p321	footer	ok	-347- 9/19/2023
+p322	header	ok	36-08-7 Employes’ Retirement System
+p322	footer	ok	9/19/2023 -348-
+p323	header	ok	Employes’ Retirement System 36-08-7-c
+p323	footer	ok	-349- 9/19/2023
+p324	header	ok	36-08-7-f Employes’ Retirement System
+p324	footer	ok	9/19/2023 -350-
+p325	header	ok	Employes’ Retirement System 36-08-8
+p325	footer	ok	-351- 9/19/2023
+p326	header	ok	36-09 Employes’ Retirement System
+p326	footer	ok	9/19/2023 -352-
+p327	header	ok	Employes’ Retirement System 36-09-1-b
+p327	footer	ok	-353- 9/19/2023
+p328	header	ok	36-09-2 Employes’ Retirement System
+p328	footer	ok	9/19/2023 -354-
+p329	header	ok	Employes’ Retirement System 36-10
+p329	footer	ok	-355- 9/19/2023
+p330	header	ok	36-10-2-a Employes’ Retirement System
+p330	footer	ok	9/19/2023 -356-
+p331	header	ok	Employes’ Retirement System 36-11
+p331	footer	ok	-357- 9/19/2023
+p332	header	ok	36-13 Employes’ Retirement System
+p332	footer	ok	9/19/2023 -358-
+p333	header	ok	Employes’ Retirement System 36-13-2-d
+p333	footer	ok	-359- 9/19/2023
+p334	header	ok	36-13-4 Employes’ Retirement System
+p334	footer	ok	9/19/2023 -360-
+p335	header	ok	Employes’ Retirement System 36-13-5-b
+p335	footer	ok	-361- 9/19/2023
+p336	header	ok	36-13-6 Employes’ Retirement System
+p336	footer	ok	9/19/2023 -362-
+p337	header	ok	Employes’ Retirement System 36-14
+p337	footer	ok	-363- 10/10/2023
+p338	header	ok	36-15-2 Employes’ Retirement System
+p338	footer	ok	10/10/2023 -364-
+p339	header	ok	Employes’ Retirement System 36-15-3
+p339	footer	ok	-365- 10/10/2023
+p340	header	ok	36-15-8 Employes’ Retirement System
+p340	footer	ok	10/10/2023 -366-
+p341	header	ok	Employes’ Retirement System 36-16
+p341	footer	ok	-367- 10/10/2023
+p342	header	ok	36 - Employes’ Retirement System
+p342	footer	ok	10/10/2023
+p342	footer	ok	-368-
+p342	placeholder	ok	[Pages 368 to 446 are blank.]
