@@ -51,7 +51,9 @@ columns:
 headings:
   # Bold "59-11." followed by a bold title. The heading is the bold run.
   section:
-    first_word: '^\d+[A-Za-z]?(?:-\d+[A-Za-z]?(?:\.\d+)?[a-z]?)+\.$'
+    # The period after the number is optional: a few headings omit it
+    # ("99-99 Title." in bold, survey of Master-V1 p548).
+    first_word: '^\d+[A-Za-z]?(?:-\d+[A-Za-z]?(?:\.\d+)?[a-z]?)+\.?$'
     require_bold: true
   chapter:
     line: '^CHAPTER \d+[A-Z]?$'
@@ -105,6 +107,10 @@ collapse_dot_leaders: true
 inventory:
   section_lines:
     - pattern: '^(\d{1,3}[A-Z]?(?:\s?-\s?\d+[A-Za-z]?(?:\.\d+)?[a-z]?)+)\s?\.\s+[A-Z“"(\[]'
+      match: id
+    # Headings that omit the period after the number ("99-99 Title."): the title
+    # must end with a period, which running headers ("99-99 Chapter Name") never do.
+    - pattern: '^(\d{1,3}[A-Z]?(?:-\d+[A-Za-z]?(?:\.\d+)?[a-z]?)+)\s+[A-Z][^.]{2,80}\.(?:\s|$)'
       match: id
     - pattern: '^(CHAPTER \d+[A-Z]?)$'
       match: text
