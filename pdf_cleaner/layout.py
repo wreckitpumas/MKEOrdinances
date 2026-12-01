@@ -608,9 +608,22 @@ def find_gutters(rows: list[list[Word]], lo: float, hi: float, width: float, dep
                 if min_x1 <= x <= max_x0:
                     gapped[i] += 1
     scores = [g - 3 * c for g, c in zip(gapped, crossing)]
-    best = max(scores)
-    xs = [x_start + i + 0.5 for i, s in enumerate(scores) if s == best]
-    bi = scores.index(best)
+    # Prefer, among positions that nearly every row splits at cleanly, the one
+    # nearest the middle of the range: real column gutters sit there, while the
+    # gap between a number column and a title column inside a table of contents
+    # can score just as well (or better, when a centered title crosses the gutter).
+    max_g = max(gapped)
+    allowed_cross = max(2, 0.05 * len(sub_rows))
+    near = [i for i in range(n) if max_g and gapped[i] >= 0.9 * max_g and crossing[i] <= allowed_cross]
+    if near:
+        mid = (lo + hi) / 2
+        bi = min(near, key=lambda i: abs(x_start + i + 0.5 - mid))
+        best = scores[bi]
+        xs = [x_start + i + 0.5 for i in near if scores[i] == best]
+    else:
+        best = max(scores)
+        bi = scores.index(best)
+        xs = [x_start + i + 0.5 for i, s in enumerate(scores) if s == best]
     g_count, c_count = gapped[bi], crossing[bi]
     if g_count < 3 or g_count < 2.5 * c_count:
         return []
@@ -622,7 +635,8 @@ def find_gutters(rows: list[list[Word]], lo: float, hi: float, width: float, dep
             runs.append(cur)
             cur = [x]
     runs.append(cur)
-    run = max(runs, key=len)
+    target = x_start + bi + 0.5
+    run = next((r for r in runs if r[0] <= target <= r[-1]), max(runs, key=len))
     g = (run[0] + run[-1]) / 2
     # A gutter is a wide band of white space, not a coincidence of word spaces
     # in justified text: the median gap at g on gapped rows must be >= 18pt.

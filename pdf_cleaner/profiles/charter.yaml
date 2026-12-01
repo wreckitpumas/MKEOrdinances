@@ -20,6 +20,8 @@ header:
     # "92 -- Mobile and Secondhand Sales", "99 - (HISTORY) Video Services Systems"
     - '^\d+[A-Za-z]?\s*[-–—]{1,2}\s*(?:\((?:HISTORY|History|Table)\)\s*)?[A-Z][^.]*(?:Etc\.)?$'
     - '^[A-Z][^.]*?(?:Etc\.)?\s+\d+[A-Za-z]?\s*[-–—]{1,2}\s*\((?:HISTORY|History|Table)\)$'
+    # "Firefighters’ Annuity And Benefit Fund (Table)"
+    - '^[A-Z][^.]*\s\((?:HISTORY|History|Table)\)$'
     # "63-Parks and Parkways", "59 - Health Department"
     - '^\d+[A-Za-z]?\s*-\s*[A-Z][^.]*$'
 footer:
