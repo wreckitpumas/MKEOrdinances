@@ -96,4 +96,6 @@ Numbering that skips numbers (odd numbers only, decimals such as 80-6.2) is norm
 
 **Text and editorial lines**
 - **Blank-page notes:** "[Pages 97 to 100 are blank]" can be split over two lines and get absorbed into a table of contents. A table of contents stops at a "[" line.
-- **Hyphenated line ends:** "require-" + "ment" is joined when "requirement" appears elsewhere in the document. "non-" + "conforming" keeps the hyphen when "non-conforming" appears elsewhere. Capitalized compounds ("Investor-Owned") keep it.
+- **Hyphenated line ends:** "require-" + "ment" is joined when "requirement" appears elsewhere in the document. "non-" + "conforming" keeps the hyphen when "non-conforming" appears elsewhere. Capitalized compounds ("Investor-Owned") keep it. When neither form appears elsewhere, the hyphen stays if both parts are words the document uses ("fixed-" + "location"), and the parts join if one is not ("pre-" + "sented"). Table cells get the same repair.
+- **Headings that end in a number:** "... Sale of Tobacco to Persons Under" / "18." is one title. A number after "Under", "of", "to" or a comma finishes the title instead of starting a subsection.
+- **Bracketed notes:** a line that closes a bracket opened on the line before ("[s." / "78-6.5 will be effective ...]") is never a section heading, even when it starts with a bold section number.

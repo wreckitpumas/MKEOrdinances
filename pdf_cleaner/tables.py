@@ -58,7 +58,9 @@ def clean_cell(text: str | None) -> tuple[str, int]:
     """Normalize whitespace in a cell and repair split numbers. Returns (text, repairs)."""
     if not text:
         return "", 0
-    t = " ".join(text.split())
+    # Keep a line break after a hyphen at a line end ("provi-\nsions"): it is
+    # repaired later, with the document's vocabulary (assemble.repair_table_hyphens).
+    t = " ".join(re.sub(r"(?<=[A-Za-z]-)\s*\n\s*(?=[A-Za-z])", "\x00", text).split()).replace("\x00", "\n")
     if " " in t and _SPLIT_NUMBER.match(t):
         joined = t.replace(" ", "")
         if ("," in joined or "." in joined) and _WELL_FORMED_NUMBER.match(joined):
@@ -93,6 +95,14 @@ def grid_to_table(grid: list[list[str | None]], *, table_id: str, page: int, bbo
         i += 1
     body = cleaned[i:]
     title, notes = "", []
+    # A word broken across two caption rows ("accord-" / "ance") is one row.
+    joined: list[str] = []
+    for c in lead:
+        if joined and re.search(r"[A-Za-z]-$", joined[-1]) and re.match(r"[A-Za-z]", c):
+            joined[-1] += "\n" + c
+        else:
+            joined.append(c)
+    lead = joined
     if lead:
         title = lead[0]
         rest = lead[1:]

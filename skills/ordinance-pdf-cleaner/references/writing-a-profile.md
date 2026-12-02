@@ -88,7 +88,7 @@ headings:
 - **Section headings:** the title is the bold run after the number, up to the title's closing period, so "12-34. Title. 1. Text" gives "12-34. Title.".
 - **Non-bold headings:** with `require_bold: false`, the title ends at the first closing period within 20 words.
 - **Chapter titles:** a chapter heading collects the following all-caps title lines: `# CHAPTER 12: TITLE`.
-- **Tables of sections:** a chapter's table of sections becomes a `toc-ch<N>` table if `toc.start_line` and `toc.entry` are set (see the Milwaukee `code.yaml`), or automatically when unlabeled.
+- **Tables of sections:** a chapter's table of sections becomes a `toc-ch<N>` table if `toc.start_line` and `toc.entry` are set (see the Milwaukee `code.yaml`), or automatically when unlabeled. Make `start_line` match every spelling the document uses (Milwaukee prints both `TABLE` and `Table`). All-caps group labels inside the table ("LICENSING") become label rows, bold or not.
 
 ## 4. history notes
 

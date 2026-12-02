@@ -12,7 +12,7 @@ import pdfplumber
 
 from . import checks
 from . import completeness as section_checks
-from .assemble import Stats, build_paragraphs, build_vocab, classify, extract_row_tables, extract_tocs, write_document
+from .assemble import Stats, build_paragraphs, build_vocab, classify, extract_row_tables, extract_tocs, repair_table_hyphens, write_document
 from .layout import Line, PageResult, extract_page
 from .llm import TableStructurer
 from .profile import Profile
@@ -203,6 +203,7 @@ def process_pdf(pdf: Path, profile: Profile, structurer: TableStructurer, max_pa
 
     stats = Stats()
     vocab = build_vocab([l for l in all_lines if l.table is None])
+    repair_table_hyphens(tables, vocab, stats, bool(profile.get("dehyphenate", True)))
     paras = build_paragraphs(all_lines, profile, vocab, stats)
     els = classify(paras, profile, warnings, stats)
     page_info = None

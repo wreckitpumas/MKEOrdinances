@@ -102,7 +102,7 @@ headings:
     require_bold: false
 
 toc:
-  start_line: '^TABLE$'
+  start_line: '^(?:TABLE|Table)$'
   entry: '^(?:\d+[A-Za-z]?(?:-[\d.]+[A-Za-z]?)+|SUBCHAPTER \d+[A-Z]?)(?:\s|$)'
 
 history:

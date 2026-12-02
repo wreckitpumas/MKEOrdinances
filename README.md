@@ -146,7 +146,9 @@ A table with no header row in the PDF gets an empty markdown header row (`|  |  
 6. **Hyphen repair** uses the document's own vocabulary:
    - `require-` + `ment` becomes `requirement` when that word occurs elsewhere in the document.
    - `non-` + `conforming` keeps its hyphen when `non-conforming` occurs elsewhere.
-   - Undecided cases join, except after common compound prefixes such as `non`, `self` and `co`. They are counted as `hyphen_uncertain` in the manifest.
+   - When neither form occurs elsewhere (counted as `hyphen_uncertain` in the manifest), the hyphen is kept if both parts are words the document uses on their own (`fixed-` + `location`, `hair-` + `related`), if either part is itself hyphenated (`mother-` + `in-law`), or after a compound prefix such as `non` or `pre` when the rest is a word (`pre-` + `existing`). Otherwise the parts are joined (`pre-` + `sented`, `provi-` + `sions`).
+   - `public-` + `and` is a suspended hyphen and stays `public- and`.
+   - Table cells get the same repair, after the whole document has been read.
 7. **Headings** use bold text: a section heading is a bold section number followed by the bold title, ending at the title's period. Subchapter headings in the Code are regular weight, so their profile does not require bold.
 8. **History notes** start with a profile pattern (`(HISTORY:`, statute source notes, and the forms the survey found) and run until their parentheses balance. Each line of a note is prefixed with the section it belongs to. Each line that names a different section triggers a warning.
 

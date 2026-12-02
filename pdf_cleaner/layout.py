@@ -260,6 +260,16 @@ def text_of_chars(chars: list[dict]) -> str:
     return re.sub(r"(?<=\w-)\n(?=\w)", "", text)
 
 
+def cell_text(chars: list[dict]) -> str:
+    """A table cell's text on one line. A line that ends in a hyphen after a
+    letter keeps its line break ("provi-\nsions"), so the hyphen can be repaired
+    once the document's vocabulary is known (assemble.repair_table_hyphens).
+    Other line breaks become spaces, and "RS1-" / "RS5" joins as in text_of_chars."""
+    text = re.sub(r"(?<=[A-Za-z]-)\n(?=[A-Za-z])", "\x00", _text_of_chars(chars))
+    text = re.sub(r"(?<=\w-)\n(?=\w)", "", text)
+    return text.replace("\n", " ").replace("\x00", "\n")
+
+
 def _text_of_chars(chars: list[dict]) -> str:
     parts = []
     horiz = [c for c in chars if orientation(c) == "h"]
@@ -354,7 +364,7 @@ def find_ruled_tables(page, chars: list[dict], profile: Profile, pno: int) -> li
         grid = []
         for ri, row in enumerate(t.rows):
             grid.append(
-                [None if cell is None else text_of_chars(assigned.get((ri, ci), [])).replace("\n", " ") for ci, cell in enumerate(row.cells)]
+                [None if cell is None else cell_text(assigned.get((ri, ci), [])) for ci, cell in enumerate(row.cells)]
             )
         nonempty_cols = max((sum(1 for c in r if c) for r in grid), default=0)
         if nonempty_cols < min_cols:
@@ -634,25 +644,61 @@ def find_gutters(rows: list[list[Word]], lo: float, hi: float, width: float, dep
                 if min_x1 <= x <= max_x0:
                     gapped[i] += 1
     scores = [g - 3 * c for g, c in zip(gapped, crossing)]
+    # Try the best position first. If it fails a check in _gutter_candidate (usually the gap
+    # between a number column and a title column in a table of contents, which
+    # can split more rows than the real gutter does), rule that band out and try
+    # the next best, a few times at most.
+    excluded = bytearray(n)
+    for _ in range(3):
+        g = _gutter_candidate(sub_rows, gapped, crossing, scores, excluded, x_start, lo, hi, min_side_chars)
+        if g is None or isinstance(g, float):
+            break
+        a, b = g
+        for i in range(a, b + 1):
+            excluded[i] = 1
+        g = None
+    if g is None:
+        return []
+    left_rows = [[w for w in r if w.x1 <= g] for r in rows]
+    right_rows = [[w for w in r if w.x0 >= g] for r in rows]
+    return (
+        find_gutters(left_rows, lo, g, width, depth + 1, min_side_chars)
+        + [g]
+        + find_gutters(right_rows, g, hi, width, depth + 1, min_side_chars)
+    )
+
+
+# A section number with a dash ("295-1101", "16-05"), not a plain number ("7.5404").
+_NUMBER_WORD = re.compile(r"^\d+[A-Za-z]?(?:[-\u2013]\d+(?:\.\d+)?[A-Za-z]?)+$")
+
+
+def _gutter_candidate(sub_rows, gapped, crossing, scores, excluded, x_start, lo, hi, min_side_chars):
+    """The next gutter position to try: a float if it passes every check, a
+    (first, last) index band to rule out if it fails one, or None when no
+    position is left worth trying."""
+    n = len(gapped)
+    idx = [i for i in range(n) if not excluded[i]]
+    if not idx:
+        return None
     # Prefer, among positions that nearly every row splits at cleanly, the one
     # nearest the middle of the range: real column gutters sit there, while the
     # gap between a number column and a title column inside a table of contents
     # can score just as well (or better, when a centered title crosses the gutter).
-    max_g = max(gapped)
+    max_g = max(gapped[i] for i in idx)
     allowed_cross = max(2, 0.05 * len(sub_rows))
-    near = [i for i in range(n) if max_g and gapped[i] >= 0.9 * max_g and crossing[i] <= allowed_cross]
+    near = [i for i in idx if max_g and gapped[i] >= 0.9 * max_g and crossing[i] <= allowed_cross]
     if near:
         mid = (lo + hi) / 2
         bi = min(near, key=lambda i: abs(x_start + i + 0.5 - mid))
         best = scores[bi]
         xs = [x_start + i + 0.5 for i in near if scores[i] == best]
     else:
-        best = max(scores)
-        bi = scores.index(best)
-        xs = [x_start + i + 0.5 for i, s in enumerate(scores) if s == best]
+        best = max(scores[i] for i in idx)
+        bi = next(i for i in idx if scores[i] == best)
+        xs = [x_start + i + 0.5 for i in idx if scores[i] == best]
     g_count, c_count = gapped[bi], crossing[bi]
     if g_count < 3 or g_count < 2.5 * c_count:
-        return []
+        return None
     runs, cur = [], [xs[0]]
     for x in xs[1:]:
         if x - cur[-1] <= 1.01:
@@ -664,6 +710,13 @@ def find_gutters(rows: list[list[Word]], lo: float, hi: float, width: float, dep
     target = x_start + bi + 0.5
     run = next((r for r in runs if r[0] <= target <= r[-1]), max(runs, key=len))
     g = (run[0] + run[-1]) / 2
+    # The band to rule out on failure: every position around g where rows split.
+    a = b = int(g - 0.5) - x_start
+    while a > 0 and not excluded[a - 1] and gapped[a - 1] > 0 and crossing[a - 1] <= c_count:
+        a -= 1
+    while b < n - 1 and not excluded[b + 1] and gapped[b + 1] > 0 and crossing[b + 1] <= c_count:
+        b += 1
+    band = (max(0, a), min(n - 1, b))
     # A gutter is a wide band of white space, not a coincidence of word spaces
     # in justified text: the median gap at g on gapped rows must be >= 18pt.
     gaps = []
@@ -673,7 +726,20 @@ def find_gutters(rows: list[list[Word]], lo: float, hi: float, width: float, dep
         if lw and rw and not any(w.x0 < g < w.x1 for w in r):
             gaps.append(min(rw) - max(lw))
     if not gaps or statistics.median(gaps) < 18:
-        return []
+        return band
+    # The gap between the numbers and the titles of a table of contents column
+    # is not a gutter: there, the word just left of g is a section number on
+    # most rows that split.
+    numbered = split = 0
+    for r in sub_rows:
+        lw = [w for w in r if w.x1 <= g]
+        rw = [w for w in r if w.x0 >= g]
+        if lw and rw and not any(w.x0 < g < w.x1 for w in r):
+            split += 1
+            if _NUMBER_WORD.match(max(lw, key=lambda w: w.x1).text):
+                numbered += 1
+    if split and numbered > 0.5 * split:
+        return band
     # Real text on both sides, not a short column of numbers or labels:
     # average text length per row on each side, over rows with text on that side.
     left_len = right_len = left_rows_n = right_rows_n = 0
@@ -689,14 +755,8 @@ def find_gutters(rows: list[list[Word]], lo: float, hi: float, width: float, dep
             right_rows_n += 1
             right_len += sum(len(w.text) + 1 for w in rw)
     if not left_rows_n or not right_rows_n or left_len / left_rows_n < min_side_chars or right_len / right_rows_n < min_side_chars:
-        return []
-    left_rows = [[w for w in r if w.x1 <= g] for r in rows]
-    right_rows = [[w for w in r if w.x0 >= g] for r in rows]
-    return (
-        find_gutters(left_rows, lo, g, width, depth + 1, min_side_chars)
-        + [g]
-        + find_gutters(right_rows, g, hi, width, depth + 1, min_side_chars)
-    )
+        return band
+    return float(g)
 
 
 def _spans_gutter(words: list[Word], gutters: list[float]) -> bool:

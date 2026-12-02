@@ -90,13 +90,40 @@ def join_hyphen(left: str, right: str, vocab: Counter, stats: Stats) -> tuple[st
     if ch > cj:
         stats.hyphen_kept += 1
         return left + right, True
+    # Neither form appears anywhere else in the document.
     stats.hyphen_uncertain += 1
     last = re.split(r"[^A-Za-z]", stem)[-1].lower()
-    if last in COMPOUND_PREFIXES:
+    first = re.split(r"[^A-Za-z]", rcore)[0]
+    if "-" in core(stem) or "-" in rcore:
+        # Part of a longer compound: "up-to-" + "date", "mother-" + "in-law".
+        stats.hyphen_kept += 1
+        return left + right, True
+    if rcore in SUSPENDED_JOINERS and _known(last, vocab):
+        # A suspended hyphen: "public- and private-sector".
+        stats.hyphen_kept += 1
+        return left + " " + right, False
+    if (_known(last, vocab) or last in COMPOUND_PREFIXES) and _known(first, vocab):
+        # Two words the document uses on their own: "fixed-" + "location",
+        # "hair-" + "related", "pre-" + "existing". A broken word has a part
+        # that is not a word ("pre-" + "sented", "provi-" + "sions").
         stats.hyphen_kept += 1
         return left + right, True
     stats.hyphen_joined += 1
     return stem + right, True
+
+
+# A word after a line-end hyphen that marks a suspended hyphen ("public- and").
+SUSPENDED_JOINERS = {"and", "or", "nor"}
+
+
+def _known(word: str, vocab: Counter) -> bool:
+    """A word the document uses on its own at least twice. A two-letter
+    fragment ("de", "co") counts only if it is a common short word."""
+    if len(word) < 2:
+        return False
+    if len(word) == 2 and word not in {"in", "on", "by", "up", "to", "of", "at"}:
+        return False
+    return vocab.get(word, 0) >= 2
 
 
 # ---------------------------------------------------------------------------
@@ -146,6 +173,10 @@ def starts_new(prev: Line | None, cur: Line, section_rx: "SectionRule | re.Patte
         return True
     size = cur.size
     first_w = cur.words[0]
+    if prev.text.count("[") > prev.text.count("]") and cur.text.count("]") > cur.text.count("["):
+        # The line closes a bracketed note the previous line opened
+        # ("... s. 78-6.5, [s." / "78-6.5 will be effective ...]"): not a heading.
+        return False
     if isinstance(section_rx, SectionRule):
         if section_rx.number_index([(w.text, w.bold) for w in cur.words[:2]]) is not None:
             return True
@@ -264,7 +295,7 @@ def extract_tocs(lines: list[Line], profile: Profile, warnings: list[str]) -> li
             rows: list[list[str]] = []
             pages = [l.page]
             j = i + 1 if labeled else i
-            after_sub = False
+            after_sub = 0
             while j < len(lines):
                 c = lines[j]
                 if c.table is not None:
@@ -277,18 +308,21 @@ def extract_tocs(lines: list[Line], profile: Profile, warnings: list[str]) -> li
                     break
                 if entry_rx.match(t) and t.startswith("SUBCHAPTER") and _subchapter_starts_body(lines, j, sec_rx, entry_rx):
                     break
+                caps = t.upper() == t and re.search(r"[A-Z]{3}", t) and len(t) < 60
                 if entry_rx.match(t):
                     m = re.match(r"^(SUBCHAPTER \d+[A-Z]?|\S+)\s*(.*)$", t)
                     rows.append([m.group(1), m.group(2)])
-                    after_sub = t.startswith("SUBCHAPTER")
-                elif rows and after_sub:
-                    rows[-1][1] = (rows[-1][1] + " " + t).strip()
-                    after_sub = False
-                elif t.upper() == t and re.search(r"[A-Z]{3}", t) and len(t) < 60 and not first.bold:
+                    after_sub = 3 if t.startswith("SUBCHAPTER") else 0
+                elif rows and after_sub and (caps or not rows[-1][1]):
+                    # Subchapter title lines: "SUBCHAPTER 6" / "MECHANICAL HEATING AND" /
+                    # "ELECTRICAL REQUIREMENTS".
+                    rows[-1][1] = _continue_cell(rows[-1][1], t)
+                    after_sub -= 1
+                elif caps and (not first.bold or _label_before_entry(lines, j, entry_rx)):
                     # Group label inside a TOC, e.g. "CITY ATTORNEY".
                     rows.append(["", t])
                 elif rows and (c.x0 > c.zone_left + 10 or (len(t) < 45 and not first.bold)):
-                    rows[-1][1] = (rows[-1][1] + " " + t).strip()
+                    rows[-1][1] = _continue_cell(rows[-1][1], t)
                 else:
                     break
                 if c.page not in pages:
@@ -365,6 +399,49 @@ def extract_row_tables(lines: list[Line], profile: Profile, warnings: list[str])
         out.append(l)
         i += 1
     return out
+
+
+def _continue_cell(cell: str, more: str) -> str:
+    """Add a continuation line to a cell. After a hyphen at the line end the
+    line break is kept, for repair_table_hyphens."""
+    if re.search(r"[A-Za-z]-$", cell) and re.match(r"[A-Za-z]", more):
+        return cell + "\n" + more
+    return (cell + " " + more).strip()
+
+
+def repair_table_hyphens(tables: list[Table], vocab: Counter, stats: Stats, dehyphenate: bool = True) -> None:
+    """Join or keep each hyphen at a line end inside table text (marked by a
+    line break right after it), with the same rule as body text. Without
+    dehyphenation the line break becomes a space, as in body text."""
+
+    def fix(text: str) -> str:
+        if "\n" not in text:
+            return text
+        if dehyphenate:
+            text = _HYPHEN_BREAK.sub(lambda m: join_hyphen(m.group(1), m.group(2), vocab, stats)[0], text)
+        return text.replace("\n", " ")
+
+    for t in tables:
+        t.title = fix(t.title)
+        t.notes = [fix(n) for n in t.notes]
+        t.header = [fix(c) for c in t.header]
+        t.rows = [[fix(c) for c in r] for r in t.rows]
+
+
+_HYPHEN_BREAK = re.compile(r"(\S+-)\n(\S+)")
+
+
+def _label_before_entry(lines: list[Line], j: int, entry_rx: re.Pattern) -> bool:
+    """A bold all-caps line inside a TOC is a group label ("LICENSING") when the
+    next line that is not another label is a TOC entry."""
+    for l in lines[j + 1 : j + 4]:
+        if l.table is not None or not l.words:
+            return False
+        if entry_rx.match(l.text) and not l.words[0].bold:
+            return True
+        if l.text.upper() != l.text:
+            return False
+    return False
 
 
 def _looks_like_toc(lines: list[Line], i: int, entry_rx: re.Pattern) -> bool:
@@ -508,7 +585,11 @@ def classify(paras: list[Para], profile: Profile, warnings: list[str], stats: St
                 # 20 words, else the heading is just the number.
                 n = idx + 1
                 closed = False
-                while n < len(words) and (words[n][1] or not srule.need_bold) and not SUBSECTION_WORD.match(words[n][0]):
+                while (
+                    n < len(words)
+                    and (words[n][1] or not srule.need_bold)
+                    and (not SUBSECTION_WORD.match(words[n][0]) or _title_goes_on(words, n, idx))
+                ):
                     n += 1
                     if _closes_title(words[n - 1][0]):
                         closed = True
@@ -565,6 +646,20 @@ def classify(paras: list[Para], profile: Profile, warnings: list[str], stats: St
 
 
 TITLE_ABBREV = {"wis", "stats", "st", "no", "nos", "co", "inc", "ch", "sec", "s", "ss", "adm", "dept", "vs", "mr", "mrs", "dr", "ave", "u.s", "e.g", "i.e", "etc", "sub", "par", "subd", "art", "ord"}
+
+
+# Words a title cannot end on, so a number after them belongs to the title
+# ("... Persons Under" / "18.").
+OPEN_TITLE_WORDS = {"of", "under", "over", "than", "after", "before", "since", "to", "in", "and", "or", "the", "from", "for", "by", "with", "at", "on"}
+
+
+def _title_goes_on(words: list[tuple[str, bool]], n: int, idx: int) -> bool:
+    """A number such as "18." or "1914." that would look like a subsection
+    marker but finishes a title broken after "Under", "of" or "January 1,"."""
+    if n <= idx + 1 or not re.fullmatch(r"\d{1,4}\.", words[n][0]):
+        return False
+    prev = words[n - 1][0]
+    return prev.endswith(",") or prev.lower() in OPEN_TITLE_WORDS
 
 
 def _closes_title(word: str) -> bool:
