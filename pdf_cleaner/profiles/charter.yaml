@@ -33,6 +33,10 @@ footer:
     # The closing dash is sometimes missing: "11/22/2016 -602" (survey: V1 p486)
     - '^\d{1,2}/+\d{1,2}/+\d{2,4}\s+-\s*[\divxlc]+[A-Za-z]?\s*-?$'
     - '^-\s*[\divxlc]+[A-Za-z]?\s*-$'
+    # One dash missing, or a typo in the date (found by the source line check):
+    # "-10a 4/13/2010", "921- 6/11/2024", "-591- 76/2016", "10/10/2023 70f"
+    - '^(?:-\s*[\divxlc]+[A-Za-z]?\s*-?|[\divxlc]+[A-Za-z]?\s*-)\s+\d{1,2}/+(?:\d{1,2}/+)?\d{2,4}$'
+    - '^\d{1,2}/+\d{1,2}/+\d{2,4}\s+[\divxlc]+[A-Za-z]?$'
     # Front matter roman numeral page numbers: "v", "vi"
     - '^[ivxlc]+$'
     # Date and page number on separate rows: "3/20/2012" then "-332-"
@@ -43,8 +47,11 @@ footer:
 source_line:
   enabled: true
   page_label:
-    - '^-\s*([\divxlc]+[A-Za-z]?)\s*-'
-    - '\s-\s*([\divxlc]+[A-Za-z]?)\s*-?$'
+    # Number first: "-72- 11/21/2023", "-10a 4/13/2010", "921- 6/11/2024", "-332-"
+    - '^-?\s*([\divxlc]+[A-Za-z]?)\s*-?\s+\d{1,2}/'
+    - '^-\s*([\divxlc]+[A-Za-z]?)\s*-$'
+    # Date first: "11/21/2023 -73-", "9/19/2023 - 360 -", "11/22/2016 -602", "10/10/2023 70f"
+    - '\d{2,4}\s+-?\s*([\divxlc]+[A-Za-z]?)\s*-?$'
     - '^([ivxlc]+)$'
   revised:
     - '(\d{1,2}/+\d{1,2}/+\d{2,4})'

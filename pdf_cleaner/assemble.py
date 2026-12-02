@@ -643,8 +643,8 @@ def section_pages(els: list[Element]) -> dict[int, list[int]]:
 
 def source_line(pages: list[int], info: dict[int, tuple[str | None, str | None]]) -> tuple[str, list[str], list[str]]:
     """'[SOURCE pp. 72-73 | revised 11/21/2023]'. Printed labels in page order;
-    consecutive numeric labels on consecutive PDF pages become a range. A page
-    with no printed number is given as 'PDF p. N'. Returns the line, the labels
+    consecutive numeric labels on consecutive PDF pages become a range. Pages
+    with no printed number follow as 'PDF p. N'. Returns the line, the labels
     and the revision dates."""
     labels: list[str] = []
     items: list[str] = []
@@ -677,8 +677,15 @@ def source_line(pages: list[int], info: dict[int, tuple[str | None, str | None]]
         d = (info.get(pg) or (None, None))[1]
         if d and d not in dates:
             dates.append(d)
-    single = len(items) == 1 and "-" not in items[0] and not items[0].startswith("PDF p.")
-    where = items[0] if len(items) == 1 and items[0].startswith("PDF p.") else ("p. " if single else "pp. ") + ", ".join(items)
+    printed = [i for i in items if not i.startswith("PDF p. ")]
+    unprinted = [i[len("PDF p. "):] for i in items if i.startswith("PDF p. ")]
+    parts = []
+    if printed:
+        single = len(printed) == 1 and "-" not in printed[0]
+        parts.append(("p. " if single else "pp. ") + ", ".join(printed))
+    if unprinted:
+        parts.append("PDF p. " + ", ".join(unprinted))
+    where = "; ".join(parts)
     line = f"[SOURCE {where}" + (f" | revised {', '.join(dates)}" if dates else "") + "]"
     return line, labels, dates
 

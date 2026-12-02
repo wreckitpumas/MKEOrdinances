@@ -108,7 +108,8 @@ def test_source_line_formats():
     assert source_line([1], info)[0] == "[SOURCE p. 38 | revised 1/1/2000]"
     assert source_line([1, 2, 3], info)[0] == "[SOURCE pp. 38, 38a, 39 | revised 1/1/2000]"
     assert source_line([4], info)[0] == "[SOURCE PDF p. 4]"
-    assert source_line([3, 4], info)[0] == "[SOURCE pp. 39, PDF p. 4]"
+    assert source_line([3, 4], info)[0] == "[SOURCE p. 39; PDF p. 4]"
+    assert source_line([4, 5], info)[0] == "[SOURCE p. 41; PDF p. 4 | revised 2//2/2002]"
     # Labels that skip a number are not a range.
     assert source_line([3, 5], info)[0] == "[SOURCE pp. 39, 41 | revised 2//2/2002]"
 
