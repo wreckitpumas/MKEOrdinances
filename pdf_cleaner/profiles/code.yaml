@@ -78,6 +78,13 @@ columns:
   min_side_chars: 10
 
 headings:
+  # Volume title and index title lines become level 1 headings, so the index at the
+  # end of a volume (V2 "MILWAUKEE CODE OF ORDINANCES", V3 "INDEX") is not counted
+  # as part of the last section (found by the SOURCE line page spans).
+  bold_lines:
+    - level: 1
+      line: '^(?:MILWAUKEE CODE OF ORDINANCES|INDEX)$'
+      require_bold: false
   # Bold "59-11." followed by a bold title. The heading is the bold run.
   section:
     # The period after the number is optional: a few headings omit it
