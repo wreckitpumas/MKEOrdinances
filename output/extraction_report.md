@@ -9,9 +9,9 @@ Table model step: off (--no-llm or no API key). Model setting: `claude-haiku-5-5
 | 2026-Positions-Ordinance-11.04.26 | 138 | 108 | 0 | 0 / 0 | 0 | 0 |
 | 2026-Salary-Ordinance-11.04.26 | 161 | 238 | 795 | 0 / 0 | 0 | 0 |
 | Master-Charter | 342 | 396 | 26 | 404 / 3 | 4 | 0 |
-| Master-V1 | 675 | 1065 | 55 | 42 / 44 | 29 | 0 |
-| Master-V2 | 624 | 453 | 87 | 0 / 28 | 85 | 0 |
-| Master-V3 | 364 | 397 | 33 | 0 / 30 | 20 | 0 |
+| Master-V1 | 675 | 1065 | 55 | 44 / 44 | 29 | 0 |
+| Master-V2 | 624 | 453 | 87 | 0 / 28 | 82 | 0 |
+| Master-V3 | 364 | 397 | 33 | 0 / 30 | 19 | 0 |
 
 Lost chars: alphanumeric characters in the PDF text layer (after removing running headers, footers and blank-page notes) that do not appear in the output. 0 means nothing was dropped.
 
@@ -25,10 +25,10 @@ Checked with pdftotext and lenient patterns, not the cleaner's own heading detec
 | 2026-Salary-Ordinance-11.04.26 | 245 | 0 | 0 / 0 / 0 | 0 | 0 | 480 (0) |
 | Master-Charter | 394 | 0 | 0 / 0 / 60 | 0 | 0 | 703 (0) |
 | Master-V1 | 1031 | 0 | 0 / 0 / 657 | 0 | 0 | 1426 (1) |
-| Master-V2 | 446 | 0 | 0 / 0 / 251 | 0 | 0 | 1402 (0) |
-| Master-V3 | 370 | 0 | 0 / 3 / 368 | 0 | 0 | 757 (0) |
+| Master-V2 | 446 | 0 | 0 / 0 / 251 | 0 | 0 | 1405 (0) |
+| Master-V3 | 370 | 0 | 0 / 3 / 368 | 0 | 0 | 758 (0) |
 
-- **Master-V1: 1 removed line(s) look like content**; see `Master-V1_removed_lines_2026-12-01.txt` (lines marked SUSPICIOUS).
+- **Master-V1: 1 removed line(s) look like content**; see `Master-V1_removed_lines_2026-12-02.txt` (lines marked SUSPICIOUS).
 
 ## History notes
 
@@ -36,8 +36,8 @@ Checked with pdftotext and lenient patterns, not the cleaner's own heading detec
 - **2026-Salary-Ordinance-11.04.26**: the survey found no history notes in this document, so none are expected.
 - **Master-Charter**: 281 sections have their own history note; 48 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 67 have neither.
   - Sections with no history note: 1-01, 3-02, 3-03, 3-04, 3-06, 3-16.5, 3-27, 3-30, 4-10, 4-12, 4-14, 4-15, 4-18, 4-19, 4-24, 4-27, 4-32, 5-09, 7-15, 7-31, 10-01, 11-06, 11-15, 11-19, 11-26, 11-27, 11-38, 12-01, 12-07, 12-09, 12-10, 12-12, 12-13, 12-14, 12-16, 12-19, 12-20, 12-22, 12-27, 13-09 (and 27 more; full list in the manifest)
-- **Master-V1**: 31 sections have their own history note; 1031 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 5 have neither.
-  - Sections with no history note: 73-1, 73-12, 82-3, 82-6, 82-12
+- **Master-V1**: 33 sections have their own history note; 1031 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 3 have neither.
+  - Sections with no history note: 73-1, 82-6, 82-12
 - **Master-V2**: 0 sections have their own history note; 439 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 14 have neither.
   - Sections with no history note: 239-1, 239-2, 239-3, 239-4, 239-5, 239-6, 239-7, 78-6.5, 239-8, 239-9, 239-10, 239-11, 239-12, 239-13
 - **Master-V3**: 0 sections have their own history note; 397 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 0 have neither.
@@ -79,8 +79,8 @@ Checked with pdftotext and lenient patterns, not the cleaner's own heading detec
 | 2026-Salary-Ordinance-11.04.26 | 218159 / 218159 | 25654 | 192505 | 0 | 0 |
 | Master-Charter | 1126825 / 1126600 | 12981 | 1113844 | 0 | 0 |
 | Master-V1 | 2015992 / 2015992 | 25304 | 1990688 | 0 | 0 |
-| Master-V2 | 1649309 / 1649298 | 22829 | 1626480 | 0 | 0 |
-| Master-V3 | 925270 / 925265 | 12365 | 912905 | 0 | 0 |
+| Master-V2 | 1649309 / 1649298 | 22858 | 1626451 | 0 | 0 |
+| Master-V3 | 925270 / 925265 | 12376 | 912894 | 0 | 0 |
 
 ### Spot checks (5 random sections and 3 random tables per PDF, compared with pdftotext page text)
 

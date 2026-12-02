@@ -1,3 +1,5 @@
+[NOTE] Each section heading is followed by a [SOURCE] line added by the cleaning tool. It gives the page number(s) printed on the source PDF pages that hold the section and, where the page shows one, the date that page was last revised (replaced). A revised date is not the effective date of the section; amendment history is in the [HISTORY] lines where the source has them.
+
 2026 POSITIONS ORDINANCE
 Effective from and after December 21, 2025 (Pay Period 1, 2026)
 UPDATED THROUGH 11/4/26 COMMON COUNCIL MEETING
@@ -15,8 +17,10 @@ The Mayor and Common Council of the City of Milwaukee do ordain as follows:
 Section 1. The following shall be the offices and positions in the various departments, bureaus, boards and commissions in the City Service under control of the Common Council of the City of Milwaukee:
 
 ## DEPARTMENT OF ADMINISTRATION
+[SOURCE p. 1]
 
 ## OFFICE OF THE DIRECTOR
+[SOURCE pp. 1-2]
 Administration Director (B)(Y)(CCR) .... 1
 Administration Deputy Director (Y) .... 1
 Program Assistant III .... 1
@@ -51,8 +55,10 @@ Office Assistant III .... 1
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## DEPARTMENT OF ADMINISTRATION
+[SOURCE p. 3]
 
 ## BUDGET AND MANAGEMENT DIVISION
+[SOURCE p. 3]
 Budget and Management Director (V)(Y)(FT)(VRF)(CCR) .... 1
 Budget and Fiscal Policy Operations Manager (Y) .... 1
 Budget and Fiscal Policy Manager .... 3
@@ -66,8 +72,10 @@ Administrative Specialist-Senior .... 1
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## DEPARTMENT OF ADMINISTRATION
+[SOURCE p. 4]
 
 ## ENVIRONMENTAL COLLABORATION OFFICE
+[SOURCE p. 4]
 Environmental Sustainability Director (X)(Y)(CP) .... 1
 Environmental Sustainability Program Manager (X)(Y)(BPS) .... 2
 Environmental Sustainability Program Coordinator (X)(Y)(HHP) .... 1
@@ -90,8 +98,10 @@ Graduate Intern (0.20 FTE) .... 2
 (HHP) Funded through 11/30/2028 unless the Healthy Homes Production grant is extended.
 
 ## DEPARTMENT OF ADMINISTRATION
+[SOURCE p. 5]
 
 ## COMMUNITY DEVELOPMENT GRANTS ADMINISTRATION DIVISION
+[SOURCE pp. 5-6]
 Block Grant Director (X)(Y)(CBG)(CCR)(HOME)(HOPW) .... 1
 Associate Director (X)(Y)(CBG)(ESG)(HOME) .... 1
 Grant Compliance Manager (X)(Y)(COC) .... 1
@@ -119,8 +129,10 @@ Technical Communications Specialist (X)(Y) .... 1
 (HOPW) To terminate upon expiration of the Housing Opportunities for Persons With AIDS (HOPWA) Grant unless the grant agreement is renewed.
 
 ## DEPARTMENT OF ADMINISTRATION
+[SOURCE p. 7]
 
 ## PURCHASING DIVISION
+[SOURCE p. 7]
 Administrative Services
 City Purchasing Director (Y)(CCR) .... 1
 Administrative Specialist-Senior (Y) .... 1
@@ -138,8 +150,10 @@ Business Analyst – Senior (ERP) .... 1
 (ERP) Position Authority will be eliminated at the end of 2026 unless otherwise authorized by the Common Council.
 
 ## DEPARTMENT OF ADMINISTRATION
+[SOURCE p. 8]
 
 ## INTERGOVERNMENTAL RELATIONS DIVISION
+[SOURCE p. 8]
 Legislative Liaison Director (C)(X)(Y)(CCR) .... 1
 Government Relations Manager – Senior (X)(Y) .... 1
 Administrative Services Coordinator .... 1
@@ -149,8 +163,10 @@ Administrative Services Coordinator .... 1
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## DEPARTMENT OF ADMINISTRATION
+[SOURCE p. 9]
 
 ## INFORMATION AND TECHNOLOGY MANAGEMENT DIVISION
+[SOURCE pp. 9-11]
 Policy and Administration Section
 Chief Information Officer (Y)(A)(B)(CCR) .... 1
 ITMD Policy and Administration Manager (Y) .... 1
@@ -205,6 +221,7 @@ Unified Call Center Representative 3 (E) .... 21
 (ERP) Position Authority will be eliminated at the end of 2026 unless otherwise authorized by the Common Council.
 
 ## ASSESSOR'S OFFICE
+[SOURCE pp. 11-12]
 Commissioner of Assessments (Y)(CCR) .... 1
 Systems and Administration Division
 Business Systems Manager .... 1
@@ -236,6 +253,7 @@ Member, Board of Review (Y) .... 9
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## CITY ATTORNEY
+[SOURCE pp. 13-14]
 City Attorney (B)(C)(E)(P)(Y) .... 1
 Deputy City Attorney (A)(Y) .... 4
 Business Finance Manager (Y) .... 1
@@ -271,8 +289,10 @@ positions.
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF CITY DEVELOPMENT
+[SOURCE p. 15]
 
 ## GENERAL MANAGEMENT AND POLICY DEVELOPMENT DECISION UNIT
+[SOURCE pp. 15-18]
 Office of the Commissioner
 Member, Redevelopment Authority .... 7
 Commissioner-City Development (B)(D)(O)(T)(X)(Y) .... 1
@@ -361,8 +381,10 @@ Human Resources Administration Manager .... 1
 (PROH) To expire 6/30/2028 unless the Pathways to Remove Obstacles to Housing grant is extended.
 
 ## DEPARTMENT OF CITY DEVELOPMENT
+[SOURCE p. 19]
 
 ## PUBLIC HOUSING PROGRAMS DECISION UNIT
+[SOURCE p. 19]
 Family Housing Unit
 HVAC Maintenance Technician 1 (X) .... 2
 Elderly and Disabled Housing
@@ -370,6 +392,7 @@ HVAC Maintenance Technician 1 (X) .... 1
 (X) Private automobile allowance may be paid pursuant to section 350-183 of the Milwaukee Code.
 
 ## CITY TREASURER
+[SOURCE pp. 20-21]
 Executive Office
 City Treasurer (B)(Y) .... 1
 Deputy City Treasurer (Y) .... 1
@@ -403,11 +426,13 @@ Teller – Bilingual (Y) .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## COMMON COUNCIL-CITY CLERK
+[SOURCE p. 22]
 Council Member (X)(Y) .... 15
 City Clerk (C)(D)(Y) .... 1
 Deputy City Clerk (Y) .... 1
 
 ### CENTRAL ADMINISTRATION DIVISION
+[SOURCE pp. 22-23]
 Inspector General .... 1
 Government Relations Manager-Senior (F)(Y) .... 1
 Government Relations Manager (Y) .... 1
@@ -437,6 +462,7 @@ Staff Assistant .... 2
 Staff Assistant (E) .... 2
 
 ### MUNICIPAL RESEARCH CENTER
+[SOURCE p. 23]
 City Records Center
 Document Services Manager (Y) .... 1
 Document Services Supervisor (Y) .... 2
@@ -449,6 +475,7 @@ Senior Planner (X) .... 2
 Graduate Intern .... 2
 
 ### PUBLIC INFORMATION DIVISION
+[SOURCE p. 23]
 Public Relations Section
 Public Information Manager .... 1
 Public Relations Supervisor .... 1
@@ -459,6 +486,7 @@ City Channel Manager .... 1
 City Channel Production Specialist 3 .... 3
 
 ### LICENSE DIVISION
+[SOURCE pp. 23-24]
 License Division Manager (Y) .... 1
 License Division Assistant Manager (Y) .... 1
 License Division Supervisor (Y) .... 1
@@ -470,6 +498,7 @@ License Specialist II (Y) .... 4
 License Specialist II (E)(Y) .... 1
 
 ### LEGISLATIVE REFERENCE BUREAU DIVISION
+[SOURCE p. 24]
 Legislative Reference Bureau Manager .... 1
 Legislative Research Supervisor .... 1
 Legislative and Fiscal Services Specialist .... 6
@@ -480,6 +509,7 @@ Office of African American Affairs
 Community Plan Manager .... 1
 
 ### AUXILIARY POSITIONS
+[SOURCE pp. 24-25]
 Office of Youth Engagement
 Program Assistant I .... 1
 Program Assistant I (0.50 FTE) .... 1
@@ -493,6 +523,7 @@ Program Assistant I (0.50 FTE) .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF COMMUNITY WELLNESS AND SAFETY
+[SOURCE p. 26]
 Community Wellness and Safety Director .... 1
 Community Wellness and Safety Deputy Director .... 1
 Administrative Assistant IV (RST) .... 1
@@ -511,6 +542,7 @@ Community Outreach Specialist (DOL) .... 1
 (RST) 2025-2026 ReCAST grant: Positions shall expire 9/29/2026 unless the ReCAST grant, available from the U.S. Department of Health and Human Services is extended.
 
 ## DEPARTMENT OF COMPLIANCE AND ENGAGEMENT
+[SOURCE p. 27]
 Compliance and Engagement Director (CCR) .... 1
 Compliance and Engagement Deputy Director .... 1
 Equal Rights Commissioner (Y) .... 7
@@ -530,6 +562,7 @@ OEI Grant Specialist .... 1
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## COMPTROLLER
+[SOURCE pp. 28-30]
 Comptroller (C)(Y)(FB) .... 1
 Deputy Comptroller (Y) .... 1
 Administration Division
@@ -589,12 +622,14 @@ City Payroll Specialist (ERP) .... 1
 (ERP) Position Authority will be eliminated at the end of 2026 unless otherwise authorized by the Common Council.
 
 ## DEFERRED COMPENSATION PLAN
+[SOURCE p. 31]
 Executive Director (Y) .... 1
 Deferred Compensation Plan Coordinator .... 1
 Deferred Compensation Plan Services Assistant .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## ELECTION COMMISSION
+[SOURCE p. 32]
 Commissioner of Election (B)(Y) .... 3
 Election Commission - Executive Director (Y)(CCR) .... 1
 Permanent Staff
@@ -621,6 +656,7 @@ Election Inspector (0.26 FTE) .... 2,300
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## DEPARTMENT OF EMERGENCY COMMUNICATIONS
+[SOURCE p. 34]
 Emergency Communications Director (X) .... 1
 Emergency Communications Deputy Director (X) .... 1
 Emergency Communications Project Manager .... 1
@@ -646,8 +682,10 @@ Emergency Communications Operations Analyst – Senior .... 1
 (X) Private automobile allowance may be paid pursuant to Section 350-183 of the Milwaukee Code.
 
 ## DEPARTMENT OF EMPLOYEE RELATIONS
+[SOURCE p. 35]
 
 ## ADMINISTRATION DIVISION
+[SOURCE p. 35]
 Employee Relations Director (E)(F)(G)(Y)(CCR) .... 1
 Administrative Support Specialist .... 1
 City Service Commissioner (Y) .... 5
@@ -659,8 +697,10 @@ Marketing and Communications Officer .... 1
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## DEPARTMENT OF EMPLOYEE RELATIONS
+[SOURCE p. 36]
 
 ## EMPLOYEE BENEFITS DIVISION
+[SOURCE p. 36]
 Employee Benefits Director (Y)(CCR) .... 1
 Employee Assistance and Resource Coordinator .... 1
 Benefits and Wellness Supervisor .... 1
@@ -684,8 +724,10 @@ Human Resources Analyst (ERP) .... 1
 (ERP) Position Authority will be eliminated at the end of 2026 unless otherwise authorized by the Common Council.
 
 ## DEPARTMENT OF EMPLOYEE RELATIONS
+[SOURCE p. 37]
 
 ## OPERATIONS DIVISION
+[SOURCE pp. 37-38]
 Employee Relations and Compliance
 Labor Negotiator (X)(Y)(CCR) .... 1
 Human Resources Compliance Officer (Y) .... 1
@@ -721,6 +763,7 @@ HRIS Auditor (ERP) .... 2
 (ERP) Position Authority will be eliminated at the end of 2026 unless otherwise authorized by the Common Council.
 
 ## EMPLOYES' RETIREMENT SYSTEM
+[SOURCE pp. 39-40]
 Employes' Retirement System-Executive Director (Y) .... 1
 Chief Investment Officer (Y) .... 1
 Human Resources Administration Manager .... 1
@@ -766,6 +809,7 @@ Member, ERS Annuity and Pension Board (Y) .... 8
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## FIRE AND POLICE COMMISSION
+[SOURCE pp. 41-42]
 Office of Executive Director
 Fire and Police Commission Executive Director (A)(X)(Y)(CCR) .... 1
 Fire and Police Commission Deputy Director (X)(Y) .... 1
@@ -800,8 +844,10 @@ Emergency Management Director (X)(Y)(CCR) .... 1
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## FIRE DEPARTMENT
+[SOURCE p. 43]
 
 ## OPERATIONS BUREAU DECISION UNIT
+[SOURCE p. 43]
 Firefighting Division and Special Operations Division
 Assistant Fire Chief (Y) .... 1
 Special Operations
@@ -824,8 +870,10 @@ Fire Lieutenant .... 5
 (BW) To expire 7/31/2027 unless the BioWatch Grant Program Grant, is extended.
 
 ## FIRE DEPARTMENT
+[SOURCE p. 44]
 
 ## SUPPORT SERVICES BUREAU DECISION UNIT
+[SOURCE pp. 44-45]
 Fire Chief (Y) .... 1
 Fire Medical Officer .... 1
 Assistant Fire Chief (Y) .... 1
@@ -873,8 +921,10 @@ Youth Carpenter Apprentice (0.5 FTE) .... 2
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## FIRE DEPARTMENT
+[SOURCE p. 46]
 
 ## EMS/TRAINING/EDUCATION BUREAU DECISION UNIT
+[SOURCE pp. 46-47]
 Assistant Fire Chief (Y) .... 1
 Recruitment Director .... 1
 Firefighter/Fire Paramedic (H) .... 1
@@ -912,8 +962,10 @@ Performance and Training Physical Therapist .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## HEALTH DEPARTMENT
+[SOURCE p. 48]
 
 ## OFFICE OF THE COMMISSIONER AND HEALTH ADMINISTRATION
+[SOURCE pp. 48-49]
 Commissioners Office
 Commissioner - Health (F)(G)(X)(Y)(CCR) .... 1
 Administrative Assistant IV (X) .... 1
@@ -958,8 +1010,10 @@ Member, Board of Health (Y) .... 9
 (PHI) To expire 11/30/2027 unless the CDC Public Health Infrastructure grant is extended.
 
 ## HEALTH DEPARTMENT
+[SOURCE p. 50]
 
 ## POLICY, INNOVATION & ENGAGEMENT DIVISION
+[SOURCE pp. 50-51]
 Deputy Commissioner of Policy, Innovation and Equity (X)(Y) .... 1
 Administrative Assistant III (X) .... 1
 Research and Policy Coordinator (PHI) .... 1
@@ -997,8 +1051,10 @@ Community Outreach Specialist (X)(ODR) .... 1
 (CFWR) Position provides 0.10FTE match for each of two years as match for the Compost and Food Waste Reduction cooperative agreement through 5/30/26 unless the agreement is extended by the FDA.
 
 ## HEALTH DEPARTMENT
+[SOURCE p. 52]
 
 ## FAMILY & COMMUNITY HEALTH DIVISION
+[SOURCE pp. 52-53]
 Deputy Commissioner of Family & Community Health (X)(Y) .... 1
 Family and Community Health Director (X)(Y)(MCH)(NBS) .... 1
 Empowering Families of Milwaukee (EFM)
@@ -1043,8 +1099,10 @@ Community Health Dietitian 2 (X)(E)(WIC) .... 5
 (FFHV) To expire 9/30/2026 unless the Family Foundations Comprehensive Home Visiting grant is extended. Partially funds one Men’s Health Manager.
 
 ## HEALTH DEPARTMENT
+[SOURCE p. 54]
 
 ## CLINICAL SERVICES DIVISION
+[SOURCE pp. 54-57]
 Deputy Commissioner of Clinical Services (X)(Y) .... 1
 Public Health Nursing Administrator (X)(Y) .... 1
 Public Health Nurse 3 (G)(X) .... 2
@@ -1131,8 +1189,10 @@ Public Health Nurse – Leader (G)(X)(WWP) .... 1
 (STDA) To expire 02/28/2027 unless the STD Infertility Prevention grant is extended.
 
 ## HEALTH DEPARTMENT
+[SOURCE p. 58]
 
 ## ENVIRONMENTAL HEALTH DIVISION
+[SOURCE pp. 58-59]
 Deputy Commissioner of Environmental Health (X)(Y)(HUD2) .... 1
 Program Assistant II (X) .... 1
 Emergency Response Preparation
@@ -1185,8 +1245,10 @@ Program Assistant I (X) .... 2
 (PHEP) To expire 6/30/2027 unless the Public Health Emergency Preparedness grant is extended.
 
 ## LIBRARY
+[SOURCE p. 60]
 
 ## ADMINISTRATIVE SERVICES DECISION UNIT
+[SOURCE p. 60]
 Administration Bureau
 Milwaukee Public Library Director (Q)(X)(Y)(CCR) .... 1
 Administrative Assistant IV .... 1
@@ -1205,8 +1267,10 @@ Temporary Community Education Assistant (M)(X) .... 1
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## LIBRARY
+[SOURCE p. 61]
 
 ## OPERATIONS DECISION UNIT
+[SOURCE pp. 61-62]
 Operations Division
 Deputy Library Director (X)(Y) .... 1
 Human Resources Section
@@ -1254,8 +1318,10 @@ Library Security Guard (L) .... 2
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## LIBRARY
+[SOURCE p. 63]
 
 ## IT, TECHNICAL SERVICES, & COLLECTIONS DECISION UNIT
+[SOURCE pp. 63-64]
 Associate Library Director (X)(Y) .... 1
 Acquisitions, Serials, & Interlibrary Loan Services Section
 Library Services Manager (X)(Y) .... 1
@@ -1287,8 +1353,10 @@ IT Support Associate (X) .... 1
 (ILL) Positions partially funded by an Interlibrary Loan Services grant from the State of Wisconsin Department of Public Instruction & Milwaukee County Federated Library System
 
 ## LIBRARY
+[SOURCE p. 65]
 
 ## PATRON EXPERIENCE & STRATEGY DECISION UNIT
+[SOURCE pp. 65-68]
 Patron Experience & Strategy Division
 Associate Library Director (X)(Y) .... 1
 Library Services Manager (X) .... 1
@@ -1374,6 +1442,7 @@ Temporary Library Circulation Services Representative .... 4
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## MAYOR
+[SOURCE p. 69]
 Mayor (Y) .... 1
 Chief of Staff (Y) .... 1
 Administration
@@ -1393,6 +1462,7 @@ Director of Communications and Public Engagement (Y) .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## MUNICIPAL COURT
+[SOURCE pp. 70-71]
 Courtroom Proceedings
 Municipal Judge (Y) .... 3
 Court Operations Supervisor .... 1
@@ -1421,6 +1491,7 @@ Court Applications and Software Developer .... 2
 (Z) The Chief Court Administrator shall report program metrics to the Council quarterly.
 
 ## DEPARTMENT OF NEIGHBORHOOD SERVICES
+[SOURCE pp. 72-77]
 Office of the Commissioner
 Commissioner-Building Inspection (A)(F)(G)(H)(I)(X)(Y)(CCR) .... 1
 Deputy Commissioner-Building Inspection (X)(Y) .... 1
@@ -1559,6 +1630,7 @@ Environmental Risk Officer 4 (X) .... 2
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## POLICE DEPARTMENT
+[SOURCE pp. 78-93]
 Office of the Chief
 Chief of Police (A)(B)(F)(Y) .... 1
 Chief of Staff - Police (Y) .... 1
@@ -1943,6 +2015,7 @@ Police Officer (FF) .... 50
 (FF) FY25 COPS Hiring Program Grant: Position authority for 50 grant funded police officer positions to expire on 9/30/2030 unless the FY25 COPS Hiring Program grant is extended and maintained for a period of not less than 12 months following the end of the grant, unless the COPS Hiring Grant is extended.
 
 ## PORT MILWAUKEE
+[SOURCE pp. 94-95]
 Harbor Commissioner (Y) .... 7
 Municipal Port Director (A)(B)(Y)(Z)(CCR) .... 1
 Administration and Finance Section
@@ -1975,6 +2048,7 @@ Trade Development Representative .... 1
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## DEPARTMENT OF PUBLIC WORKS - ADMINISTRATIVE SERVICES DIVISION
+[SOURCE pp. 96-98]
 Office of the Commissioner
 Commissioner-Public Works (A)(C)(D)(F)(I)(V)(X)(Y)(AP)(SC)(SH)(CCR) .... 1
 Administrative Specialist – Senior .... 1
@@ -2030,6 +2104,7 @@ DPW Payroll Services Assistant .... 1
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION
+[SOURCE p. 99]
 ADMINISTRATION and CENTRAL SERVICES DECISION UNIT
 City Engineer (X)(Y)(CCR) .... 1
 Administration and Transportation Section
@@ -2055,8 +2130,10 @@ Engineer in Charge .... 1
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION
+[SOURCE p. 100]
 
 ## TRANSPORTATION INFRASTRUCTURE DECISION UNIT
+[SOURCE pp. 100-103]
 Engineer In Charge (Y) .... 1
 Design, Field Engineering, Programming and Estimates
 Civil Engineer V (X) .... 1
@@ -2163,8 +2240,10 @@ Inventory Control Assistant 1 .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION
+[SOURCE p. 104]
 
 ## TRANSPORTATION OPERATIONS DECISION UNIT
+[SOURCE pp. 104-107]
 Engineer In Charge (Y) .... 1
 Electrical Services Operations Manager (X) .... 1
 Inventory Control Assistant 2 .... 1
@@ -2258,8 +2337,10 @@ Civil Engineer II .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION
+[SOURCE p. 108]
 
 ## BRIDGES & BUILDINGS DECISION UNIT
+[SOURCE pp. 108-111]
 Engineer in Charge (X)(Y) .... 1
 General Office
 Program Assistant II .... 2
@@ -2343,8 +2424,10 @@ Painter 4 .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION
+[SOURCE p. 112]
 
 ## ADMINISTRATION SECTION
+[SOURCE p. 112]
 Operations Division Director (X)(Y) .... 1
 Operations Administration Manager .... 1
 Operations Services Manager .... 1
@@ -2367,8 +2450,10 @@ Sanitation Inspector 2 .... 8
 (ERP) Position Authority will be eliminated at the end of 2026 unless otherwise authorized by the Common Council.
 
 ## DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION
+[SOURCE p. 113]
 
 ## FLEET SERVICES SECTION
+[SOURCE pp. 113-114]
 Fleet Administration
 Fleet Services Manager (X)(Y) .... 1
 Fleet Acquisition and Disposal Manager (X)(Y) .... 1
@@ -2418,8 +2503,10 @@ Temporary Winter Relief Driver Worker (0.33 FTE) .... 10
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION
+[SOURCE p. 115]
 
 ## SANITATION SECTION
+[SOURCE pp. 115-116]
 Sanitation Services Manager (X)(Y) .... 1
 Resource Recovery Program Manager .... 1
 Sanitation Project Analyst .... 1
@@ -2449,8 +2536,10 @@ Sanitation District Manager .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION
+[SOURCE p. 117]
 
 ## FORESTRY SECTION
+[SOURCE pp. 117-118]
 Administration
 Urban Forestry Services Manager (F)(X)(Y) .... 1
 Urban Forestry Technical Services Manager (DD) .... 1
@@ -2490,8 +2579,10 @@ Urban Forestry Arborist Apprentice (Tr. Class 0.5 FTE) .... 6
 (DD) United States Department of Agriculture Urban Forestry Grant (USDAUF) Position Authority for the Urban Forestry Technical Services Manager to expire if grant funding is discontinued or on 12/31/2026, unless the USDAUF is extended
 
 ## DEPARTMENT OF PUBLIC WORKS - TRANSPORTATION FUND
+[SOURCE p. 119]
 
 ## PARKING OPERATIONS AND MAINTENANCE DECISION UNIT
+[SOURCE pp. 119-120]
 Parking Administration/Structures/Meters
 Parking Services Manager (D)(T)(Y) .... 1
 Financial Manager (Y) .... 1
@@ -2528,16 +2619,20 @@ Tow Lot Attendant .... 11
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF PUBLIC WORKS - TRANSPORTATION FUND
+[SOURCE p. 121]
 
 ## STREETCAR OPERATIONS DECISION UNIT
+[SOURCE p. 121]
 Streetcar System Manager .... 1
 Safety Manager .... 1
 Civil Engineer III .... 1
 Marketing and Communications Officer .... 1
 
 ## DEPARTMENT OF PUBLIC WORKS - SEWER MAINTENANCE FUND
+[SOURCE p. 122]
 
 ## ENVIRONMENTAL DECISION UNIT
+[SOURCE pp. 122-123]
 Engineer in Charge (Y) .... 1
 Flood Hazard Mitigation
 Management Civil Engineer-Senior .... 1
@@ -2565,8 +2660,10 @@ Engineering Intern .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF PUBLIC WORKS - SEWER MAINTENANCE FUND
+[SOURCE p. 124]
 
 ## UNDERGROUND DECISION UNIT
+[SOURCE p. 124]
 Sewer Underground Operations
 Sewer Services Manager .... 1
 Sewer Services District Manager .... 2
@@ -2591,8 +2688,10 @@ Sewer Field Investigator .... 1
 Sewer Examiner .... 1
 
 ## DEPARTMENT OF PUBLIC WORKS - WATER WORKS
+[SOURCE p. 125]
 
 ## BUSINESS ORGANIZATION
+[SOURCE pp. 125-127]
 Administration
 Water Works Superintendent (C)(X)(Y)(CCR) .... 1
 Water Works Administration Manager (X)(Y) .... 1
@@ -2657,8 +2756,10 @@ Water Meter Technician .... 8
 (CCR) Shall annually contact each member of the Common Council for the purpose of obtaining feedback from each Council member relating to that person’s performance in their position; and shall annually report to the Common Council on the results of the feedback obtained.
 
 ## DEPARTMENT OF PUBLIC WORKS - WATER WORKS
+[SOURCE p. 128]
 
 ## PLANTS - NORTH ORGANIZATION
+[SOURCE pp. 128-129]
 Linnwood and North Water Production
 Water Plants Manager (X)(Y) .... 1
 Water Plant and Systems Manager (X) .... 2
@@ -2687,8 +2788,10 @@ Youth Apprentice (0.5 FTE) .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF PUBLIC WORKS - WATER WORKS
+[SOURCE p. 130]
 
 ## ENGINEERING ORGANIZATION
+[SOURCE p. 130]
 Administration
 Engineer in Charge (X)(Y) .... 1
 Engineering Design
@@ -2708,8 +2811,10 @@ Engineering Intern (0.50 FTE) .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF PUBLIC WORKS - WATER WORKS
+[SOURCE p. 131]
 
 ## DISTRIBUTION ORGANIZATION
+[SOURCE pp. 131-132]
 Administration
 Water Distribution Manager (X)(Y) .... 1
 Field Operations
@@ -2743,8 +2848,10 @@ Communications Assistant V (0.33 FTE) .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF PUBLIC WORKS - WATER WORKS
+[SOURCE p. 133]
 
 ## WATER QUALITY ORGANIZATION
+[SOURCE p. 133]
 Water Quality Manager (X)(Y) .... 1
 Water Quality Operations Manager (X)(Y) .... 1
 Water Quality Supervisor .... 1
@@ -2761,8 +2868,10 @@ Program Assistant II .... 1
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## DEPARTMENT OF PUBLIC WORKS - WATER WORKS
+[SOURCE p. 134]
 
 ## PLANTS - SOUTH ORGANIZATION
+[SOURCE p. 134]
 Howard & South Water Production
 Water Plant and Systems Manager (X) .... 1
 Water Plant Maintenance Manager (X)(Y) .... 1
@@ -2784,6 +2893,7 @@ Water Plant Automation Technician-Senior (X) .... 3
 (Y) Required to file a statement of economic interests in accordance with the Milwaukee Code of Ordinances Chapter 303-Code of Ethics.
 
 ## SPECIAL PURPOSE ACCOUNT - BOARD OF ZONING APPEALS
+[SOURCE pp. 135-137]
 Board of Zoning Appeals Oversight
 Chairman, Board of Zoning Appeals (Y) .... 1
 Member, Board of Zoning Appeals (Y) .... 4

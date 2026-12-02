@@ -116,6 +116,7 @@ p60	footer	ok	10/10/2023 -70d-
 p61	header	ok	Finance 304-97
 p61	footer	ok	-70e- 10/10/2023
 p62	header	ok	304-100-5 Finance
+p62	footer	ok	10/10/2023 70f
 p63	header	ok	City Clerk 305-1
 p63	footer	ok	-71- 1/17/2024
 p64	header	ok	305 - City Clerk

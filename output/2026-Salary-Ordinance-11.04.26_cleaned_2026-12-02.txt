@@ -1,3 +1,5 @@
+[NOTE] Each section heading is followed by a [SOURCE] line added by the cleaning tool. It gives the page number(s) printed on the source PDF pages that hold the section and, where the page shows one, the date that page was last revised (replaced). A revised date is not the effective date of the section; amendment history is in the [HISTORY] lines where the source has them.
+
 2026 SALARY ORDINANCE
 Effective from and after December 21, 2025 (Pay Period 1, 2026)
 UPDATED THROUGH 11/4/26 COMMON COUNCIL MEETING (Effective Pay Period 21, 2026 – September 27, 2026)
@@ -59,6 +61,7 @@ TABLE OF CONTENTS
 
 
 # PART I
+[SOURCE p. 2]
 The uniform rates of pay of offices and positions in the City service under the control of the Common Council of the City of Milwaukee shall be as follows. In no case shall the salary of any City official exceed that of the Mayor, except for the following positions:
 Administration Director - Department of Administration Assistant Chief of Police
 Assistant Fire Chief
@@ -89,8 +92,10 @@ Water Works Superintendent
 The Department of Employee Relations shall provide to the Common Council an annual report on or before the first Common Council meeting in September of each year relating to the salary amount of each position exceeding that of the Mayor. The report shall include a review by the Department of Employee Relations and the Office of Equity and Inclusion.
 
 ## SECTION 1: OFFICIALS AND ADMINISTRATORS
+[SOURCE p. 2]
 
 ### Pay Range 1AX
+[SOURCE pp. 2-3]
 Official Rate Biweekly
 FLEET TRAINING SUPERVISOR (1) (2)
 POLICE OFFICE SUPERVISOR
@@ -117,6 +122,7 @@ Wage Rate:
 This rate is equal to the maximum rate paid to the Operations Driver/Worker classification on the basis of a 46-hour work week.
 
 ### Pay Range 1BX
+[SOURCE p. 3]
 Official Rate Biweekly
 BUILDING SERVICES SUPERVISOR II (1)
 FORENSIC PROCESSOR SUPERVISOR (2)
@@ -152,6 +158,7 @@ Wage Rate:
 
 
 ### Pay Range 1CX
+[SOURCE pp. 3-4]
 Official Rate Biweekly
 PARKING ENFORCEMENT SUPERVISOR (1) (2)
 TOW LOT SUPERVISOR (2)
@@ -177,6 +184,7 @@ Wage Rate:
 
 
 ### Pay Range 1DX
+[SOURCE p. 4]
 Official Rate Biweekly
 ADMINISTRATIVE SERVICES SUPERVISOR (3)
 BUILDING OPERATIONS SUPERVISOR (1) (2)
@@ -225,6 +233,7 @@ Wage Rate:
 
 
 ### Pay Range 1EX
+[SOURCE p. 5]
 Official Rate Biweekly
 BRIDGE OPERATOR SUPERVISOR (2)
 DPW INVENTORY AND PURCHASING MANAGER (4) DROP OFF CENTER SUPERVISOR (1) (3)
@@ -281,6 +290,7 @@ Wage Rate:
 
 
 ### Pay Range 1FX
+[SOURCE pp. 5-7]
 Official Rate Biweekly
 BOZA ADMINISTRATIVE SUPERVISOR (5) ELECTION OPERATIONS MANAGER (3)
 ELECTION TRAINING MANAGER (3)
@@ -367,6 +377,7 @@ customers which results in an excessive amount of overtime work, to receive 4.8%
 
 
 ### Pay Range 1GX
+[SOURCE pp. 7-8]
 Official Rate Biweekly
 CIVIC ENGAGEMENT SERVICES MANAGER (6) COMMUNITY VIOLENCE PREVENTION MANAGER (6) CONSUMER ENVIRONMENTAL HEALTH MANAGER (6) CUSTOMER SERVICE SPECIALIST (10)
 DISEASE INTERVENTION SPECIALIST SUPERVISOR (8) FAMILY VIOLENCE PREVENTION MANAGER (6)
@@ -482,6 +493,7 @@ Wage Rate:
 
 
 ### Pay Range 1HX
+[SOURCE pp. 8-11]
 Official Rate Biweekly
 CITY CHANNEL MANAGER (9)
 COUNCIL ADMINISTRATION MANAGER (6)
@@ -664,6 +676,7 @@ Wage Rate:
 
 
 ### Pay Range 1IX
+[SOURCE pp. 11-13]
 Official Rate Biweekly
 BOZA ADMINISTRATIVE MANAGER (4)
 BUILDING MAINTENANCE SUPERVISOR (13)
@@ -804,6 +817,7 @@ Wage Rate:
 
 
 ### Pay Range 1JX
+[SOURCE pp. 13-14]
 Official Rate Biweekly
 CHIEF OF STAFF HEALTH (1)
 COMMUNITY RELATIONS, ENGAGEMENT AND RECRUITMENT DIRECTOR (11) COMMUNITY WELLNESS AND SAFETY DEPUTY DIRECTOR (3) COMPLIANCE AND ENGAGEMENT DEPUTY DIRECTOR (3) DIRECTOR OF AFRICAN AMERICAN AFFAIRS
@@ -906,6 +920,7 @@ Wage Rate:
 
 
 ### Pay Range 1KX
+[SOURCE pp. 14-16]
 Official Rate Biweekly
 ACCOUNTING MANAGER – CITY DEVELOPMENT (16) ADMINISTRATIVE SERVICES MANAGER – ASSESSOR (16) ADMINISTRATIVE SERVICES MANAGER – COURT (16) ARCHITECTURAL PROJECT MANAGER (8)
 ASSESSMENT APPEALS DIRECTOR (1) (5)
@@ -1057,6 +1072,7 @@ Wage Rate:
 (17) The incumbent of position in this class, if certified by the Commissioner of Public Works as being, when appropriate, regularly involved in snow and ice control operations which result in an excessive amount of overtime work, to receive 4.8% additional biweekly salary as compensation for such overtime work.
 
 ### Pay Range 1LX
+[SOURCE pp. 16-18]
 Official Rate Biweekly
 ADMINISTRATIVE SERVICES MANAGER (1)
 APPLICATIONS SUPPORT MANAGER (7)
@@ -1158,6 +1174,7 @@ Annual 98,271.94
 
 
 ### Pay Range 1MX
+[SOURCE pp. 18-20]
 Official Rate Biweekly
 ACCOUNTING MANAGER (9)
 ASSESSMENT OPERATIONS DIRECTOR (10)
@@ -1280,6 +1297,7 @@ Wage Rate:
 
 
 ### Pay Range 1NX
+[SOURCE pp. 20-21]
 Official Rate Biweekly
 ASSOCIATE DIRECTOR
 BUDGET AND FISCAL POLICY OPERATIONS MANAGER (9) CITY CLERK (10)
@@ -1371,6 +1389,7 @@ Wage Rate:
 
 
 ### Pay Range 1OX
+[SOURCE pp. 21-22]
 Official Rate Biweekly
 ACCOUNTING DIRECTOR (5)
 ASSOCIATE LIBRARY DIRECTOR (4)
@@ -1438,6 +1457,7 @@ Wage Rate:
 
 
 ### Pay Range 1PX
+[SOURCE p. 22]
 Official Rate Biweekly
 ADMINISTRATIVE SERVICES DIRECTOR
 CHIEF COURT ADMINISTRATOR
@@ -1490,6 +1510,7 @@ Wage Rate:
 
 
 ### Pay Range 1QX
+[SOURCE pp. 22-23]
 Official Rate Biweekly ADMINISTRATION DEPUTY DIRECTOR
 BLOCK GRANT DIRECTOR
 BUILDING CONSTRUCTION INSPECTION DIVISION MANAGER (1) CITY PURCHASING DIRECTOR
@@ -1517,6 +1538,7 @@ Wage Rate:
 
 
 ### Pay Range 1RX
+[SOURCE p. 23]
 Official Rate Biweekly
 CHIEF OF STAFF POLICE
 DEPUTY COMMISSIONER – CITY DEVELOPMENT EMERGENCY COMMUNICATIONS DIRECTOR (2)
@@ -1552,6 +1574,7 @@ Wage Rate:
 
 
 ### Pay Range 1SX
+[SOURCE pp. 23-24]
 Official Rate Biweekly
 BUDGET AND MANAGEMENT DIRECTOR CHIEF INFORMATION OFFICER
 CHIEF OF STAFF
@@ -1584,6 +1607,7 @@ Wage Rate:
 
 
 ### Pay Range 1TX
+[SOURCE p. 24]
 Official Rate Biweekly
 DEPUTY CHIEF INVESTMENT OFFICER (1) (2)
 Wage Rate:
@@ -1600,6 +1624,7 @@ Wage Rate:
 (2) Eligible for annual performance-based increases upon approval of the ERS Director and the Annuity and Pension Board.
 
 ### Pay Range 1UX
+[SOURCE pp. 24-25]
 Official Rate Biweekly
 ADMINISTRATION DIRECTOR
 COMMISSIONER – BUILDING INSPECTION
@@ -1618,6 +1643,7 @@ Wage Rate:
 
 
 ### Pay Range 1WX
+[SOURCE p. 25]
 Official Rate Biweekly
 EMPLOYES’ RETIREMENT SYSTEM – EXECUTIVE DIRECTOR (1) (2)
 Wage Rate:
@@ -1634,6 +1660,7 @@ Wage Rate:
 (2) Eligible for annual performance-based increases upon approval of the Annuity and Pension Board.
 
 ### Pay Range 1XX
+[SOURCE p. 25]
 Official Rate Biweekly
 CHIEF INVESTMENT OFFICER (1) (2)
 Wage Rate:
@@ -1650,8 +1677,10 @@ Wage Rate:
 (2) Eligible for annual performance-based increases upon approval of the ERS Director and the Annuity and Pension Board.
 
 ## SECTION 2: PROFESSIONALS
+[SOURCE p. 25]
 
 ### Pay Range 2AN
+[SOURCE p. 25]
 Official Rate Biweekly
 Wage Rate:
 
@@ -1665,6 +1694,7 @@ Wage Rate:
 
 
 ### Pay Range 2BN
+[SOURCE p. 26]
 Official Rate Biweekly
 OFFICE SUPERVISOR I
 PUBLIC HEALTH EDUCATOR I (1)
@@ -1689,6 +1719,7 @@ Wage Rate:
 
 
 ### Pay Range 2CN
+[SOURCE p. 26]
 Official Rate Biweekly
 Wage Rate:
 
@@ -1702,6 +1733,7 @@ Wage Rate:
 
 
 ### Pay Range 2DN
+[SOURCE pp. 26-27]
 Official Rate Biweekly
 ADMINISTRATIVE SPECIALIST (3)
 DISEASE INTERVENTION SPECIALIST 1 (1)
@@ -1748,6 +1780,7 @@ Wage Rate:
 
 
 ### Pay Range 2EN
+[SOURCE pp. 27-28]
 Official Rate Biweekly
 ACCOUNTING COORDINATOR I (4)
 ADMINISTRATIVE SUPPORT SPECIALIST (5)
@@ -1833,6 +1866,7 @@ Wage Rate:
 
 
 ### Pay Range 2EX
+[SOURCE p. 28]
 Official Rate Biweekly
 MANAGEMENT TRAINEE (1) (2) (3)
 Wage Rate:
@@ -1858,6 +1892,7 @@ Wage Rate:
 (3) Zoe Kinstler, assigned to the Mayor’s Office, is authorized to be paid the wage at $2,377.79 biweekly, $61,822.54 annually.
 
 ### Pay Range 2FN
+[SOURCE pp. 28-29]
 Official Rate Biweekly
 ACCOUNTING COORDINATOR II (7)
 BUSINESS SERVICES SPECIALIST (8)
@@ -1972,6 +2007,7 @@ Wage Rate:
 
 
 ### Pay Range 2FX
+[SOURCE pp. 29-30]
 Official Rate Biweekly
 EARLY VOTING COORDINATOR (1)
 VOTER ENGAGEMENT COORDINATOR (1)
@@ -2006,6 +2042,7 @@ Annual 58,656.00 73,906.56
 
 
 ### Pay Range 2GN
+[SOURCE pp. 30-31]
 Official Rate Biweekly
 ABSENTEE SERVICES COORDINATOR (9)
 ACCOUNTING SERVICES SUPERVISOR (11)
@@ -2128,6 +2165,7 @@ Wage Rate:
 (15) An employee assigned to work in the Sexual and Reproductive Health Section shall be paid an additional 7%.
 
 ### Pay Range 2GX
+[SOURCE pp. 31-32]
 Official Rate Biweekly
 ADMINISTRATIVE SPECIALIST – SENIOR (3)
 COMMUNITY OUTREACH LIAISON (2)
@@ -2179,6 +2217,7 @@ Wage Rate:
 
 
 ### Pay Range 2HN
+[SOURCE pp. 32-34]
 Official Rate Biweekly
 COMMUNITY HEALTH DIETITIAN 1 (8)
 CRIME ANALYST I (14)
@@ -2324,6 +2363,7 @@ Wage Rate:
 (16) (An employee assigned to work in the Sexual and Reproductive Health Section shall be paid an additional 7%.
 
 ### Pay Range 2HX
+[SOURCE p. 34]
 Official Rate Biweekly
 COMPLIANCE AND ENGAGEMENT COORDINATOR (1) GRANT COMPLIANCE COORDINATOR
 MKE PARKS PROGRAM COORDINATOR
@@ -2348,6 +2388,7 @@ Wage Rate:
 
 
 ### Pay Range 2IN
+[SOURCE pp. 34-36]
 Official Rate Biweekly
 BENEFIT SERVICES COORDINATOR (8)
 CONSUMER ENVIRONMENTAL HEALTH COORDINATOR (6) CRIME ANALYST II (2)
@@ -2438,6 +2479,7 @@ Wage Rate:
 (9) An employee assigned to work in the Sexual and Reproductive Health Section shall be paid an additional 7%
 
 ### Pay Range 2IX
+[SOURCE p. 36]
 Official Rate Biweekly
 ACCOUNTANT I (1)
 COMMUNITY OUTREACH PROJECT LIAISON (1) EMERGENCY COMMUNICATIONS BUSINESS INTELLIGENCE ANALYST (1) HEALTH REVENUE CYCLE SPECIALIST
@@ -2485,6 +2527,7 @@ Wage Rate:
 
 
 ### Pay Range 2JN
+[SOURCE pp. 36-38]
 Official Rate Biweekly
 ARCHITECTURAL DESIGNER I (1) (7)
 CHEMIST (15)
@@ -2617,6 +2660,7 @@ Annual 80,773.94
 
 
 ### Pay Range 2JX
+[SOURCE pp. 38-40]
 Official Rate Biweekly
 ACCOUNTANT II (3)
 APPLICATIONS SUPPORT ANALYST (4)
@@ -2744,6 +2788,7 @@ Wage Rate:
 
 
 ### Pay Range 2KN
+[SOURCE pp. 40-41]
 Official Rate Biweekly
 ARCHITECTURAL DESIGNER II (5) (8)
 CHEMIST – SENIOR (16)
@@ -2874,6 +2919,7 @@ Annual 89,552.06
 
 
 ### Pay Range 2KX
+[SOURCE pp. 41-43]
 Official Rate Biweekly
 ACCOUNTANT III (8)
 ACCOUNTING SPECIALIST (8)
@@ -2976,6 +3022,7 @@ Wage Rate:
 (11) Additional 5% when assigned lead or supervisory assignments.
 
 ### Pay Range 2LN
+[SOURCE pp. 43-44]
 Official Rate Biweekly
 BIOINFORMATICIAN (8)
 COMMERCIAL PROPERTY APPRAISER 2 (1)
@@ -3082,6 +3129,7 @@ Wage Rate:
 
 
 ### Pay Range 2LX
+[SOURCE pp. 44-47]
 Official Rate Biweekly
 ACCOUNTING AND GRANT SPECIALIST (19) ACCOUNTING SUPERVISOR (19)
 ADA COORDINATOR (2)
@@ -3249,6 +3297,7 @@ Wage Rate:
 
 
 ### Pay Range 2MN
+[SOURCE pp. 47-48]
 Official Rate Biweekly
 ARCHITECT III (2) (4)
 CIVIL ENGINEER III (2) (6)
@@ -3314,6 +3363,7 @@ Annual 95,412.98
 (10) Additional 5% biweekly when one Emergency Communications Supervisor is assigned as Shift Lead on each shift.
 
 ### Pay Range 2MX
+[SOURCE pp. 48-50]
 Official Rate Biweekly
 BIOTHREAT COORDINATOR (10)
 BRAND AND CREATIVE SERVICES OFFICER (15)
@@ -3475,6 +3525,7 @@ Hourly 38.51 55.53
 
 
 ### Pay Range 2NX
+[SOURCE p. 50]
 Official Rate Biweekly
 ASSISTANT CITY ATTORNEY III (1) (2)
 CIVIL ENGINEER IV (3)
@@ -3533,6 +3584,7 @@ Wage Rate:
 
 
 ### Pay Range 2OX
+[SOURCE pp. 50-51]
 Official Rate Biweekly
 ARPA DIRECTOR (1)
 BUDGET AND FISCAL POLICY MANAGER (8)
@@ -3611,6 +3663,7 @@ Wage Rate:
 
 
 ### Pay Range 2PX
+[SOURCE pp. 51-52]
 Official Rate Biweekly
 EMERGENCY COMMUNICATIONS PROJECT MANAGER (3) EMERGENCY COMMUNICATIONS TECHNICAL SUPPORT AND INTEGRATION ENGINEER (3)
 ERS PENSION INVESTMENT ANALYST I (1) (2)
@@ -3637,6 +3690,7 @@ Wage Rate:
 
 
 ### Pay Range 2QX
+[SOURCE p. 52]
 Official Rate Biweekly
 ERS PENSION INVESTMENT ANALYST II (1) (2)
 Wage Rate:
@@ -3653,6 +3707,7 @@ Wage Rate:
 (2) Eligible for annual performance-based increases upon approval of the ERS Director and the Annuity and Pension Board.
 
 ### Pay Range 2RX
+[SOURCE p. 52]
 Official Rate Biweekly
 ERS PENSION INVESTMENT ANALYST III (1) (2)
 Wage Rate:
@@ -3669,6 +3724,7 @@ Wage Rate:
 (2) Eligible for annual performance-based increases upon approval of the ERS Director and the Annuity and Pension Board.
 
 ### Pay Range 2SX
+[SOURCE pp. 52-53]
 Official Rate Biweekly
 ASSISTANT CITY ATTORNEY IV (3)
 CAPITAL FINANCE MANAGER (4)
@@ -3699,6 +3755,7 @@ Wage Rate:
 
 
 ### Pay Range 2TX
+[SOURCE p. 53]
 Official Rate Biweekly
 ASSISTANT CITY ATTORNEY V (3)
 ERS PENSION INVESTMENT ANALYST V (1) (2)
@@ -3719,8 +3776,10 @@ Wage Rate:
 (3) Appointment may be at any rate in the pay range at the discretion of the City Attorney.
 
 ## SECTION 3: TECHNICIANS
+[SOURCE p. 53]
 
 ### Pay Range 3AN
+[SOURCE pp. 53-54]
 Official Rate Biweekly
 Wage Rate:
 
@@ -3734,6 +3793,7 @@ Wage Rate:
 
 
 ### Pay Range 3BN
+[SOURCE p. 54]
 Official Rate Biweekly
 Wage Rate:
 
@@ -3747,6 +3807,7 @@ Wage Rate:
 
 
 ### Pay Range 3CN
+[SOURCE p. 54]
 Official Rate Biweekly
 Wage Rate:
 
@@ -3760,6 +3821,7 @@ Wage Rate:
 
 
 ### Pay Range 3DN
+[SOURCE p. 54]
 Official Rate Biweekly
 Wage Rate:
 
@@ -3773,6 +3835,7 @@ Wage Rate:
 
 
 ### Pay Range 3EN
+[SOURCE p. 54]
 Official Rate Biweekly
 PROGRAMMER I
 Wage Rate:
@@ -3787,6 +3850,7 @@ Wage Rate:
 
 
 ### Pay Range 3FN
+[SOURCE pp. 54-55]
 Official Rate Biweekly
 DOCUMENT TECHNICIAN I
 RECORDS TECHNICIAN I
@@ -3802,6 +3866,7 @@ Wage Rate:
 
 
 ### Pay Range 3GN
+[SOURCE p. 55]
 Official Rate Biweekly
 DOCUMENT TECHNICIAN II (1)
 RECORDS TECHNICIAN II (1)
@@ -3826,6 +3891,7 @@ Wage Rate:
 
 
 ### Pay Range 3HN
+[SOURCE p. 55]
 Official Rate Biweekly
 Wage Rate:
 
@@ -3839,6 +3905,7 @@ Wage Rate:
 
 
 ### Pay Range 3IN
+[SOURCE p. 55]
 Official Rate Biweekly
 Wage Rate:
 
@@ -3852,6 +3919,7 @@ Wage Rate:
 
 
 ### Pay Range 3LN
+[SOURCE p. 56]
 Official Rate Biweekly
 DOCUMENT TECHNICIAN III (1)
 HOME ENVIRONMENTAL HEALTH INSPECTOR 1 (2)
@@ -3905,6 +3973,7 @@ Wage Rate:
 
 
 ### Pay Range 3MN
+[SOURCE pp. 56-57]
 Official Rate Biweekly
 HOME ENVIRONMENTAL HEALTH INSPECTOR 2 (1)
 PROPERTY ASSESSMENT TECHNICIAN 2 (2)
@@ -3941,6 +4010,7 @@ Biweekly 2,124.85 Annual 55,246.10
 
 
 ### Pay Range 3NN
+[SOURCE p. 57]
 Official Rate Biweekly
 Wage Rate:
 
@@ -3954,6 +4024,7 @@ Wage Rate:
 
 
 ### Pay Range 3PN
+[SOURCE pp. 57-58]
 Official Rate Biweekly
 CADD AND GIS TECHNICIAN 1 (3)
 COMMUNITY HEALTH NUTRITIONIST 1 (1)
@@ -4005,6 +4076,7 @@ Annual 58,321.12
 (5) Employees will receive an additional 5% incentive for lead work.
 
 ### Pay Range 3QN
+[SOURCE p. 58]
 Official Rate Biweekly
 CADD AND GIS TECHNICIAN 2 (3)
 COMMUNITY HEALTH NUTRITIONIST 2 (1)
@@ -4062,6 +4134,7 @@ Wage Rate:
 
 
 ### Pay Range 3RN
+[SOURCE pp. 58-59]
 Official Rate Biweekly
 CONSUMER ENVIRONMENTAL HEALTH INSPECTOR 3 (2) HELPDESK SPECIALIST II (4)
 PROPERTY ASSESSMENT TECHNICIAN 3 (1)
@@ -4114,6 +4187,7 @@ Wage Rate:
 
 
 ### Pay Range 3SN
+[SOURCE p. 59]
 Official Rate Biweekly
 CITY CHANNEL PRODUCTION SPECIALIST 1 (2)
 CONSUMER ENVIRONMENTAL HEALTH INSPECTOR 4 (1)
@@ -4148,6 +4222,7 @@ Wage Rate:
 
 
 ### Pay Range 3TN
+[SOURCE pp. 59-60]
 Official Rate Biweekly
 CADD AND GIS TECHNICIAN 3 (2)
 CITY CHANNEL PRODUCTION SPECIALIST 2 ELECTRONIC TECHNICIAN 2
@@ -4196,6 +4271,7 @@ Wage Rate:
 
 
 ### Pay Range 3UN
+[SOURCE pp. 60-61]
 Official Rate Biweekly
 CADD AND GIS TECHNICIAN 4 (3)
 CITY CHANNEL PRODUCTION SPECIALIST 3 COMMUNICATIONS FACILITIES COORDINATOR (4)
@@ -4250,6 +4326,7 @@ Wage Rate:
 
 
 ### Pay Range 3VN
+[SOURCE p. 61]
 Official Rate Biweekly
 ELECTRONIC TECHNICIAN 4
 WATER PLANT AUTOMATION TECHNICIAN – SENIOR (1)
@@ -4274,6 +4351,7 @@ Wage Rate:
 
 
 ## SECTION 4: PROTECTIVE SERVICES
+[SOURCE p. 61]
 4AN-Pay Ranges 850 & 850P*
 Official Rate Biweekly
 FIREFIGHTER (1) (2) (3)
@@ -4282,6 +4360,7 @@ Effective Pay Period 1, 2025 (December 22, 2024)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
 
 ### Pay Range 850
+[SOURCE p. 61]
 
 [TABLE unlabeled-p61-5: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4293,6 +4372,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 
 
 ### Pay Range 850P*
+[SOURCE pp. 61-62]
 
 [TABLE unlabeled-p62: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4307,6 +4387,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
 
 ### Pay Range 850
+[SOURCE p. 62]
 
 [TABLE unlabeled-p62-2: (untitled)]
 |  |  |  |  |  |  |  |  |  |
@@ -4318,6 +4399,7 @@ not meet the conditions specified in the salary ordinance to receive the higher 
 
 
 ### Pay Range 850P*
+[SOURCE p. 62]
 
 [TABLE unlabeled-p62-3: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4335,6 +4417,7 @@ Effective Pay Period 1, 2026 (December 21, 2025)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
 
 ### Pay Range 850
+[SOURCE pp. 62-63]
 
 [TABLE unlabeled-p63: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4346,6 +4429,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 
 
 ### Pay Range 850P*
+[SOURCE p. 63]
 
 [TABLE unlabeled-p63-2: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4360,6 +4444,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
 
 ### Pay Range 850
+[SOURCE p. 63]
 
 [TABLE unlabeled-p63-3: (untitled)]
 |  |  |  |  |  |  |  |  |  |
@@ -4371,6 +4456,7 @@ not meet the conditions specified in the salary ordinance to receive the higher 
 
 
 ### Pay Range 850P*
+[SOURCE pp. 63-64]
 
 [TABLE unlabeled-p63-4: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4388,6 +4474,7 @@ Effective Pay Period 14, 2026 (June 21, 2026)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
 
 ### Pay Range 850
+[SOURCE p. 64]
 
 [TABLE unlabeled-p64: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4399,6 +4486,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 
 
 ### Pay Range 850P*
+[SOURCE p. 64]
 
 [TABLE unlabeled-p64-2: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4413,6 +4501,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
 
 ### Pay Range 850
+[SOURCE p. 64]
 
 [TABLE unlabeled-p64-3: (untitled)]
 |  |  |  |  |  |  |  |  |  |
@@ -4424,6 +4513,7 @@ not meet the conditions specified in the salary ordinance to receive the higher 
 
 
 ### Pay Range 850P*
+[SOURCE pp. 64-65]
 
 [TABLE unlabeled-p64-4: (untitled)]
 |  |  |  |  |  |  |  |  |
@@ -4439,6 +4529,7 @@ not meet the conditions specified in the salary ordinance to receive the higher 
 (3) An employee shall advance from step 1 to step 2 and also from step 2 to step 3 after completing eight months of active service in step 1 and step 2 respectively. All additional pay steps shall be attained upon completing one year of active service.
 
 ### 4BN-Pay Range 801
+[SOURCE pp. 65-66]
 Official Rate Biweekly
 POLICE OFFICER (1) (2) (3) (4) (5) (6) (7) (8)
 Effective Pay Period 1, 2026 (December 21, 2025)
@@ -4526,6 +4617,7 @@ For those employees hired on or after October 3, 2011or for those employees who 
 (8) While in the Academy, an employee will be paid 75% of step 1. Upon graduation from the Fire and Police Academy, an employee will move to step 1.
 
 ### 4CN-Pay Range 804
+[SOURCE pp. 66-68]
 Official Rate Biweekly
 COURT LIAISON OFFICER (1) (2) (3) (4) (5) (6) (7)
 POLICE ALARM OPERATOR (1) (2) (3) (4) (5) (6) (7)
@@ -4619,6 +4711,7 @@ Effective Pay Period 1, 2025 (December 22, 2024)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
 
 ### Pay Range 853
+[SOURCE p. 68]
 
 [TABLE unlabeled-p68: (untitled)]
 |  |  |  |  |  |  |
@@ -4630,6 +4723,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 
 
 ### Pay Range 853P*
+[SOURCE p. 68]
 
 [TABLE unlabeled-p68-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4643,6 +4737,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
 
 ### Pay Range 853
+[SOURCE p. 68]
 
 [TABLE unlabeled-p68-3: (untitled)]
 |  |  |  |  |  |  |
@@ -4654,6 +4749,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 
 
 ### Pay Range 853P*
+[SOURCE pp. 68-69]
 
 [TABLE unlabeled-p68-4: (untitled)]
 |  |  |  |  |  |  |
@@ -4671,6 +4767,7 @@ Effective Pay Period 1, 2026 (December 21, 2025)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
 
 ### Pay Range 853
+[SOURCE p. 69]
 
 [TABLE unlabeled-p69: (untitled)]
 |  |  |  |  |  |  |
@@ -4682,6 +4779,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 
 
 ### Pay Range 853P*
+[SOURCE p. 69]
 
 [TABLE unlabeled-p69-3: (untitled)]
 |  |  |  |  |  |  |
@@ -4695,6 +4793,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
 
 ### Pay Range 853
+[SOURCE p. 69]
 
 [TABLE unlabeled-p69-4: (untitled)]
 |  |  |  |  |  |  |
@@ -4706,6 +4805,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 
 
 ### Pay Range 853P*
+[SOURCE pp. 69-70]
 
 [TABLE unlabeled-p69-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4721,6 +4821,7 @@ Effective Pay Period 14, 2026 (June 21, 2026)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
 
 ### Pay Range 853
+[SOURCE p. 70]
 
 [TABLE unlabeled-p70-3: (untitled)]
 |  |  |  |  |  |  |
@@ -4732,6 +4833,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 
 
 ### Pay Range 853P*
+[SOURCE p. 70]
 
 [TABLE unlabeled-p70-4: (untitled)]
 |  |  |  |  |  |  |
@@ -4745,6 +4847,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
 
 ### Pay Range 853
+[SOURCE p. 70]
 
 [TABLE unlabeled-p70: (untitled)]
 |  |  |  |  |  |  |
@@ -4756,6 +4859,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 
 
 ### Pay Range 853P*
+[SOURCE pp. 70-71]
 
 [TABLE unlabeled-p70-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4778,6 +4882,7 @@ Effective Pay Period 1, 2025 (December 22, 2024)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
 
 ### Pay Range 856
+[SOURCE p. 71]
 
 [TABLE unlabeled-p71: (untitled)]
 |  |  |  |  |  |  |
@@ -4789,6 +4894,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 
 
 ### Pay Range 856P*
+[SOURCE pp. 71-72]
 
 [TABLE unlabeled-p71-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4801,6 +4907,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 *For those employees holding a current EMT-11 certification, and who are available for assignment to paramedic duties For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
 
 ### Pay Range 856
+[SOURCE p. 72]
 
 [TABLE unlabeled-p72: (untitled)]
 |  |  |  |  |  |  |
@@ -4812,6 +4919,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 
 
 ### Pay Range 856P*
+[SOURCE p. 72]
 
 [TABLE unlabeled-p72-3: (untitled)]
 |  |  |  |  |  |  |
@@ -4829,6 +4937,7 @@ Effective Pay Period 1, 2026 (December 21, 2025)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
 
 ### Pay Range 856
+[SOURCE p. 72]
 
 [TABLE unlabeled-p72-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4840,6 +4949,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 
 
 ### Pay Range 856P*
+[SOURCE pp. 72-73]
 
 [TABLE unlabeled-p73: (untitled)]
 |  |  |  |  |  |  |
@@ -4853,6 +4963,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
 
 ### Pay Range 856
+[SOURCE p. 73]
 
 [TABLE unlabeled-p73-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4864,6 +4975,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 
 
 ### Pay Range 856P*
+[SOURCE p. 73]
 
 [TABLE unlabeled-p73-3: (untitled)]
 |  |  |  |  |  |  |
@@ -4881,6 +4993,7 @@ Effective Pay Period 14, 2026 (June 21, 2026)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
 
 ### Pay Range 856
+[SOURCE pp. 73-74]
 
 [TABLE unlabeled-p74: (untitled)]
 |  |  |  |  |  |  |
@@ -4892,6 +5005,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 
 
 ### Pay Range 856P*
+[SOURCE p. 74]
 
 [TABLE unlabeled-p74-2: (untitled)]
 |  |  |  |  |  |  |
@@ -4905,6 +5019,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
 
 ### Pay Range 856
+[SOURCE p. 74]
 
 [TABLE unlabeled-p74-3: (untitled)]
 |  |  |  |  |  |  |
@@ -4916,6 +5031,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 
 
 ### Pay Range 856P*
+[SOURCE pp. 74-75]
 
 [TABLE unlabeled-p74-4: (untitled)]
 |  |  |  |  |  |  |
@@ -4931,6 +5047,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 (3) Effective March 1, 1990, all Emergency Medical Technician-II's in this classification who are assigned by the Fire Chief to perform paramedic services shall receive a 5% annual lump sum pensionable premium payment. This premium shall be calculated as 5% of the employee's applicable annual base salary. This premium shall cease in the event that Milwaukee County eliminates its funding for the Emergency Medical Services intergovernmental agreement between the City of Milwaukee and Milwaukee County.
 
 ### 4FN-Pay Range 808
+[SOURCE pp. 75-76]
 Official Rate Biweekly
 DETECTIVE (1) (2) (3) (4) (5) (6)
 DOCUMENT EXAMINER (1) (2) (3) (4) (5) (6)
@@ -5018,6 +5135,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 
 
 ### 4G-Pay Range 831
+[SOURCE pp. 76-79]
 Official Rate Biweekly
 POLICE SERGEANT (1) (2) (3) (4) (5) (6) (7) (8)
 Effective Pay Period 1, 2026 (December 21, 2025)
@@ -5188,6 +5306,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 (8) Effective Pay Period 1, 1992, employees in Pay Range 4G shall receive an amount equal to one percent of base salary in lieu of any other compensation for time spent under filling authorized positions at the direction of the employee's commanding officer. This payment shall be construed as part of the employee's base salary solely for the purpose of computing pension benefits and shall not be included in the determination of any other benefits.
 
 ### 4GN-Pay Range 831D
+[SOURCE pp. 79-80]
 Official Rate Biweekly
 POLICE SERGEANT (1) (2) (3) (4) (5) (6) (7) (8) (9)
 Effective Pay Period 1, 2026 (December 21, 2025)
@@ -5278,6 +5397,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 (9) CertainEmployees who supervise employees classified in Pay Range 808 shall receive a biweekly base salary increase that is 10% above the equivalent step and educational level for the rank supervised, unless the employee is already making 10% or more than those being supervised.
 
 ### 4HN-Pay Range 812
+[SOURCE pp. 80-81]
 Official Rate Biweekly
 CHIEF LATENT PRINT EXAMINER (1) (2) (3) (4) (5) (6)
 IDENTIFICATION SYSTEMS SPECIALIST (1) (2) (3) (4) (5) (6)
@@ -5364,6 +5484,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 
 
 ### 4I-Pay Range 835
+[SOURCE pp. 81-84]
 Official Rate Biweekly
 POLICE IDENTIFICATION SUPERVISOR (1) (2) (3) (4) (5) (6)
 Effective Pay Period 1, 2026 (December 21, 2025)
@@ -5530,6 +5651,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 
 
 ### 4JN-Pay Range 857
+[SOURCE p. 84]
 Official Rate Biweekly
 EMS EDUCATION COORDINATOR (2) (3)
 EMS INSTRUCTOR COORDINATOR (2) (3)
@@ -5546,6 +5668,7 @@ Effective Pay Period 1, 2025 (December 22, 2024)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
 
 ### Pay Range 857
+[SOURCE p. 84]
 
 [TABLE unlabeled-p84-2: (untitled)]
 |  |  |  |  |  |  |  |
@@ -5558,6 +5681,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
 
 ### Pay Range 857
+[SOURCE pp. 84-85]
 
 [TABLE unlabeled-p85-2: (untitled)]
 |  |  |  |  |  |  |  |
@@ -5575,6 +5699,7 @@ Effective Pay Period 1, 2026 (December 21, 2025)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
 
 ### Pay Range 857
+[SOURCE p. 85]
 
 [TABLE unlabeled-p85-3: (untitled)]
 |  |  |  |  |  |  |  |
@@ -5587,6 +5712,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
 
 ### Pay Range 857
+[SOURCE pp. 85-86]
 
 [TABLE unlabeled-p85: (untitled)]
 |  |  |  |  |  |  |  |
@@ -5604,6 +5730,7 @@ Effective Pay Period 14, 2026 (June 21, 2026)
 For those employees hired prior to October 3, 2011 who make the member contribution to the ERS per the City/Lo. 215 labor agreement:
 
 ### Pay Range 857
+[SOURCE p. 86]
 
 [TABLE unlabeled-p86: (untitled)]
 |  |  |  |  |  |  |  |
@@ -5616,6 +5743,7 @@ For those employees hired prior to October 3, 2011 who make the member contribut
 For those employees hired on or after October 3, 2011 or for those employees who otherwise do not meet the conditions specified in the salary ordinance to receive the higher rate of pay for the position:
 
 ### Pay Range 857
+[SOURCE pp. 86-87]
 
 [TABLE unlabeled-p86-2: (untitled)]
 |  |  |  |  |  |  |  |
@@ -5631,6 +5759,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 (4) Effective Pay Period 01, 2023 (December 25, 2022) the employee to be appointed at the fourth step of Pay Range 4JN.
 
 ### 4KN-Pay Range 806
+[SOURCE pp. 87-88]
 Official Rate Biweekly
 CRASH RECONSTRUCTIONIST (1) (2) (3) (4) (5) (6)
 FORENSIC INVESTIGATOR (1) (2) (3) (4) (5) (6)
@@ -5717,6 +5846,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 
 
 ### 4L-Pay Range 836
+[SOURCE pp. 88-91]
 Official Rate Biweekly
 ADMINISTRATIVE LIEUTENANT OF POLICE (1) (2) (3) (4) (5) (6) (7) (8)
 POLICE LIEUTENANT (1) (2) (3) (4) (5) (6) (7) (8)
@@ -5888,6 +6018,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 (8) Effective Pay Period 1, 2004, employees shall receive an amount equal to one percent of base salary in lieu of any other compensation for time spent under filling authorized positions at the direction of the employee's commanding officer. This payment shall be construed as part of the employee's base salary solely for the purpose of computing pension benefits and shall not be included in the determination of any other benefits.
 
 ### 4MN-Pay Range 813
+[SOURCE pp. 91-92]
 Official Rate Biweekly
 Police Liaison Officer (1) (2) (3) (4) (5) (6) (7)
 Effective Pay Period 1, 2026 (December 21, 2025)
@@ -5977,6 +6108,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 4,517.96 4,690.63 4,870.44 117,789.67 122,291.42 126,979.33 (7) Employee(s) to be appointed at the fourth step of Pay Range 4MN, including any applicable education. There shall be no annual movement through the range. Negotiated across-the-board increases will be applied.
 
 ### Pay Range 4MX
+[SOURCE p. 92]
 Official Rate Biweekly
 Wage Rate:
 
@@ -5990,6 +6122,7 @@ Wage Rate:
 
 
 ### 4NX-Pay Range 839
+[SOURCE pp. 92-94]
 Official Rate Biweekly
 CAPTAIN OF POLICE (1) (2) (3) (4) (5) (6) (7)
 Effective Pay Period 1, 2026 (December 21, 2025)
@@ -6159,6 +6292,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 (7) Recruitment to be at the 4th step.
 
 ### Pay Range 4OX
+[SOURCE p. 95]
 Official Rate Biweekly
 Wage Rate:
 
@@ -6172,6 +6306,7 @@ Wage Rate:
 
 
 ### 4PX-Pay Range 842
+[SOURCE pp. 95-97]
 Official Rate Biweekly
 DEPUTY INSPECTOR OF POLICE (1) (2) (3) (4) (5) (6) (7)
 Effective Pay Period 1, 2026 (December 21, 2025)
@@ -6340,6 +6475,7 @@ For those employees hired on or after October 3, 2011 or for those employees who
 (7) Recruitment to be at the 4th step.
 
 ### Pay Range 4QX
+[SOURCE p. 97]
 Official Rate Biweekly
 Wage Rate:
 
@@ -6353,6 +6489,7 @@ Wage Rate:
 
 
 ### Pay Range 4RX
+[SOURCE pp. 97-98]
 Official Rate Biweekly
 Wage Rate:
 
@@ -6366,6 +6503,7 @@ Wage Rate:
 
 
 ### Pay Range 4SN
+[SOURCE p. 98]
 Official Rate Biweekly
 BATTALION CHIEF, FIRE (1) (2) (3)
 Wage Rate:
@@ -6383,6 +6521,7 @@ Wage Rate:
 (3) An employee promoted to this title will be paid at the step that is higher than the employee’s previous rate of pay. An employee promoted into this title may be placed at any rate in the pay range with the approval of the Labor Negotiator and the Chair of the Finance and Personnel Committee.
 
 ### Pay Range 4SX
+[SOURCE p. 98]
 Official Rate Biweekly
 Wage Rate:
 
@@ -6396,6 +6535,7 @@ Wage Rate:
 
 
 ### Pay Range 4TN
+[SOURCE pp. 98-99]
 Official Rate Biweekly
 DEPUTY CHIEF, FIRE (1) (2) (3)
 Wage Rate:
@@ -6413,6 +6553,7 @@ Wage Rate:
 (3) An employee promoted to this title will be paid at the step that is higher than the employee’s previous rate of pay. An employee promoted into this title may be placed at any rate in the pay range with the approval of the Labor Negotiator and the Chair of the Finance and Personnel Committee.
 
 ### Pay Range 4UX
+[SOURCE p. 99]
 Official Rate Biweekly
 INSPECTOR OF POLICE (1)
 Wage Rate:
@@ -6428,6 +6569,7 @@ Wage Rate:
 (1) Recruitment may be at any point in the range with the approval of the Department of Employee Relations and the Chair of Finance and Personnel.
 
 ### Pay Range 4XX
+[SOURCE pp. 99-100]
 Official Rate Biweekly
 ASSISTANT CHIEF OF POLICE (1) (4)
 ASSISTANT FIRE CHIEF (1) (2) (3) (5)
@@ -6456,6 +6598,7 @@ Wage Rate:
 (5) An employee promoted into this title may be placed at any rate in the pay range with the approval of the Labor Negotiator and the Chair of the Finance and Personnel Committee
 
 ### Pay Range 4ZX
+[SOURCE p. 100]
 Official Rate Biweekly
 CHIEF OF POLICE (1)
 FIRE CHIEF (1)
@@ -6472,8 +6615,10 @@ Wage Rate:
 (1) Recruitment may be at any rate in the pay range with the approval of the Fire and Police Commission.
 
 ## SECTION 5: PARAPROFESSIONALS
+[SOURCE p. 100]
 
 ### Pay Range 5AN
+[SOURCE p. 100]
 Official Rate Biweekly
 LIBRARY CIRCULATION SERVICES REPRESENTATIVE
 LIBRARY TECHNICAL SERVICES SPECIALIST
@@ -6489,6 +6634,7 @@ Wage Rate:
 
 
 ### Pay Range 5BN
+[SOURCE pp. 100-101]
 Official Rate Biweekly
 LIBRARY AUDIO MACHINE TECHNICIAN (2)
 PUBLIC HEALTH AIDE (1)
@@ -6522,6 +6668,7 @@ Wage Rate:
 
 
 ### Pay Range 5CN
+[SOURCE p. 101]
 Official Rate Biweekly
 COURT CASEWORKER (2) (3)
 MEDICAL ASSISTANT (2) (3)
@@ -6557,6 +6704,7 @@ Wage Rate:
 (3) Appointment may be at any rate in the pay range with the approval of DER.
 
 ### Pay Range 5DN
+[SOURCE pp. 101-102]
 Official Rate Biweekly
 PARKING ENFORCEMENT OFFICER (1) (2)
 Wage Rate:
@@ -6580,6 +6728,7 @@ Wage Rate:
 (2) For DPW positions, incumbents to be paid rates consistent with a promotion to a Parking Enforcement Supervisor in Pay Range 1CX when assigned to perform the work of a Parking Enforcement Supervisor.
 
 ### Pay Range 5EN
+[SOURCE p. 102]
 Official Rate Biweekly
 COMMUNICATIONS ASSISTANT – SENIOR (1)
 FORENSIC IDENTIFICATION PROCESSOR (3)
@@ -6625,6 +6774,7 @@ Wage Rate:
 
 
 ### Pay Range 5FN
+[SOURCE pp. 102-103]
 Official Rate Biweekly
 COMMUNICATIONS ASSISTANT – LEAD (1) (4) (5) DEFERRED COMPENSATION PLAN SERVICES ASSISTANT (2) INTERNET ANALYST (3)
 LIBRARY CIRCULATION SERVICES REPRESENTATIVE – LEAD (1) LIBRARY COMMUNICATIONS ASSISTANT (1)
@@ -6670,6 +6820,7 @@ Wage Rate:
 (5) Additional 5% when assigned citation review.
 
 ### Pay Range 5GN
+[SOURCE pp. 103-104]
 Official Rate Biweekly
 ACCOUNTING ASSISTANT III ACCOUNTING PROGRAM ASSISTANT III (1) ASSESSMENT ACCOUNTING ASSISTANT ERS ACCOUNTING ASSISTANT
 ERS FISCAL SERVICES ASSISTANT (4) INTERNET ANALYST - SENIOR (5) LIBRARY COPY CATALOGING SPECIALIST OFFICE COORDINATOR
@@ -6735,6 +6886,7 @@ Wage Rate:
 
 
 ### Pay Range 5HN
+[SOURCE p. 104]
 Official Rate Biweekly
 ASSESSMENT SERVICES ASSISTANT – SENIOR (2) COMMUNITY SERVICE OFFICER (2)
 COURT ACCOUNTING ASSISTANT – SENIOR (2) FIRE RECORDS SPECIALIST
@@ -6781,6 +6933,7 @@ Wage Rate:
 
 
 ### Pay Range 5IN
+[SOURCE pp. 104-105]
 Official Rate Biweekly
 ADMINISTRATIVE ASSISTANT III
 BOZA ADMINISTRATIVE ASSISTANT – LEAD (4) CLINIC OFFICE COORDINATOR
@@ -6866,6 +7019,7 @@ Wage Rate:
 (9) Incumbents in training for a higher Emergency Communications Officer title to receive a 3% incentive.
 
 ### Pay Range 5JN
+[SOURCE pp. 105-107]
 Official Rate Biweekly
 ADMINISTRATIVE ASSISTANT IV (2)
 ASSESSMENT SERVICES SPECIALIST (2)
@@ -6937,6 +7091,7 @@ Wage Rate:
 (8) Incumbents in training for a higher Emergency Communications Officer title to receive a 3% incentive.
 
 ### Pay Range 5KN
+[SOURCE p. 107]
 Official Rate Biweekly
 ADMINISTRATIVE SERVICES COORDINATOR (2)
 DOCKETING SPECIALIST (3)
@@ -6982,6 +7137,7 @@ Wage Rate:
 
 
 ### Pay Range 5LN
+[SOURCE pp. 107-108]
 Official Rate Biweekly
 EMERGENCY COMMUNICATIONS OFFICER III (1) (2) (4) (5)
 LIBRARY SECURITY INVESTIGATOR (3)
@@ -7013,6 +7169,7 @@ Annual 66,992.12
 This employee will be paid this rate until such a time as the pay range increases to include their wage rate.
 
 ### Pay Range 5MN
+[SOURCE p. 108]
 Official Rate Biweekly
 EMERGENCY COMMUNICATIONS OFFICER IV (1) (2) (3)
 Wage Rate:
@@ -7038,6 +7195,7 @@ Wage Rate:
 (3) Incumbents in training for a higher Emergency Communications Officer title to receive a 3% incentive.
 
 ### Pay Range 5NN
+[SOURCE p. 108]
 Official Rate Biweekly
 EMERGENCY COMMUNICATIONS OFFICER V (1) (2)
 Wage Rate:
@@ -7062,8 +7220,10 @@ Wage Rate:
 (2) Incumbents assigned to provide intermittent on-the-job peer training to be paid an additional 5%.
 
 ## SECTION 6: ADMINISTRATIVE SUPPORT
+[SOURCE p. 108]
 
 ### Pay Range 6AN
+[SOURCE p. 109]
 Official Rate Biweekly
 FIRE CADET (1)
 POLICE AIDE (1)
@@ -7089,6 +7249,7 @@ Wage Rate:
 5
 
 ### Pay Range 6BN
+[SOURCE p. 109]
 Official Rate Biweekly
 OFFICE ASSISTANT I
 OFFICE CLERK II
@@ -7104,6 +7265,7 @@ Wage Rate:
 
 
 ### Pay Range 6CN
+[SOURCE p. 109]
 Official Rate Biweekly
 Wage Rate:
 
@@ -7117,6 +7279,7 @@ Wage Rate:
 
 
 ### Pay Range 6DN
+[SOURCE p. 109]
 Official Rate Biweekly
 ASSESSMENT SERVICES CLERK
 MAIL PROCESSOR
@@ -7133,6 +7296,7 @@ Wage Rate:
 
 
 ### Pay Range 6EN
+[SOURCE p. 110]
 Official Rate Biweekly
 COMMUNICATIONS ASSISTANT I
 TOW LOT ASSISTANT I
@@ -7148,6 +7312,7 @@ Wage Rate:
 
 
 ### Pay Range 6FN
+[SOURCE p. 110]
 Official Rate Biweekly
 Wage Rate:
 
@@ -7161,6 +7326,7 @@ Wage Rate:
 
 
 ### Pay Range 6GN
+[SOURCE p. 110]
 Official Rate Biweekly
 ASSESSMENT SERVICES ASSISTANT 1
 BOZA ADMINISTRATIVE ASSISTANT 1
@@ -7189,6 +7355,7 @@ Wage Rate:
 
 
 ### Pay Range 6HN
+[SOURCE pp. 110-111]
 Official Rate Biweekly
 ACCOUNTING ASSISTANT I (1)
 ADMINISTRATIVE ASSISTANT I (1)
@@ -7216,6 +7383,7 @@ Wage Rate:
 
 
 ### Pay Range 6IN
+[SOURCE p. 111]
 Official Rate Biweekly
 ASSESSMENT SERVICES ASSISTANT 2
 COURT SERVICES ASSISTANT 2 (1)
@@ -7241,6 +7409,7 @@ Wage Rate:
 
 
 ### Pay Range 6JN
+[SOURCE p. 111]
 Official Rate Biweekly
 ACCOUNTING PROGRAM ASSISTANT I (1)
 Wage Rate:
@@ -7264,6 +7433,7 @@ Wage Rate:
 
 
 ### Pay Range 6KN
+[SOURCE pp. 111-112]
 Official Rate Biweekly
 ACCOUNTING ASSISTANT II (1)
 ADMINISTRATIVE ASSISTANT II (3)
@@ -7326,6 +7496,7 @@ Wage Rate:
 (5) An employee in DPW-Water Works who is designated by the Water Works Superintendent to be a lead worker shall receive an additional 5% while performing those functions.
 
 ### Pay Range 6LN
+[SOURCE pp. 112-113]
 Official Rate Biweekly
 COMMUNICATIONS ASSISTANT IV (1)
 PAYROLL CLERK 3 (2)
@@ -7359,6 +7530,7 @@ Annual 50,963.90 62,991.76
 
 
 ### Pay Range 6MN
+[SOURCE p. 113]
 Official Rate Biweekly
 ACCOUNTING PROGRAM ASSISTANT II ADMINISTRATIVE SERVICES ASSISTANT COMMUNICATIONS ASSISTANT V
 LEGAL OFFICE ASSISTANT 2 (1)
@@ -7383,8 +7555,10 @@ Wage Rate:
 
 
 ## SECTION 7: SKILLED CRAFT
+[SOURCE p. 113]
 
 ### Pay Range 7AN
+[SOURCE pp. 113-114]
 Official Rate Biweekly
 CARPENTER 1 (3) (6)
 CEMENT FINISHER HELPER 1 (3) (6)
@@ -7453,6 +7627,7 @@ Hourly 22.06 29.80
 (9) Positions within the Fire Department receive an additional 5% when performing special assignments.
 
 ### Pay Range 7BN
+[SOURCE pp. 114-115]
 Official Rate Biweekly
 EQUIPMENT AND TOOL MECHANIC 1 (3)
 FIRE UPHOLSTERER (2)
@@ -7504,6 +7679,7 @@ Wage Rate:
 (8) Employees will receive an additional 5% incentive for lead work.
 
 ### Pay Range 7CN
+[SOURCE pp. 115-116]
 Official Rate Biweekly
 BRICKLAYER HELPER 1 (6)
 COMMERCIAL CODE ENFORCEMENT INSPECTOR 2 (1) (8)
@@ -7569,6 +7745,7 @@ Annual 58,031.74
 (9) Positions within the Fire Department receive an additional 5% when performing special assignments.
 
 ### Pay Range 7DN
+[SOURCE pp. 116-117]
 Official Rate Biweekly
 COMMERCIAL CODE ENFORCEMENT INSPECTOR 3 (1) (8)
 EQUIPMENT AND TOOL MECHANIC 3 (3)
@@ -7637,6 +7814,7 @@ Wage Rate:
 (9) Positions within the Fire Department receive an additional 5% when performing special assignments.
 
 ### Pay Range 7EN
+[SOURCE pp. 117-118]
 Official Rate Biweekly
 BOILER INSPECTOR 1 (3)
 BUILDING CONSTRUCTION INSPECTOR 1 (7)
@@ -7732,6 +7910,7 @@ Annual 60,929.70
 (17) Additional 5% biweekly when performing core forestry duties.
 
 ### Pay Range 7FN
+[SOURCE pp. 118-119]
 Official Rate Biweekly
 ELECTRICAL INSPECTOR 1 (1)
 EMERGENCY VEHICLE MECHANIC 2 (4) (12)
@@ -7808,6 +7987,7 @@ Annual 64,056.98 83,042.70
 
 
 ### Pay Range 7GN
+[SOURCE pp. 119-120]
 Official Rate Biweekly
 BOILER INSPECTOR 2 (12)
 BRICKLAYER HELPER 2 (6)
@@ -7920,6 +8100,7 @@ Wage Rate:
 (14) Positions within the Fire Department receive an additional 5% when performing special assignments.
 
 ### Pay Range 7HN
+[SOURCE pp. 120-122]
 Official Rate Biweekly
 CARPENTER 3 (2) (7)
 CEMENT FINISHER HELPER 3 (2) (7)
@@ -8004,6 +8185,7 @@ Wage Rate:
 (11) Positions within the Fire Department receive an additional 5% when performing special assignments or lead work.
 
 ### Pay Range 7IN
+[SOURCE pp. 122-123]
 Official Rate Biweekly
 BOILER INSPECTOR 3 (14)
 BRICKLAYER HELPER 3 (5) (10)
@@ -8153,6 +8335,7 @@ Wage Rate:
 (16) An employee designated as a lead worker by the DNS Commissioner will receive an additional 5% when assigned those functions.
 
 ### Pay Range 7JN
+[SOURCE pp. 123-125]
 Official Rate Biweekly
 BOILER INSPECTOR 4 (1)
 BUILDING CONSTRUCTION INSPECTOR 3 (11) CARPENTER 4 (2) (9)
@@ -8262,6 +8445,7 @@ Wage Rate:
 
 
 ### Pay Range 7KN
+[SOURCE pp. 125-126]
 Official Rate Biweekly
 BOILER INSPECTOR 5 (14)
 BRICKLAYER (3) (6)
@@ -8396,6 +8580,7 @@ Biweekly 3,365.92 Annual 87,513.92
 
 
 ### Pay Range 7LN
+[SOURCE pp. 126-128]
 Official Rate Biweekly
 BOILER INSPECTOR 6 (10)
 BUILDING CONSTRUCTION INSPECTOR 5 (9)
@@ -8504,6 +8689,7 @@ Wage Rate:
 
 
 ### Pay Range 7MN
+[SOURCE p. 128]
 Official Rate Biweekly
 BUILDING CONSTRUCTION INSPECTOR 6 ELECTRICAL INSPECTOR 5 (4)
 ELEVATOR INSPECTOR 4 (2)
@@ -8577,6 +8763,7 @@ Wage Rate:
 
 
 ### Pay Range 7NN
+[SOURCE pp. 128-129]
 Official Rate Biweekly
 ELECTRICAL INSPECTOR 6 (3)
 ELEVATOR INSPECTOR 5 (1)
@@ -8641,6 +8828,7 @@ Wage Rate:
 
 
 ### Pay Range 7ON
+[SOURCE pp. 129-130]
 Official Rate Biweekly
 ELEVATOR INSPECTOR 6 (1)
 Wage Rate:
@@ -8658,8 +8846,10 @@ Biweekly 4,873.99
 Annual 126,723.74
 
 ## SECTION 8: SERVICE AND MAINTENANCE
+[SOURCE p. 130]
 
 ### Pay Range 8AN
+[SOURCE p. 130]
 Official Rate Biweekly
 CITY LABORER (6) (7)
 CODE ENFORCEMENT INTERN 1 (8)
@@ -8703,6 +8893,7 @@ Wage Rate:
 (10) Employees will receive an additional 5% incentive for lead work.
 
 ### Pay Range 8BN
+[SOURCE pp. 130-131]
 Official Rate Biweekly CODE ENFORCEMENT INTERN 2 (2)
 CUSTODIAL WORKER 2 (3) (4) (5) (6) (7)
 INVENTORY CONTROL ASSISTANT 1 (1)
@@ -8742,6 +8933,7 @@ Wage Rate:
 (7) Employees in the Maintenance Services Section of the Police Department shall receive a premium of $10 biweekly while assigned to and performing work on the wax crew.
 
 ### Pay Range 8CN
+[SOURCE pp. 131-132]
 Official Rate Biweekly
 BRIDGE OPERATOR (2) (3)
 CUSTODIAL WORKER 3
@@ -8792,6 +8984,7 @@ Wage Rate:
 (9) Positions in the Police Department, certified as Trackmeter Technicians, and regularly performing speedometer verification work, shall receive additional compensation of $15 on a biweekly basis.
 
 ### Pay Range 8DN
+[SOURCE p. 132]
 Official Rate Biweekly
 DROP OFF CENTER ATTENDANT
 FHQ YARD ATTENDANT
@@ -8815,6 +9008,7 @@ Wage Rate:
 (2) An employee to be compensated an additional 3% when assigned to perform Brine Operations duties.
 
 ### Pay Range 8EN
+[SOURCE p. 133]
 Official Rate Biweekly
 BRIDGE OPERATOR – LEAD (4)
 ELECTRICAL SERVICES LABORER 2 (1) (8)
@@ -8857,6 +9051,7 @@ Wage Rate:
 (8) Effective Pay Period 16, 2017 an employee assigned to perform crosswalk and special purpose line painting to be paid an additional $.60 per hour.
 
 ### Pay Range 8FN
+[SOURCE pp. 133-134]
 Official Rate Biweekly
 EQUIPMENT OPERATOR 2 (2) (4) (5) (9)
 GARAGE COORDINATOR (8)
@@ -8903,6 +9098,7 @@ Wage Rate:
 (9) An employee assigned to the demolition crew and called out for emergency demolition to receive an additional 5%.
 
 ### Pay Range 8GN
+[SOURCE pp. 134-135]
 Official Rate Biweekly
 EQUIPMENT OPERATOR 3 (1) (2) (3) (4) (5)
 SEWER EXAMINER
@@ -8935,6 +9131,7 @@ Employees in a title with a pay range that is higher than the pay range for Equi
 (5) An employee assigned to the demolition crew and called out for emergency demolition to receive an additional 5%.
 
 ### Pay Range 8HN
+[SOURCE p. 135]
 Official Rate Biweekly
 SPECIAL EQUIPMENT OPERATOR I (1)
 Wage Rate:
@@ -8950,6 +9147,7 @@ Wage Rate:
 (1) Employees who receive an emergency temporary appointment to this title during GIC operations shall receive the 1% snow and ice control operation assignment pay.
 
 ### Pay Range 8IN
+[SOURCE pp. 135-136]
 Official Rate Biweekly
 DIRECTIONAL BORING MACHINE OPERATOR/WORKER (1)
 SPECIAL EQUIPMENT OPERATOR II (2)
@@ -8975,6 +9173,7 @@ Annual 64,972.96 84,839.82
 (2) Employees who receive an emergency temporary appointment to this title during GIC operations shall receive the 1% snow and ice control operation assignment pay.
 
 ### Pay Range 8JN
+[SOURCE p. 136]
 Official Rate Biweekly
 DRIVER TRAINING INSTRUCTOR (1)
 SEWER REPAIR CREW LEADER (1) (2)
@@ -9005,8 +9204,10 @@ Wage Rate:
 (5) An employee assigned to the demolition crew and called out for emergency demolition to receive an additional 5%.
 
 ## SECTION 9: PART-TIME AND INTERMITTENT
+[SOURCE p. 136]
 
 ### Pay Range 9AN
+[SOURCE pp. 136-137]
 Official Rate Daily
 ELECTION INSPECTOR (1) (2)
 Rate:
@@ -9015,6 +9216,7 @@ Daily 220.00
 (2) In compliance with the bilingual requirements of Section 203 of the Voting Rights Act, Bilingual Election Inspectors assigned to targeted sites to be paid an additional $15.00 per day.
 
 ### Pay Range 9BN
+[SOURCE p. 137]
 Official Rate Biweekly
 SEASONAL ELECTION LABORER I
 SEASONAL ELECTION LABORER II (1)
@@ -9038,6 +9240,7 @@ Wage Rate:
 
 
 ### Pay Range 9DN
+[SOURCE p. 137]
 Official Rate Daily
 CHIEF INSPECTOR (1) (2)
 Wage Rate:
@@ -9046,6 +9249,7 @@ Daily 325.00
 (2) In compliance with the bilingual election requirements of Section 203 of the Voting Rights Act, Bilingual Chief Inspectors assigned to targeted sites to be paid an additional $15.00 per day.
 
 ### Pay Range 9EN
+[SOURCE pp. 137-138]
 Official Rate Biweekly
 TEMPORARY COMMUNITY EDUCATION ASSISTANT (3)
 TEMPORARY LIBRARY REFERENCE ASSISTANT (1) (2)
@@ -9079,6 +9283,7 @@ Wage Rate:
 
 
 ### Pay Range 9FN
+[SOURCE p. 138]
 Official Rate Biweekly
 TEMPORARY LIBRARY CIRCULATION SERVICES REPRESENTATIVE (1) (3)
 SEASONAL ELECTION WORKER I (2) (4)
@@ -9106,6 +9311,7 @@ Wage Rate:
 (4) Incumbents are limited to the minimum of the range.
 
 ### Pay Range 9GN
+[SOURCE pp. 138-139]
 Official Rate Biweekly
 LEGISLATIVE SERVICES AIDE
 SCHOOL CROSSING GUARD (1) (2)
@@ -9126,6 +9332,7 @@ Annual 34,434.14
 (2) Any School Crossing Guard, School Crossing Guard (Auxiliary), School Crossing Guard Operator or School Crossing Guard Dispatcher, assigned to train another School Crossing Guard, School Crossing Guard (Auxiliary), School Crossing Guard Operator or School Crossing Guard Dispatcher shall receive fifty (.50) cents per hour in addition to their base rate as a School Crossing Guard, School Crossing Guard (Auxiliary), School Crossing Guard Operator, or School Crossing Guard Dispatcher while performing such training assignment.
 
 ### Pay Range 9HN
+[SOURCE pp. 139-140]
 Official Rate Biweekly
 SEASONAL ELECTION PROGRAM ASSISTANT (1)
 TEMPORARY LIBRARIAN I (7)
@@ -9192,6 +9399,7 @@ Wage Rate:
 
 
 ### Pay Range 9IN
+[SOURCE p. 140]
 Official Rate Biweekly
 COLLEGE INTERN (1)
 Wage Rate:
@@ -9206,6 +9414,7 @@ Wage Rate:
 (1) With the approval of the Employee Relations Director, bona fide graduate students performing Graduate Intern work may be paid at rates consistent with those paid to Graduate Interns.
 
 ### Pay Range 9JN
+[SOURCE p. 140]
 Official Rate Biweekly
 TEMPORARY WINTER RELIEF DRIVER WORKER (1)
 Wage Rate:
@@ -9228,6 +9437,7 @@ Wage Rate:
 
 
 ### Pay Range 9KN
+[SOURCE p. 140]
 Official Rate Biweekly
 SEASONAL ELECTION WORKER LEAD (1) (2)
 TEMPORARY CUSTOMER SERVICE REPRESENTATIVE I (1)
@@ -9252,6 +9462,7 @@ Wage Rate:
 (2) Temporary employees in the Office of the Election Commission who were employed in this capacity prior to July 1, 1982, shall retain their salary and benefit status.
 
 ### Pay Range 9LN
+[SOURCE p. 141]
 Official Rate Biweekly
 TEMPORARY LANDSCAPE LABORER
 Wage Rate:
@@ -9265,6 +9476,7 @@ Wage Rate:
 
 
 ### Pay Range 9MN
+[SOURCE pp. 141-142]
 Official Rate Biweekly
 CONSTRUCTION LABORER INTERN
 LIBRARY CIRCULATION AIDE
@@ -9296,6 +9508,7 @@ Wage Rate:
 Patterson, Ronald Payne, James Andrew Phillips Jr., Cornelius Rainey Jr., Demetri Randolph, Dalron J. Robinson, Tavion EE Von Lytrell Sandifer, Demara Treveon Stringer, Samone Thomas, Kenyatta Laharrius B Williams, Martell James Lee Wilson Jackson, and Aquavion Quinn Wilson, in the Department of Public Works are authorized to be paid at a wage at $1,548.87 biweekly, $40,270.69 annually, until such time as the pay range increases to include their wage rate.
 
 ### Pay Range 9NN
+[SOURCE p. 142]
 Official Rate Biweekly
 Wage Rate:
 
@@ -9308,6 +9521,7 @@ Wage Rate:
 
 
 ### Pay Range 9ON
+[SOURCE p. 142]
 Official Rate Biweekly
 EXECUTIVE ADMINISTRATIVE ASSISTANT (4)
 TEMPORARY ADMINISTRATIVE ASSISTANT II (2) (3)
@@ -9351,6 +9565,7 @@ Wage Rate:
 
 
 ### Pay Range 9PN
+[SOURCE p. 143]
 Official Rate Biweekly
 BEACH WATER MONITORING TECHNICIAN (5)
 ENGINEERING INTERN (3) (4)
@@ -9405,6 +9620,7 @@ Wage Rate:
 
 
 ### Pay Range 9QX
+[SOURCE p. 143]
 Official Rate Biweekly
 MUNICIPAL COURT COMMISSIONER
 Wage Rate:
@@ -9418,12 +9634,14 @@ Wage Rate:
 
 
 ### Pay Range 9RN
+[SOURCE pp. 143-144]
 Official Rate Biweekly
 Wage Rate:
 Biweekly 2,000.00
 Annual 52,000.00
 
 ### Pay Range 9RX
+[SOURCE p. 144]
 Official Rate Biweekly
 FIRE MEDICAL OFFICER
 Wage Rate:
@@ -9437,6 +9655,7 @@ Wage Rate:
 
 
 ### Pay Range 9TX
+[SOURCE p. 144]
 Official Rate Biweekly
 TEMPORARY EPIDEMIOLOGIST (1)
 TEMPORARY LIBRARY SERVICES MANAGER (2) (3) (4)
@@ -9463,6 +9682,7 @@ Wage Rate:
 (4) Jennifer L. Webb in the Library is to be paid the wage of $3,485.09 biweekly, $90,612.27 annually.
 
 ### Pay Range 9UN
+[SOURCE p. 144]
 Official Rate Biweekly
 Wage Rate:
 
@@ -9475,8 +9695,10 @@ Wage Rate:
 
 
 ## SECTION 10: BOARDS AND COMMISSIONS
+[SOURCE p. 144]
 
 ### Pay Range BC1
+[SOURCE pp. 144-145]
 Official Rate Biweekly
 CITY SERVICE COMMISSIONER (2)
 FIRE AND POLICE COMMISSIONER (4)
@@ -9498,6 +9720,7 @@ Biweekly $317.00
 Biweekly 253.85
 
 ### Pay Range BC2
+[SOURCE p. 145]
 Official Rate Biweekly
 ADMINISTRATIVE OFFICER, BOZA
 
@@ -9510,8 +9733,10 @@ ADMINISTRATIVE OFFICER, BOZA
 
 
 ## SECTION 11: ELECTED OFFICIALS
+[SOURCE p. 145]
 
 ### Pay Range EOE
+[SOURCE pp. 145-147]
 Official Rate Biweekly
 2024 – 2028 Term
 ALDERMAN (6) (7)
@@ -9582,8 +9807,10 @@ Annual 94,310.58
 9) At the commencement of the 2028-2032 term of office, salaries for the titles City Attorney, City Treasurer, Comptroller, and Municipal Judge shall be increased by 2% over the rates in effect for the 4th year of the 2024-2028 term. Effective pay period 10, 2029, and each year thereafter in pay period 10, these rates shall be increased by 2% for the remainder of the 2028-2032 term except as prohibited by s. 755.04, Wis. Stats.
 
 # PART II – ADMINISTRATION
+[SOURCE p. 148]
 
 ## SECTION 1: ORGANIZATION
+[SOURCE pp. 148-149]
 The rates of pay for offices and positions in the City of Milwaukee are organized by sections as pre-sented below.
 1. Officials and Administrators: Positions in which employees set broad policies, exercise overall responsibility for execution of policies, or direct work units and personnel in their respective are-as. Examples of classifications include department directors and deputies (except sworn), division managers and administrators, and technical and service supervisors.
 2. Professionals: Positions which require specialized and theoretical knowledge which is usually acquired through college training or through work experience and other training which provides comparable knowledge. Examples of classifications include engineering and technical professionals, accounting, budgeting and finance professionals, research and procurement professionals, attorneys, scientists and health professionals, enforcement/property professionals, personnel, community service, and community relations professionals, librarians and nurses.
@@ -9598,6 +9825,7 @@ The rates of pay for offices and positions in the City of Milwaukee are organize
 11. Elected Officials
 
 ## SECTION 2: RATES OF PAY
+[SOURCE p. 149]
 A. Official Rates: Hourly, daily, biweekly and annual rates of pay are listed in sections of this ordinance. Residential incentive rates pursuant to Common Council File # 251579 are also included. The official rate of pay is noted within each respective pay range. Payrolls for positions with an official hourly rate shall be based upon the number of hours employees are actually employed.
 B. Intent: This ordinance is intended to establish the policies and procedures for administering all pay and pay administration practices for positions in the City of Milwaukee. It is intended that all officers and employees shall fully cooperate with the Department of Employee Relations in the administration of the Salary Ordinance. The Department of Employee Relations is authorized to develop procedures and guidelines necessary to carry out the intent of this ordinance. The provisions of this ordinance are not intended and shall not be construed to be in conflict with the state statutes regarding collective bargaining or any provisions of collective bargaining agreements in full force and effect.
 C. Equal Opportunity: Principles of merit and equity shall prevail in all aspects of the administration of this Ordinance. As specified in Ch. 109 of the Milwaukee Code of Ordinances, it is unlawful to discriminate because of sex, race, religion, color, national origin or ancestry, age, disability, lawful source of income, marital status, sexual orientation, gender identity or expression, past or present membership in the military service, familial status, or an individual's affiliation with, or perceived affiliation with any of these categories in regard to job posting, hiring, training, tenure, promotion, compensation, or enforcement of any rule or employment policy and other terms and conditions of employment.
@@ -9605,6 +9833,7 @@ D. Correction of Obvious Errors, Omissions or Inequities: In the event that a tr
 E. Budgeted Amount for a Position Versus Salary Ordinance: In case of a variation between the amount of money set up in the budget for a particular position and the amount an incumbent of a position would normally receive under the terms of this ordinance, the employee shall be paid according to the terms of this ordinance.
 
 ## SECTION 3: SALARY AT TIME OF APPOINTMENT
+[SOURCE pp. 149-150]
 Appointment to City positions shall be at the minimum of the applicable pay range, except as otherwise authorized. Department heads are directed insofar as possible to make appointments effective at the beginning of a biweekly pay period.
 A. Recruitment Above the Minimum: Except as provided elsewhere, to recruit qualified persons, appointment of a person to a position may be at a rate above the minimum rate within the established pay range provided it is determined by the Common Council that such rate is necessary and provided there is a footnote authorizing it. Otherwise a recruitment study request must be made to the Department of Employee Relations to determine the appropriate pay range and recruitment rate necessary to recruit qualified candidates.
 B. Recruitment of Officials and Administrators (Section 1) and Professionals (Section 2): In the event it becomes necessary to recruit at a rate above the minimum, unless otherwise noted in Part I, positions classified as Officials and Administrators or Professionals in pay ranges 1AX-1KX, 2AX-2OX, and 2AN-2MN may be authorized at any rate in the pay range with the approval of the Department of Employee Relations. Positions classified as Officials and Administrator or Professionals in pay ranges 1LX-1XX and 2PX-2TX may be authorized at any rate in the pay range with the approval of the Department of Employee Relations and the Chair of the Committee on Finance and Personnel.
@@ -9614,11 +9843,13 @@ C. Recruitment of Technicians (Section 3), Skilled Crafts (Section 7), and Parap
 D. Part-time Service: Service of a part-time nature shall carry pro rata compensation. Such part-time service shall be treated as proportionately fractional for determining the number of incumbents allowed in any position. Where employment in any position is on a part-time basis the calculation of the pro rata compensation shall be made by the Comptroller.
 
 ## SECTION 4: SALARY ADJUSTMENTS, SALARY ANNIVERSARY DATES, AND LONGEVITY INCENTIVE PAY
+[SOURCE pp. 150-151]
 A. Salary Adjustments: General City employees shall receive a salary adjustment of 3% of the employee’s biweekly rate of pay effective on and after Pay Period 1, 2026.
 B. Salary Anniversary: The Department of Employee Relations shall be authorized to create and administer guidelines establishing and maintaining salary anniversary dates as necessary. An employee’s original salary anniversary date is established upon completion of 26 pay periods of service after appointment. In general, a new salary anniversary date is established upon promotion, demotion, or as determined by guidelines established by the Department of Employee Relations.
 C. Effective Pay Period 5, 2023, after 5 years of service, a 1% longevity incentive bonus will be added to an employee’s record. Longevity increases will happen once per year as allowed per the Budget Office, annually in Pay Period 5 of each year. Employees will only be eligible under this program for one longevity increase in their career.
 
 ## SECTION 5: PROMOTIONS AND SPECIAL PAY PRACTICES
+[SOURCE pp. 151-154]
 
 [TABLE unlabeled-p151: A. Promotions: This section applies to all promotions- promotions from one position to a higher level]
 position, promotion after reclassification, promotion after under-fill, promotion after reallocation,
@@ -9655,16 +9886,19 @@ I. ERP Executive Committee Incentive Pay: Through approval of the ERP Executive 
 A listing of employees designated to receive the 10% ERP incentive rate shall be maintained by the Budget Office and communicated to the Committee on Finance and Personnel as requested.
 
 ## SECTION 6: DEMOTIONS
+[SOURCE pp. 154-155]
 Demotions are under the authority of and administered by the Department of Employee Relations. Demotions are defined as movement from a pay range with a higher maximum to a pay range with a lower maximum. In no event shall a demoted employee be paid in excess of the rate the employee was earning prior to the demotion unless otherwise authorized.
 A. Demotions in Anticipation of or as a Result of Layoff/Seasonal Layoff: The salary will be the current rate of pay if it falls within the range of the position demoted to or the maximum of the new pay range, whichever is lower. In no event shall the employee be paid in excess of the rate he/she was receiving prior to the demotion.
 B. Voluntary Demotions (Career Change): The salary will be the current rate of pay if it falls within the range of the position demoted to or the maximum of the new pay range, whichever is lower. In no event shall the employee be paid in excess of the rate he/she was receiving prior to the voluntary demotion. When the demotion is to a position previously held, the employee shall revert to the rate of pay that represents the rate of pay in effect prior to the promotion.
 C. Disciplinary Demotions: A decrease in pay equivalent to the corresponding increase as described in Section 5, Promotions and Special Pay Practices, above, or the maximum of the new pay range, whichever is lower. Under no circumstances should the rate after the demotion exceed the maximum of the range. When the demotion is to a position previously held the employee shall revert to the rate of pay that represents the rate of pay in effect prior to the promotion.
 
 ## SECTION 7: HOURS OF WORK AND WORK SCHEDULES
+[SOURCE p. 155]
 A. Starting and Ending Day - Permanent Employees: Employment shall normally be started on the first working day of the week and not on Saturdays, Sunday or holidays. Compensation shall be effective from the first work day. Termination of service shall be effective on the last day of work, or the last working day of the week and not on Saturdays, Sundays or holidays except where it is absolutely necessary for said employees to work on such days. In cases of City employees shifting from one City position to another, employment shall be deemed to be continuous and there shall be no interruption of compensation.
 B. Flexible Schedule: Employees holding positions classified as exempt from the overtime provisions of the Fair Labor Standards Act and who are excluded from the provision of s. 350-5 of the Milwaukee Code of Ordinances (Exclusion from Overtime) may, upon department head approval, work a flexible schedule, so that the daily work schedule may be adjusted from time to time as necessary and appropriate to fulfill assigned duties and responsibilities. Such adjustments may include starting and quitting times that are earlier or later than established in the normal work schedule of the department, and may include more or less than eight hours in any particular day, and more or less than forty hours in any particular week.
 
 ## SECTION 8: HOLIDAY PAY
+[SOURCE pp. 155-156]
 A. Eligibility: Unless stated otherwise in a collective bargaining agreement in full force and effect, eligible employees shall receive holiday pay when the employee has been on paid status for at least two work days during the calendar week in which the holiday occurred, or on the work day immediately before and on the work day immediately following said holiday. No holiday pay shall be allowed in any case where such holiday occurred within, immediately before or immediately after a period of disciplinary suspension or unauthorized absence. Additionally, no holiday pay shall be authorized in cases where the holiday occurred within or immediately after a period of layoff. An employee who is on mandatory furlough shall be regarded as being on ‘paid status’ for purposes of interpreting this paragraph. A work day, for purposes of this section, shall be defined as an employee’s full, assigned and approved, work shift.
 B. Timing: Whenever Independence Day, July 4, falls on a Saturday, the preceding Friday shall be observed as a holiday. Whenever Independence Day, July 4, falls on a Sunday the following Monday shall be observed as a holiday. Whenever New Year's Day or Christmas Day falls on a Saturday or Sunday, the following Monday shall be observed as a holiday.
 C. Holiday Pay - Full-Time Employees working less than Full-Time: Employees working a less than full-time schedule due to medical restrictions shall be eligible for Holiday pay to the extent they are normally scheduled. Administration of this provision shall be in accordance with paragraph A, above.
@@ -9672,6 +9906,7 @@ D. Holiday Pay - Part-Time Employees: Non-exempt employees who work an average o
 E. Holiday Pay – Separating Employees: Employees separating from City service shall be eligible for Holiday Pay as long as the employee has been on paid status at least two work days during the calendar week in which the holiday occurred, one of which must be the day immediately before the holiday. Otherwise administration of this provision shall be in accordance with paragraph A, above.
 
 ## SECTION 9: SUPPLEMENTAL PAY PRACTICES
+[SOURCE pp. 156-158]
 A. Holiday Hours Worked: All hours worked on a holiday by an eligible non-exempt FLSA employee shall be considered overtime as provided for under Chapter 350-3 of the Milwaukee Code of Ordinances. Employees working on a Holiday shall not be eligible for shift differential for the hours worked on a Holiday.
 B. Interpreter Pay: Any employee who holds a position designated as bilingual in the Salary Ordinance or Positions Ordinance shall be paid an additional $2.00 per hour.
 C. On-Call Pay: Employees holding positions designated as non-exempt from FLSA required by the department to be on a mandatory on-call rotation to respond to emergencies shall be paid $15 per 24-hour regularly scheduled workday and $36 for regularly scheduled off days, holiday or furlough days. If employees are required to be on-call for a period of less than 24 hours, the amounts shall be prorated. This benefit shall not apply to employees in the Department of Public Works performing snow and ice operations.
@@ -9693,10 +9928,12 @@ M. Certification Pay: Employees who are otherwise eligible for a salary adjustme
 N. General Ice Control and Snow Plow Operation: In the Department of Public Works, employees holding positions designated as non-exempt under FLSA shall be paid an additional 1% biweekly when assigned to drive during a general ice control and snow plow operation (GIC).
 
 ## SECTION 10: RATES OF PAY FOR POLICE LIAISON AND FIRE CONTRACT ADMINISTRATOR
+[SOURCE pp. 158-159]
 A. Police Liaison Officer: The salary rate of the position of Police Liaison Officer shall be equivalent to the pay step in the pay range the employee would normally occupy had he or she remained a member of the Milwaukee Police Department. In addition, effective Pay Period 1, 2004, an employee occupying the position of Police Liaison Officer shall receive $150 biweekly as compensation in lieu of overtime and certain other payments and allowances received by a member of the Milwaukee Police Department. Effective for employees retiring on normal service retirement between January 1, 2007 and December 31, 2009 such $150 biweekly payment shall be included in the final average salary for purposes of computing an employee's retirement allowance. The amount an employee is entitled to include in the final average salary shall be the total amount of the $150 biweekly payments the employee received in any twelve (12) month period.
 B. Fire Contract Administrator: Effective PP1, 2023, the salary rate of the Association Fire Contract Administrator, who is below the rank of Captain, shall be equivalent to the fourth (4) step in pay range 4JN the employee shall maintain that step and not be eligible for any annual increments, but shall be eligible for any across-the-board increases negotiated through contract negotiations with the City. For an employee who is at the rank of Captain shall be equivalent to the step in the pay range the employee would normally occupy had he/she remained a member of the Milwaukee Fire Department. The employee shall under no circumstances be eligible for any salary payments for any work performed outside his/her regularly scheduled work shift, on a holiday, on an off day, or on a vacation day.
 
 # PART III – BOARDS AND COMMISSIONS: COMPENSATION AND REIMBURSEMENT
+[SOURCE pp. 159-160]
 A. Members of city boards may not receive other compensation for employment from the city. A member of a city board shall receive compensation for serving on a city board specified under Section 10 as long as the member is not receiving compensation for employment by the city or a city agency, apart from compensation for service on a board or commission; or as long as the member's name does not appear on a city biweekly payroll apart from serving on a board or commission; or as long as the member's name does not appear on a regular payroll of the city apart from serving on a board or commission.
 B. Reimbursement allowances for members of certain city boards are for estimated average ex-penditures in attending board meetings. A flat allowance of $20 per meeting shall be provided for the reimbursement of members of those city boards, commissions, committees and authorities listed below for a maximum of 20 meetings per calendar year ($400 per year). This flat allowance is intended as reimbursement for estimated average expenses, such as traveling, parking and other related expenses, normally incurred by members of such city boards as a consequence of their attending regular meetings of duly authorized city boards. Meetings eligible for reimbursement allowance do not include preparation meetings or subcommittee meetings.
 C. Types of boards and commissions not eligible for reimbursement allowances. It is clearly intended that members of the following types of boards and commissions shall not be eligible for any reimbursement allowances authorized by this section of the salary ordinance:
@@ -9728,14 +9965,17 @@ F. Administrative Review Board of Appeals: Regular and alternate members of the 
 G. Milwaukee Youth Council: Members of the Milwaukee Youth Council shall be compensated at the rate of $25 per meeting, for a maximum of 22 meetings per calendar year. At the end of each quarter, the City Clerk shall submit to the Comptroller’s Office a list of members eligible for payment together with a record of the number of meetings each member has attended during that quarter. Compensation shall be made at the end of each quarter or as soon as administratively feasible.
 
 # PART IV – ELECTED OFFICIALS
+[SOURCE pp. 160-161]
 A. Mayor, President of the Common Council, Aldermen: Are paid according to s. 350-100 of the Milwaukee Code of Ordinances, and Part I, Section 11 of the Salary Ordinance.
 B. City Attorney, Comptroller, and City Treasurer: The rates of pay for these offices are established per Common Council action. The rates of pay for the 2012-2016 term are established under Section 11 of the Salary Ordinance.
 C. Municipal Judges: The rate of pay for Municipal Judges is established per Common Council action pursuant to Wis. Stat. §755.04. The rate of pay for Municipal Judges is established under Section 11 of the Salary Ordinance.
 
 # PART V
+[SOURCE p. 161]
 If any section, subsection, sentence, clause, phrase or portion of this ordinance is for any reason held invalid or unconstitutional by any court of competent jurisdiction, such holding shall not affect the validity of the remaining portions thereof. The Common Council of the City of Milwaukee hereby declares that it would have passed this ordinance and each section, subsection, clause, phrase, or portion thereof, irrespective of the fact that any one or more sections, subsections, sentences, clauses, phrases, or portions thereof, be declared invalid or unconstitutional.
 
 # PART VI - SALARY ORDINANCE CHANGES
+[SOURCE p. 161]
 FOLLOWING EXTENDED IMPLEMENTATIONS
 A. Whenever a Job Evaluation Report submitted by DER Compensation inadvertently produces an error or inconsistency in relation to the salary ordinance, such errors or inconsistencies shall be investigated by DER. No incumbent shall incur a reduction of pay as a result of such errors. Administrative corrections will be submitted to the Finance and Personnel Committee for approval with an effective date retroactive to the date of error.
 This provision allows flexibility in the implementation of large and complex job studies. If there is an inconsistency between the salary ordinance and a Job Evaluation Report, the language of the report shall take precedence. Administrative corrections shall be submitted to the Finance and Personnel Committee for approval with the same effective date of the report.
