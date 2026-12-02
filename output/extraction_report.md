@@ -9,7 +9,7 @@ Table model step: off (--no-llm or no API key). Model setting: `claude-haiku-5-5
 | 2026-Positions-Ordinance-11.04.26 | 138 | 108 | 0 | 0 / 0 | 0 | 0 |
 | 2026-Salary-Ordinance-11.04.26 | 161 | 238 | 795 | 0 / 0 | 0 | 0 |
 | Master-Charter | 342 | 396 | 26 | 404 / 3 | 4 | 0 |
-| Master-V1 | 675 | 1065 | 55 | 44 / 44 | 29 | 0 |
+| Master-V1 | 675 | 1065 | 55 | 45 / 44 | 29 | 0 |
 | Master-V2 | 624 | 453 | 87 | 0 / 28 | 82 | 0 |
 | Master-V3 | 364 | 397 | 33 | 0 / 30 | 19 | 0 |
 
@@ -36,8 +36,8 @@ Checked with pdftotext and lenient patterns, not the cleaner's own heading detec
 - **2026-Salary-Ordinance-11.04.26**: the survey found no history notes in this document, so none are expected.
 - **Master-Charter**: 281 sections have their own history note; 48 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 67 have neither.
   - Sections with no history note: 1-01, 3-02, 3-03, 3-04, 3-06, 3-16.5, 3-27, 3-30, 4-10, 4-12, 4-14, 4-15, 4-18, 4-19, 4-24, 4-27, 4-32, 5-09, 7-15, 7-31, 10-01, 11-06, 11-15, 11-19, 11-26, 11-27, 11-38, 12-01, 12-07, 12-09, 12-10, 12-12, 12-13, 12-14, 12-16, 12-19, 12-20, 12-22, 12-27, 13-09 (and 27 more; full list in the manifest)
-- **Master-V1**: 33 sections have their own history note; 1031 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 3 have neither.
-  - Sections with no history note: 73-1, 82-6, 82-12
+- **Master-V1**: 34 sections have their own history note; 1031 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 2 have neither.
+  - Sections with no history note: 82-6, 82-12
 - **Master-V2**: 0 sections have their own history note; 439 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 14 have neither.
   - Sections with no history note: 239-1, 239-2, 239-3, 239-4, 239-5, 239-6, 239-7, 78-6.5, 239-8, 239-9, 239-10, 239-11, 239-12, 239-13
 - **Master-V3**: 0 sections have their own history note; 397 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 0 have neither.
