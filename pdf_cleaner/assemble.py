@@ -22,6 +22,10 @@ COMPOUND_PREFIXES = {
     "inter", "intra", "over", "under", "full", "part", "long", "short", "high", "low",
     "city", "state", "owner", "single", "double", "first", "second", "third",
 }
+# Prefixes that also begin ordinary words ("pre-" + "sented", "ex-" + "penditures"):
+# their hyphen stays only when the rest is a word. The other compound prefixes
+# are words themselves ("first-" + "cousin") and always keep it.
+BOUND_PREFIXES = {"non", "co", "pre", "post", "anti", "multi", "semi", "mid", "sub", "ex", "re", "inter", "intra"}
 LIST_MARKER = re.compile(r"^(?:\d+(?:\.\d+)*\.|[a-z](?:-\d+)*\.|\(\w{1,4}\))$")
 SUBSECTION_WORD = re.compile(r"^(?:\d+(?:\.\d+)?|[a-z](?:-\d+)*)\.$")
 WORD_CORE = re.compile(r"^[\W_]*(.*?)[\W_]*$")
@@ -102,7 +106,11 @@ def join_hyphen(left: str, right: str, vocab: Counter, stats: Stats) -> tuple[st
         # A suspended hyphen: "public- and private-sector".
         stats.hyphen_kept += 1
         return left + " " + right, False
-    if (_known(last, vocab) or last in COMPOUND_PREFIXES) and _known(first, vocab):
+    if last in COMPOUND_PREFIXES and last not in BOUND_PREFIXES:
+        # "first-" + "cousin", "double-" + "matt".
+        stats.hyphen_kept += 1
+        return left + right, True
+    if (_known(last, vocab) or last in BOUND_PREFIXES) and _known(first, vocab):
         # Two words the document uses on their own: "fixed-" + "location",
         # "hair-" + "related", "pre-" + "existing". A broken word has a part
         # that is not a word ("pre-" + "sented", "provi-" + "sions").
@@ -310,7 +318,7 @@ def extract_tocs(lines: list[Line], profile: Profile, warnings: list[str]) -> li
                     break
                 caps = t.upper() == t and re.search(r"[A-Z]{3}", t) and len(t) < 60
                 if entry_rx.match(t):
-                    m = re.match(r"^(SUBCHAPTER \d+[A-Z]?|\S+)\s*(.*)$", t)
+                    m = re.match(r"^(SUBCHAPTER \d+(?:\.\d+)?[A-Z]?|\S+)\s*(.*)$", t)
                     rows.append([m.group(1), m.group(2)])
                     after_sub = 3 if t.startswith("SUBCHAPTER") else 0
                 elif rows and after_sub and (caps or not rows[-1][1]):
@@ -321,6 +329,10 @@ def extract_tocs(lines: list[Line], profile: Profile, warnings: list[str]) -> li
                 elif caps and (not first.bold or _label_before_entry(lines, j, entry_rx)):
                     # Group label inside a TOC, e.g. "CITY ATTORNEY".
                     rows.append(["", t])
+                elif caps and first.bold:
+                    # A bold title with no entries after it, such as the chapter
+                    # name repeated where the text starts ("ZONING"), ends the TOC.
+                    break
                 elif rows and (c.x0 > c.zone_left + 10 or (len(t) < 45 and not first.bold)):
                     rows[-1][1] = _continue_cell(rows[-1][1], t)
                 else:

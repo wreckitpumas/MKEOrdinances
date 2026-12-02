@@ -1039,98 +1039,98 @@
   {
    "page": 148,
    "start": 286494,
-   "end": 289782,
+   "end": 289781,
    "printed_page": "148",
    "revised": null
   },
   {
    "page": 149,
-   "start": 289782,
-   "end": 292688,
+   "start": 289781,
+   "end": 292687,
    "printed_page": "149",
    "revised": null
   },
   {
    "page": 150,
-   "start": 292688,
-   "end": 296041,
+   "start": 292687,
+   "end": 296040,
    "printed_page": "150",
    "revised": null
   },
   {
    "page": 151,
-   "start": 296041,
-   "end": 298481,
+   "start": 296040,
+   "end": 298473,
    "printed_page": "151",
    "revised": null
   },
   {
    "page": 152,
-   "start": 298481,
-   "end": 302814,
+   "start": 298473,
+   "end": 302806,
    "printed_page": "152",
    "revised": null
   },
   {
    "page": 153,
-   "start": 302814,
-   "end": 305758,
+   "start": 302806,
+   "end": 305750,
    "printed_page": "153",
    "revised": null
   },
   {
    "page": 154,
-   "start": 305758,
-   "end": 309068,
+   "start": 305750,
+   "end": 309060,
    "printed_page": "154",
    "revised": null
   },
   {
    "page": 155,
-   "start": 309068,
-   "end": 312570,
+   "start": 309060,
+   "end": 312562,
    "printed_page": "155",
    "revised": null
   },
   {
    "page": 156,
-   "start": 312570,
-   "end": 315803,
+   "start": 312562,
+   "end": 315795,
    "printed_page": "156",
    "revised": null
   },
   {
    "page": 157,
-   "start": 315803,
-   "end": 319579,
+   "start": 315795,
+   "end": 319571,
    "printed_page": "157",
    "revised": null
   },
   {
    "page": 158,
-   "start": 319579,
-   "end": 323777,
+   "start": 319571,
+   "end": 323769,
    "printed_page": "158",
    "revised": null
   },
   {
    "page": 159,
-   "start": 323777,
-   "end": 326576,
+   "start": 323769,
+   "end": 326567,
    "printed_page": "159",
    "revised": null
   },
   {
    "page": 160,
-   "start": 326576,
-   "end": 329220,
+   "start": 326567,
+   "end": 329211,
    "printed_page": "160",
    "revised": null
   },
   {
    "page": 161,
-   "start": 329220,
-   "end": 331284,
+   "start": 329211,
+   "end": 331275,
    "printed_page": "161",
    "revised": null
   }
@@ -2489,79 +2489,79 @@
   {
    "level": 2,
    "text": "SECTION 2: RATES OF PAY",
-   "offset": 289862,
+   "offset": 289861,
    "page": 149
   },
   {
    "level": 2,
    "text": "SECTION 3: SALARY AT TIME OF APPOINTMENT",
-   "offset": 292384,
+   "offset": 292383,
    "page": 149
   },
   {
    "level": 2,
    "text": "SECTION 4: SALARY ADJUSTMENTS, SALARY ANNIVERSARY DATES, AND LONGEVITY INCENTIVE PAY",
-   "offset": 295287,
+   "offset": 295286,
    "page": 150
   },
   {
    "level": 2,
    "text": "SECTION 5: PROMOTIONS AND SPECIAL PAY PRACTICES",
-   "offset": 296385,
+   "offset": 296384,
    "page": 151
   },
   {
    "level": 2,
    "text": "SECTION 6: DEMOTIONS",
-   "offset": 307866,
+   "offset": 307858,
    "page": 154
   },
   {
    "level": 2,
    "text": "SECTION 7: HOURS OF WORK AND WORK SCHEDULES",
-   "offset": 309537,
+   "offset": 309529,
    "page": 155
   },
   {
    "level": 2,
    "text": "SECTION 8: HOLIDAY PAY",
-   "offset": 310943,
+   "offset": 310935,
    "page": 155
   },
   {
    "level": 2,
    "text": "SECTION 9: SUPPLEMENTAL PAY PRACTICES",
-   "offset": 313297,
+   "offset": 313289,
    "page": 156
   },
   {
    "level": 2,
    "text": "SECTION 10: RATES OF PAY FOR POLICE LIAISON AND FIRE CONTRACT ADMINISTRATOR",
-   "offset": 321938,
+   "offset": 321930,
    "page": 158
   },
   {
    "level": 1,
    "text": "PART III – BOARDS AND COMMISSIONS: COMPENSATION AND REIMBURSEMENT",
-   "offset": 323777,
+   "offset": 323769,
    "page": 159
   },
   {
    "level": 1,
    "text": "PART IV – ELECTED OFFICIALS",
-   "offset": 328771,
+   "offset": 328762,
    "page": 160
   },
   {
    "level": 1,
    "text": "PART V",
-   "offset": 329446,
+   "offset": 329437,
    "page": 161
   },
   {
    "level": 1,
    "text": "PART VI - SALARY ORDINANCE CHANGES",
-   "offset": 330050,
+   "offset": 330041,
    "page": 161
   }
  ],
@@ -6669,7 +6669,7 @@
    "id": "SECTION 2: RATES OF PAY",
    "heading": "SECTION 2: RATES OF PAY",
    "level": 2,
-   "offset": 289862,
+   "offset": 289861,
    "page": 149,
    "chapter": null,
    "history_notes": 0,
@@ -6686,7 +6686,7 @@
    "id": "SECTION 3: SALARY AT TIME OF APPOINTMENT",
    "heading": "SECTION 3: SALARY AT TIME OF APPOINTMENT",
    "level": 2,
-   "offset": 292384,
+   "offset": 292383,
    "page": 149,
    "chapter": null,
    "history_notes": 0,
@@ -6705,7 +6705,7 @@
    "id": "SECTION 4: SALARY ADJUSTMENTS, SALARY ANNIVERSARY DATES, AND LONGEVITY INCENTIVE PAY",
    "heading": "SECTION 4: SALARY ADJUSTMENTS, SALARY ANNIVERSARY DATES, AND LONGEVITY INCENTIVE PAY",
    "level": 2,
-   "offset": 295287,
+   "offset": 295286,
    "page": 150,
    "chapter": null,
    "history_notes": 0,
@@ -6724,7 +6724,7 @@
    "id": "SECTION 5: PROMOTIONS AND SPECIAL PAY PRACTICES",
    "heading": "SECTION 5: PROMOTIONS AND SPECIAL PAY PRACTICES",
    "level": 2,
-   "offset": 296385,
+   "offset": 296384,
    "page": 151,
    "chapter": null,
    "history_notes": 0,
@@ -6747,7 +6747,7 @@
    "id": "SECTION 6: DEMOTIONS",
    "heading": "SECTION 6: DEMOTIONS",
    "level": 2,
-   "offset": 307866,
+   "offset": 307858,
    "page": 154,
    "chapter": null,
    "history_notes": 0,
@@ -6766,7 +6766,7 @@
    "id": "SECTION 7: HOURS OF WORK AND WORK SCHEDULES",
    "heading": "SECTION 7: HOURS OF WORK AND WORK SCHEDULES",
    "level": 2,
-   "offset": 309537,
+   "offset": 309529,
    "page": 155,
    "chapter": null,
    "history_notes": 0,
@@ -6783,7 +6783,7 @@
    "id": "SECTION 8: HOLIDAY PAY",
    "heading": "SECTION 8: HOLIDAY PAY",
    "level": 2,
-   "offset": 310943,
+   "offset": 310935,
    "page": 155,
    "chapter": null,
    "history_notes": 0,
@@ -6802,7 +6802,7 @@
    "id": "SECTION 9: SUPPLEMENTAL PAY PRACTICES",
    "heading": "SECTION 9: SUPPLEMENTAL PAY PRACTICES",
    "level": 2,
-   "offset": 313297,
+   "offset": 313289,
    "page": 156,
    "chapter": null,
    "history_notes": 0,
@@ -6823,7 +6823,7 @@
    "id": "SECTION 10: RATES OF PAY FOR POLICE LIAISON AND FIRE CONTRACT ADMINISTRATOR",
    "heading": "SECTION 10: RATES OF PAY FOR POLICE LIAISON AND FIRE CONTRACT ADMINISTRATOR",
    "level": 2,
-   "offset": 321938,
+   "offset": 321930,
    "page": 158,
    "chapter": null,
    "history_notes": 0,
@@ -6842,7 +6842,7 @@
    "id": "PART III – BOARDS AND COMMISSIONS: COMPENSATION AND REIMBURSEMENT",
    "heading": "PART III – BOARDS AND COMMISSIONS: COMPENSATION AND REIMBURSEMENT",
    "level": 1,
-   "offset": 323777,
+   "offset": 323769,
    "page": 159,
    "chapter": null,
    "history_notes": 0,
@@ -6861,7 +6861,7 @@
    "id": "PART IV – ELECTED OFFICIALS",
    "heading": "PART IV – ELECTED OFFICIALS",
    "level": 1,
-   "offset": 328771,
+   "offset": 328762,
    "page": 160,
    "chapter": null,
    "history_notes": 0,
@@ -6880,7 +6880,7 @@
    "id": "PART V",
    "heading": "PART V",
    "level": 1,
-   "offset": 329446,
+   "offset": 329437,
    "page": 161,
    "chapter": null,
    "history_notes": 0,
@@ -6897,7 +6897,7 @@
    "id": "PART VI - SALARY ORDINANCE CHANGES",
    "heading": "PART VI - SALARY ORDINANCE CHANGES",
    "level": 1,
-   "offset": 330050,
+   "offset": 330041,
    "page": 161,
    "chapter": null,
    "history_notes": 0,
@@ -26090,13 +26090,13 @@
    "column_headers": [
     "",
     "Promotions into a position within the following pay ranges: Technicians Pay Ranges 3AN to 3VN Paraprofessionals Pay Ranges 5AN to 5ON Administrative Support Pay Ranges 6AN to 6ON Skilled Craft Pay Ranges 7AN to 7ON Service & Maintenance Pay Ranges 8AN to 8JN Part-time and Intermittent Pay Ranges 9AN to 9UN Protective Services Pay Ranges 4AN to 4MN and 4NX & 4PX",
-    "Shall be at the rate of pay 5% above the rate of pay prior to the promotion or the minimum of the new range (or the foot-noted minimum recruitment rate) whichever is greatest. In accordance with applicable provi-sions within the Collective Bargaining Agreement."
+    "Shall be at the rate of pay 5% above the rate of pay prior to the promotion or the minimum of the new range (or the footnoted minimum recruitment rate) whichever is greatest. In accordance with applicable provisions within the Collective Bargaining Agreement."
    ],
    "rows": 2,
    "pages": [
     151
    ],
-   "offset": 296458,
+   "offset": 296457,
    "method": "deterministic",
    "fidelity": "pass",
    "fidelity_detail": "all tokens match the text layer",
@@ -26109,11 +26109,11 @@
   }
  ],
  "stats": {
-  "hyphen_joined": 281,
-  "hyphen_kept": 5,
+  "hyphen_joined": 289,
+  "hyphen_kept": 3,
   "hyphen_uncertain": 17,
   "dot_leaders_collapsed": 0,
-  "output_chars": 331284
+  "output_chars": 331275
  },
  "removed_running_text": {
   "footer:# Salary Ordinance Page #": 160,

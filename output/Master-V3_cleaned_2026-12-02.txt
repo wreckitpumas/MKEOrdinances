@@ -145,7 +145,7 @@ Common council oversight with respect to community development shall be assigned
 |  |  |
 | --- | --- |
 | 302-3 | Board of Election Commissioners |
-| 302-5 | Election of Party Committee- persons |
+| 302-5 | Election of Party Committeepersons |
 | 302-7 | Voting Procedure When Name Not Listed, Paper Ballot |
 | 302-9 | Board of Absentee Ballot Canvassers |
 [/TABLE]
@@ -490,7 +490,7 @@ In addition to any other action, any person violating this chapter shall be subj
 | 304-93 | Tax Incremental Districts - Authorized Funding |
 | 304-95 | Tax Incremental Districts - Inclusion of Street-Paving Costs in Project Plans |
 | 304-96 | Tax Incremental Districts - Extension To Fund Affordable Housing and Improvements to the City’s Housing Stock |
-| 304-97 | City Financial Assistance to For- Profit Institutions of Higher Education |
+| 304-97 | City Financial Assistance to For-Profit Institutions of Higher Education |
 | 304-100 | Sales and Use Tax |
 [/TABLE]
 
@@ -624,12 +624,12 @@ c-2. All other contributions shall be placed in a trust account.
 a. The expenditure of a contribution which has been deposited in a revenue account or a trust account shall occur only after the common council provides the necessary budgetary and expenditure authority.
 b. Upon adoption of a common council resolution authorizing appropriation of contribution funds to a department for expenditure, the city comptroller shall establish a special account in the department's budget to account for the expenditure of the funds. In addition, the city comptroller shall transfer appropriations consistent with the authorizing resolution.
 c. The balance in each special contribution account shall be fully encumbered by the administering city department as soon as administratively feasible. The encumbrance shall be periodically reviewed as required by the city comptroller.
-d. Expenditure of contribution funds must be for the purpose or purposes specified by the donor. Expenditure for a different purpose shall require approval of the donor and acceptance by the common council, relevant common council committee or the department of administrationbudget and management division, as appropriate.
+d. Expenditure of contribution funds must be for the purpose or purposes specified by the donor. Expenditure for a different purpose shall require approval of the donor and acceptance by the common council, relevant common council committee or the department of administration-budget and management division, as appropriate.
 e. The administering department shall be responsible for reporting to the common council on the expenditure of contributions.
 f. Expenditures are to be in accordance with prescribed city policies and procedures, provided that contribution funds may be used for the purchase of alcohol beverages and related services.
 6. CARRYOVER. The city comptroller may carry over unexpended funds in each special contribution account until all funds are expended. The carryover of unexpended funds shall continue until all funds are expended or the administering city department or agency responsible for the contribution account requests that any remaining unexpended funds not be carried over The administering city department or agency shall notify the city comptroller if a carryover of funds is not required. Unexpended funds not carried over shall revert to the tax stabilization fund.
 7. DOCUMENTATION.
-a. When contributions are deposited in a trust account, the affected department shall prepare a plan for expenditure of the funds within one year of their receipt. This plan shall be submitted to the department of administrationbudget and management division, with a copy provided to the city comptroller.
+a. When contributions are deposited in a trust account, the affected department shall prepare a plan for expenditure of the funds within one year of their receipt. This plan shall be submitted to the department of administration-budget and management division, with a copy provided to the city comptroller.
 b. Documentation relating to restrictions specified by the donor or donors of a contribution, such as a will, letter of intent or similar document, shall be included in the common council resolution accepting the contribution or made part of the file as it becomes available.
 
 ### 304-25. Municipal Vehicle Registration Fee.
@@ -661,7 +661,7 @@ c. The penalties for violations occurring between the hours of 8:00 p.m. and 5:0
 
 ### 304-26.5. Clean Energy Financing.
 [SOURCE pp. 48-52 | revised 12/16/2025, 6/21/2022, 3/23/2021]
-1. PURPOSE. The city finds that renovations of privately-owned commercial properties made to improve energy efficiency, expand electric vehicle infrastructure, save water, use renewable energy, increase property values, stimulate local economic activity, provide environmental benefits, remediate brownfield sites, replace outdated water service lines and promote the general welfare of city residents. The purpose of this section is to facilitate loans arranged by commercial property owners to make energyefficient renovations by treating principal and interest repayments, fees and other charges for these loans as special charges that shall be eligible for inclusion on the tax bill for these properties or administration by a third party.
+1. PURPOSE. The city finds that renovations of privately-owned commercial properties made to improve energy efficiency, expand electric vehicle infrastructure, save water, use renewable energy, increase property values, stimulate local economic activity, provide environmental benefits, remediate brownfield sites, replace outdated water service lines and promote the general welfare of city residents. The purpose of this section is to facilitate loans arranged by commercial property owners to make energy-efficient renovations by treating principal and interest repayments, fees and other charges for these loans as special charges that shall be eligible for inclusion on the tax bill for these properties or administration by a third party.
 2. DEFINITIONS.
 a. “Annual installment” means the portion of the loan amount that is due for a particular year under the loan agreement.
 b. “Default loan balance” means the outstanding balance of a PACE loan at the time the city receives foreclosure proceeds on a property subject to special charges under this section.
@@ -1044,7 +1044,7 @@ b. Owner-Occupancy. A deed may include an owner-occupancy requirement for a set 
 10. SALE PROCEEDS. Upon the sale of a tax-deeded property, the city shall follow s. 75.36(3), Wis. Stats., regarding payment of any surplus, as defined therein, to the former owner. The applicable city departments are authorized to make arrangements with Milwaukee county for recovery of unclaimed funds after the statutory holding period.
 11. ADOPTION OF STATE STATUTES FOR SALES OF PROPERTY. The city of Milwaukee adopts ss. 62.22(1) and 62.23(17), Wis. Stats., pursuant to the council’s authority under s. 62.03(2) Wis. Stats. Pursuant to those provisions, and to s. 62.11(5), Wis. Stats., and s. 4-10 of the city charter, a sale or conveyance authorized under this section may be to a person or entity for adequate fair market consideration, which consideration may recognize monetary as well as non-monetary consideration, including, but not limited to, those buyer policies and other considerations referred to in sub. 8, so long as the sale or conveyance is conducted in accordance with this section and applicable state statutes.
 12. LEASING CITY-OWNED REAL ESTATE. a. Garden Permits. Annual leases, for no longer than the growing season, may be issued to individuals by the department to permit those individuals to plant and cultivate gardens on a city-owned property. These leases shall only be offered after the initial listing of the property.
-b. Residential Units. The department is authorized to lease residential units, on a monthto-month basis, to existing occupants of residential real property at its discretion.
+b. Residential Units. The department is authorized to lease residential units, on a month-to-month basis, to existing occupants of residential real property at its discretion.
 c. Commercial Units. The department is authorized to lease commercial units to existing occupants of commercial real property at its discretion.
 d. Lease-to-Purchase Preference. If all of the following conditions are met, the department in its discretion may offer a tenant first priority to purchase a city-owned, tax-deeded one- to 3-unit residential property:
 d-1. The property is subject to the listing deadlines provided in s. 75.69(1) and (1m), Wis. Stats.
@@ -1319,42 +1319,46 @@ c. In any year in which the amount of city sales and use tax collected under thi
 [HISTORY ch. 304] For the legislative history of chapter 304, contact the Municipal Research Library.
 
 # CHAPTER 305: CITY CLERK
-TABLE SUBCHAPTER 1 SUBCHAPTER 1 GENERAL PROVISIONS
-GENERAL PROVISIONS
+
+[TABLE toc-ch305: TABLE]
+|  |  |
+| --- | --- |
+| SUBCHAPTER 1 | GENERAL PROVISIONS |
+| 305-1 | Notification of Tax Refund, etc. |
+| SUBCHAPTER 2 | LEGISLATIVE REFERENCE BUREAU |
+| 305-30 | Reference and Research Duties and Responsibilities |
+| SUBCHAPTER 2.5 | MUNICIPAL RESEARCH LIBRARY |
+| 305-31 | Duties Relating to the Milwaukee Code |
+| 305-32 | Official Depository for City Documents |
+| 305-33 | Collection of Reference Materials |
+| SUBCHAPTER 3 | LOBBYING |
+| 305-41 | Purpose |
+| 305-43 | Definitions |
+| 305-45 | Lobbyists and Principals - Registration Required |
+| 305-47 | Principals’ Expense Statements |
+| 305-49 | Termination of Lobbyist Status |
+| 305-51 | Exceptions |
+| 305-53 | Duties of the City Clerk |
+| 305-55 | Prohibited Practices |
+| 305-57 | Allegations of Violations |
+| 305-59 | Suspensions, Violations and Penalties |
+| SUBCHAPTER 4 | DIVISION OF LEGISLATIVE AFFAIRS |
+| 305-61 | Creation |
+| 305-63 | Definition |
+| 305-65 | Duties |
+[/TABLE]
+
+
+## SUBCHAPTER 1: GENERAL PROVISIONS
 
 ### 305-1. Notification of Tax Refund, etc.
 [SOURCE p. 71 | revised 1/17/2024]
-305-1 Notification of Tax Refund, etc. The city clerk shall notify the commissioner of assessments of the cancellation, remission, or SUBCHAPTER 2 annulling of any tax or assessment, or of the LEGISLATIVE REFERENCE BUREAU refunding of the amount thereof, including the amount and year of the tax or assessment, the 305-30 Reference and Research Duties and reason why the same was cancelled, annulled, Responsibilities or remitted, and the amount refunded. The commissioner shall maintain a record of all facts SUBCHAPTER 2.5 so communicated to him or her by the clerk.
-MUNICIPAL RESEARCH LIBRARY
-305-31 Duties Relating to the Milwaukee
-Code
-305-32 Official Depository for City
-Documents
-305-33 Collection of Reference Materials
-
-## SUBCHAPTER 3: LOBBYING
-305-41 Purpose
-305-43 Definitions
-305-45 Lobbyists and Principals -
-Registration Required
-305-47 Principals’ Expense Statements
-305-49 Termination of Lobbyist Status
-305-51 Exceptions
-305-53 Duties of the City Clerk
-305-55 Prohibited Practices
-305-57 Allegations of Violations
-305-59 Suspensions, Violations and
-Penalties
-
-## SUBCHAPTER 4: DIVISION OF LEGISLATIVE AFFAIRS
-305-61 Creation
-305-63 Definition
-305-65 Duties
+The city clerk shall notify the commissioner of assessments of the cancellation, remission, or annulling of any tax or assessment, or of the refunding of the amount thereof, including the amount and year of the tax or assessment, the reason why the same was cancelled, annulled, or remitted, and the amount refunded. The commissioner shall maintain a record of all facts so communicated to him or her by the clerk.
 
 ## SUBCHAPTER 2: LEGISLATIVE REFERENCE BUREAU
 
 ### 305-30. Reference and Research Duties and Responsibilities.
-[SOURCE pp. 73, 75 | revised 1/17/2024]
+[SOURCE p. 73 | revised 1/17/2024]
 The legislative reference bureau shall:
 1. Report upon the laws and ordinances relating to any subject upon which the bureau may be requested to report by any common council member or committee, or the mayor, or the head of any city department, or any city board or commission; and accumulate data with respect to the operation and effect of such laws and ordinances.
 2. Report upon any subject relating to local, municipal, urban, or governmental affairs upon which the bureau may be requested to report by any common council member or committee.
@@ -1362,8 +1366,8 @@ The legislative reference bureau shall:
 4. Provide budget analysis for the common council and all council committees.
 5. Upon request, provide fiscal analysis for the common council and all council committees on matters that are or may be for consideration before the common council.
 6. Periodically submit to the common council non-substantive revision ordinances to renumber provisions of the code, correct and standardize cross-references, clarify effective dates, delete redundant or superfluous text, correct or improve grammar, correct names or titles, eliminate discriminatory language, and similar technical amendments.
-SUBCHAPTER 2.5
-MUNICIPAL RESEARCH LIBRARY
+
+## SUBCHAPTER 2.5: MUNICIPAL RESEARCH LIBRARY
 
 ### 305-31. Duties Relating to the Milwaukee Code.
 [SOURCE p. 75 | revised 1/17/2024]
@@ -1699,7 +1703,7 @@ j. Land Acquisition for the Milwaukee School Board. The department of facilities
 
 ### 308-28. Procedure for Vacating a Street or Alley.
 [SOURCE pp. 108-110 | revised 6/23/2015, 9/26/2017]
-1. ABUTTING PROPERTY OWNERS OR COMMON COUNCIL TO INITIATE. Pursuant to s. 62.73, Wis. Stats., vacation of any street or alley under the control of the city may be initiated either by a petition to the common council signed by the owners of all property which abuts the street or alley proposed for vacation or by a resolution adopted by the common council. Vacation may be initiated by common council resolution only if the city, one of its affiliated agencies or another governmental unit is the owner of property abutting the street or alley proposed for vacation, or if the vacation is a necessary component of a publiclysupported project of the city, one of its affiliated agencies or another governmental unit.
+1. ABUTTING PROPERTY OWNERS OR COMMON COUNCIL TO INITIATE. Pursuant to s. 62.73, Wis. Stats., vacation of any street or alley under the control of the city may be initiated either by a petition to the common council signed by the owners of all property which abuts the street or alley proposed for vacation or by a resolution adopted by the common council. Vacation may be initiated by common council resolution only if the city, one of its affiliated agencies or another governmental unit is the owner of property abutting the street or alley proposed for vacation, or if the vacation is a necessary component of a publicly-supported project of the city, one of its affiliated agencies or another governmental unit.
 2. FILING OR FORWARDING OF PRELIMINARY VACATION APPLICATION OR VACATION INITIATION RESOLUTION. A preliminary application for vacation of a street or alley may be submitted by any owner of property which abuts the street or alley proposed for vacation. Such application shall be filed with the department of city development and shall be accompanied by the appropriate fee specified in s. 81-116-1. Alternatively, whenever the common council adopts a resolution initiating vacation proceedings, the city clerk shall forward a copy of the resolution to the department of city development.
 3. DEPARTMENT OF CITY DEVELOPMENT TASKS. Upon receipt of a preliminary application for vacation of a street or alley, or a resolution initiating a vacation, the department of city development shall:
 a. Prepare and submit to the city clerk, for introduction by the common council, a resolution vacating the street or alley proposed for vacation. If the vacation was initiated by common council resolution and the council desires to waive the charges identified in s. 81-116-1-c, the vacation resolution shall identify a specific alternative funding source, including a budgetary account number, to cover the costs associated with the vacation.
@@ -1890,9 +1894,8 @@ cr = created rc = repealed and recreated rp = repealed
 
 
 # CHAPTER 309: PUBLIC WORKS
-Table
 
-[TABLE toc-ch309: (untitled)]
+[TABLE toc-ch309: Table]
 |  |  |
 | --- | --- |
 | 309-1 | Department of Public Works |
@@ -2226,7 +2229,7 @@ a. All contracts and leases shall require the maintenance of policies of insuran
 b. All parking contracts including leases shall require a performance bond or a letter of credit as determined by the commissioner of public works. The amount of the deposit, bond or letter of credit required shall be determined by the commissioner and shall be adequate to fully protect the city under the provisions of the contract or lease. All bonds or letters of credit shall be reviewed and approved by the city attorney and subsequently filed with the commissioner of public works.
 4. PARKING FACILITY DATA. The commissioner of public works shall maintain data regarding the number of parking spaces and the number of accessible parking spaces in city-owned parking facilities. This data shall be maintained for both public and employee parking facilities and be reported quarterly to the public works committee. In this subsection, an accessible parking space shall have the same meaning as in the current Americans with Disabilities Act Standards for Accessible Design.
 
-### 309-71. Assessment and Collection of Boardup Expenses Incurred by the Department of Public Works.
+### 309-71. Assessment and Collection of Board-up Expenses Incurred by the Department of Public Works.
 [SOURCE p. 158 | revised 9/22/2026]
 The costs incurred by the commissioner of public works in boarding and securing from unlawful entry, open or unsecured structures may be assessed and collected as a special charge. Delinquencies placed upon the tax rolls shall be subject to payment and settlement as provided in ch. 19 of the city charter.
 
@@ -2257,9 +2260,8 @@ b. If, upon review by the commissioner of public works, it is determined that al
 [HISTORY ch. 309] For the legislative history of chapter 309, contact the Municipal Research Library.
 
 # CHAPTER 310: DEPARTMENT OF ADMINISTRATION
-Table
 
-[TABLE toc-ch310: (untitled)]
+[TABLE toc-ch310: Table]
 |  |  |
 | --- | --- |
 | 310-1 | Definitions |
@@ -2277,7 +2279,7 @@ Table
 | 310-15 | Purchase of Products Made from Recycled Materials |
 | 310-16 | Placement of Vending Machines on City Property |
 | 310-17 | Ethical Procurement |
-| 310-18 | Purchase of Low- and Zero- Emission Vehicles |
+| 310-18 | Purchase of Low- and Zero-Emission Vehicles |
 | 310-18.3 | Purchase of American Made Vehicles |
 | 310-18.5 | Purchase of Neighborhood Electric Vehicles |
 | 310-18.7 | Electronic Waste Recycling |
@@ -2388,7 +2390,7 @@ b. Assist current or prospective employees in earning high school diplomas.
 c. Underwrite or facilitate industry-linked career-assessed pre-employment services, subsidized or unsubsidized work experience, including internships, job shadowing, on-the-job training, and summer employment.
 d. Partner with a selected employment service agency to monitor and track individualized employment plans.
 e. Provide, underwrite or facilitate industry-linked career-based instruction to current and prospective employees in areas, including but not limited to, blueprint reading, basic math and measurement, technical math, labor history, construction culture and essential skills, health and safety awareness, manufacturing process and production, maintenance, budgeting and financial literacy.
-f. Provide or facilitate occupationalskills training and related adult mentoring and networking.
+f. Provide or facilitate occupational-skills training and related adult mentoring and networking.
 g. Underwrite or facilitate subsidized or unsubsidized programs which provide supportive services for current or prospective employees to obtain or fund the following:
 g-1. Valid driver’s licenses.
 g-2. Transportation vouchers to work and home.
@@ -2533,7 +2535,7 @@ g-2. Contractors shall be subject to termination, suspension or cancellation of 
 
 ### 310-18. Purchase of Low- and Zero-Emission Vehicles.
 [SOURCE pp. 171-172 | revised 3/21/2023]
-1. DECLARATION OF POLICY. It is a goal of the city and a matter of legitimate concern to its government, constituents and environment, that the city reduce the burning of conventional motor vehicle fuels and increase the use of vehicles powered by clean energy sources. It shall be city policy that purchasing decisions reflect that goal, and when vehicles are replaced or added to municipal fleets, the purchase of low-and zero-emission vehicles shall be prioritized to the greatest extent practicable. The city will lead by example in making economically and environmentally responsible purchasing decisions which will encourage individuals, businesses and other levels of government to do the same.
+1. DECLARATION OF POLICY. It is a goal of the city and a matter of legitimate concern to its government, constituents and environment, that the city reduce the burning of conventional motor vehicle fuels and increase the use of vehicles powered by clean energy sources. It shall be city policy that purchasing decisions reflect that goal, and when vehicles are replaced or added to municipal fleets, the purchase of low- and zero-emission vehicles shall be prioritized to the greatest extent practicable. The city will lead by example in making economically and environmentally responsible purchasing decisions which will encourage individuals, businesses and other levels of government to do the same.
 2. DEFINITIONS. In this section:
 a. “Alternative fuel vehicle” means a vehicle powered by an internal combustion engine that is capable of running on an alternative fuel, such as compressed natural gas or compressed renewable natural gas.
 b. “Biomethane” means a pipelinequality fuel produced by purifying the biogas generated through the anaerobic digestion of organic materials, or through a thermochemical process such as gasification. Biomethane is also referred to as renewable natural gas.
@@ -2570,7 +2572,7 @@ d. Departments shall consult the climate mayors electric vehicle purchasing coll
 e. Departments shall use the U.S. department of energy alternative fuels data center vehicle cost calculator or the dashboard for rapid vehicle electrification tool to calculate total lifecycle costs. The cost of gasoline or diesel entered into the calculator shall be the average cost of the fuel in the year the analysis is being done.
 8. VEHICLE CHARGING INFRASTRUCTURE. The city shall install and maintain the charging infrastructure necessary to own and operate electric and plug-in vehicles within its fleet.
 9. MONITORING AND ENFORCEMENT. The contracting agency or department shall monitor purchases for compliance with this section.
-10. REPORTING. The department of public works, the police department, the fire department and port Milwaukee shall report annually on the progress of the transition to low-and zero-emission vehicles.
+10. REPORTING. The department of public works, the police department, the fire department and port Milwaukee shall report annually on the progress of the transition to low- and zero-emission vehicles.
 
 ### 310-18.3. Purchase of American-Made Vehicles.
 [SOURCE pp. 172-173 | revised 3/21/2023]
@@ -2969,9 +2971,8 @@ cr = created rc = repealed and recreated rp = repealed
 
 
 # CHAPTER 316: HOUSING TRUST FUND
-Table
 
-[TABLE toc-ch316: (untitled)]
+[TABLE toc-ch316: Table]
 |  |  |
 | --- | --- |
 | 316-1 | Establishment; Purpose |
@@ -3020,7 +3021,7 @@ d. Adopt rules, guidelines and criteria to assist the board in carrying out its 
 ### 316-7. Financing the Housing Trust Fund.
 [SOURCE pp. 230-231 | revised 5/8/2007]
 1. SOURCES. a. It is anticipated that the housing trust fund is to be funded by sources identified in common council resolution file number 060071, such as start-up funding using general obligation bonds, surplus Potawatomi Bingo Casino revenues, post-closure tax incremental district revenues, excess payments in lieu of taxes and other funding sources that may be identified by the common council and the housing trust advisory board.
-b. The housing trust fund shall be initially capitalized for a maximum of $5 million in general obligation proceeds, with the resulting annual debt service being amortized by surplus Potawatomi Bingo Casino revenues, post-closure tax incremental district revenues, excess payments in lieu of taxes, and secondarily by the property tax levy. Bonds shall be issued as bondfunded projects are approved by the common council. These bonds shall be issued such that bond-sale proceeds will be used for a purpose for which the city will be exempt from the requirement to hold a referendum on the bond sale, as provided in state law. This bond sale shall be considered a one-time commitment intended to provide start-up funding for the housing trust fund.
+b. The housing trust fund shall be initially capitalized for a maximum of $5 million in general obligation proceeds, with the resulting annual debt service being amortized by surplus Potawatomi Bingo Casino revenues, post-closure tax incremental district revenues, excess payments in lieu of taxes, and secondarily by the property tax levy. Bonds shall be issued as bond-funded projects are approved by the common council. These bonds shall be issued such that bond-sale proceeds will be used for a purpose for which the city will be exempt from the requirement to hold a referendum on the bond sale, as provided in state law. This bond sale shall be considered a one-time commitment intended to provide start-up funding for the housing trust fund.
 2. DEPOSITS AND EXPENDITURES. The city comptroller shall establish the necessary accounts for the deposit and expenditure of housing trust funds.
 
 [TABLE history-ch316: LEGISLATIVE HISTORY CHAPTER 316]
@@ -3063,7 +3064,7 @@ cr = created rc = repealed and recreated rp = repealed
 | SUBCHAPTER 3 | COMMISSIONS |
 | 320-21 | Historic Preservation Commission |
 | 320-22 | Milwaukee Commission on Domestic Violence and Sexual Assault |
-| 320-23 | Community Relations- Social Development Commission |
+| 320-23 | Community Relations-Social Development Commission |
 | 320-25 | Fourth of July Commission |
 | 320-27 | Safety and Civic Commission |
 | 320-28 | Transit Stop Technical Advisory Committee |
@@ -4154,9 +4155,8 @@ cr = created rc = repealed and recreated rp = repealed
 
 
 # CHAPTER 335: SISTER CITIES
-Table
 
-[TABLE toc-ch335: (untitled)]
+[TABLE toc-ch335: Table]
 |  |  |
 | --- | --- |
 | 335-1 | Definitions |
@@ -4215,9 +4215,8 @@ The common council may terminate a sister city or friendship city relationship w
 [HISTORY ch. 335] For the legislative history of chapter 335, contact the Municipal Research Library.
 
 # CHAPTER 340: DEPARTMENT OF EMPLOYEE RELATIONS
-Table
 
-[TABLE toc-ch340: (untitled)]
+[TABLE toc-ch340: Table]
 |  |  |
 | --- | --- |
 | 340-1 | Department Established |
@@ -4342,35 +4341,47 @@ The community wellness and safety director may appoint a deputy, for whose acts 
 |  |  |
 | --- | --- |
 | SUBCHAPTER 1 | HOLIDAY AND OVERTIME POLICIES |
-| 350-40 |  |
-| 350-1 | Definitions 350-42 |
+| 350-1 | Definitions |
 | 350-2 | Holidays, General Provisions |
 | 350-3 | Uniform Overtime Policies |
-| 350-4 | General Overtime Procedures 350-45 And Regulations 350-46 |
+| 350-4 | General Overtime Procedures And Regulations |
 | 350-5 | Exclusion from Overtime |
 | 350-6 | Compliance with the Fair Labor Standards Act |
-| SUBCHAPTER 4 | VACATIONS Vacations Suburban Service to be Recognized When Municipality is Consolidated Accrued Time-Off Donor Program Incentive Program |
-| SUBCHAPTER 5 | UNIFORM AND CLOTHING ALLOWANCE |
-| SUBCHAPTER 2 | INSURANCE 350-90 |
-| 350-25 | Group Life Insurance 350-91 |
-| 350-27 | Reimbursement of City for Worker's Compensation 350-92 |
+| SUBCHAPTER 2 | INSURANCE |
+| 350-25 | Group Life Insurance |
+| 350-27 | Reimbursement of City for Worker's Compensation |
 | 350-30 | Health Benefits |
-| 350-33 | Long Term Disability Insurance 350-93 |
+| 350-33 | Long Term Disability Insurance |
 | 350-34 | Dental Insurance |
-| 350-34.5 | Voluntary Benefits 350-94 |
-| 350-95 |  |
+| 350-34.5 | Voluntary Benefits |
 | SUBCHAPTER 3 | LEAVES OF ABSENCE |
 | 350-35 | Leave of Absence Policies |
-| 350-36 | Military Leave and National Medical 350-100 Disaster System Deployment |
-| 350-37 | Sick and Disability Leave 350-102 |
-| 350-38 | Terminal Leave Compensation (Unused Sick Leave) 350-104 |
+| 350-36 | Military Leave and National Medical Disaster System Deployment |
+| 350-37 | Sick and Disability Leave |
+| 350-38 | Terminal Leave Compensation (Unused Sick Leave) |
 | 350-39 | Family and Medical Leave |
-| 350-39.3 | Paid Parental Leave 350-106 |
-| 350-108 |  |
-| 350-112 |  |
-| 350-114 |  |
-| 350-116 | Uniform and Clothing Allowance: General Provisions Fire Department: Uniform and Clothing Allowance Police Department: Uniform and Clothing Allowance Department of Public Works; Clothing Allowance Safety Shoe Allowance Safety Glasses Allowance |
-| SUBCHAPTER 6 | SALARIES AND WAGES Salaries of Mayor and Members of the Common Council Rules of Uniformity of Compensation for Similar Service Prohibition of Additional Compensation Advancement from Grade to Grade Biweekly Payment of Salaries and Wages Payroll Procedure Salary Changes to be Referred to the Finance and Personnel Committee Mandatory Unpaid Furloughs |
+| 350-39.3 | Paid Parental Leave |
+| SUBCHAPTER 4 | VACATIONS |
+| 350-40 | Vacations |
+| 350-42 | Suburban Service to be Recognized When Municipality is Consolidated |
+| 350-45 | Accrued Time-Off Donor Program |
+| 350-46 | Incentive Program |
+| SUBCHAPTER 5 | UNIFORM AND CLOTHING ALLOWANCE |
+| 350-90 | Uniform and Clothing Allowance: General Provisions |
+| 350-91 | Fire Department: Uniform and Clothing Allowance |
+| 350-92 | Police Department: Uniform and Clothing Allowance |
+| 350-93 | Department of Public Works; Clothing Allowance |
+| 350-94 | Safety Shoe Allowance |
+| 350-95 | Safety Glasses Allowance |
+| SUBCHAPTER 6 | SALARIES AND WAGES |
+| 350-100 | Salaries of Mayor and Members of the Common Council |
+| 350-102 | Rules of Uniformity of Compensation for Similar Service |
+| 350-104 | Prohibition of Additional Compensation |
+| 350-106 | Advancement from Grade to Grade |
+| 350-108 | Biweekly Payment of Salaries and Wages |
+| 350-112 | Payroll Procedure |
+| 350-114 | Salary Changes to be Referred to the Finance and Personnel Committee |
+| 350-116 | Mandatory Unpaid Furloughs |
 | SUBCHAPTER 7 | FIRE AND POLICE EMPLOYEES |
 | 350-131 | Holiday Premium Pay |
 | 350-132 | Certification Pay |
@@ -5368,7 +5379,7 @@ Each employee who is capable of maintaining a financial relationship with a bank
 ### 350-206. Tuition Benefits; All Employees.
 [SOURCE p. 955 | revised 12/12/2023]
 Unless stated otherwise in a certified collective bargaining agreement while it is in force and in effect, employees shall be eligible for tuition benefits relating to tuition and required textbooks. Tuition benefits shall be $1,500 per calendar year. The following provisions apply:
-1. Up to $600 of tuition benefits per calendar year may be used for job or promotionrelated certifications and license fees.
+1. Up to $600 of tuition benefits per calendar year may be used for job or promotion-related certifications and license fees.
 2. Up to $1,500 in tuition benefits per calendar year may be used for job-related membership dues.
 3. Police aides shall be eligible for a combined maximum of $3,000 during the first 2 calendar years of employment.
 4. The department of employee relations shall establish guidelines for the administration of tuition benefits.
@@ -5597,9 +5608,8 @@ e. Findings or recommendations on policies and practices resulting from investig
 Municipal Research Library.
 
 # CHAPTER 355: COMMUNITY PARTICIPATION IN DEVELOPMENT AGREEMENTS
-Table
 
-[TABLE toc-ch355: (untitled)]
+[TABLE toc-ch355: Table]
 |  |  |
 | --- | --- |
 | 355-1 | Definitions |
@@ -5833,8 +5843,7 @@ cr = created rc = repealed and recreated rp = repealed
 | 370-5 | Goals of Contracting Departments |
 | 370-9 | Sanctions |
 | 370-11 | Penalties |
-| SUBCHAPTER 4 | SMALL BUSINESS |
-|  | ENTERPRISE PROGRAM |
+| SUBCHAPTER 4 | SMALL BUSINESS ENTERPRISE PROGRAM |
 | 370-23 | Creation |
 | 370-25 | Certification Requirements for a Small Business Enterprise |
 | 370-27 | Requirements for the Participation of Small Business Enterprises |
@@ -6024,7 +6033,7 @@ The executive director of the office of veterans’ affairs shall:
 2. Identify barriers faced by the city’s veteran residents to existing municipal resources and services and present recommendations for removing those barriers.
 3. Develop and implement veterancentered policies, plans and programs related to the special needs of the city’s veteran residents, their families and caregivers.
 4. Promote opportunities for the city’s veteran residents with regards to home ownership, business ownership, job creation, job training, health care and education.
-5. Act as a liaison and facilitate partnerships between Milwaukee’s veterans community, state and federal agencies, and publicand private-sector organizations, to improve veterans access to available resources and opportunities.
+5. Act as a liaison and facilitate partnerships between Milwaukee’s veterans community, state and federal agencies, and public- and private-sector organizations, to improve veterans access to available resources and opportunities.
 
 ### 380-7. Cooperation.
 [SOURCE p. 1363 | revised 2/9/2021]

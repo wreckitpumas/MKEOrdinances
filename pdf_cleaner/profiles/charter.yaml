@@ -74,13 +74,15 @@ headings:
     line: '^CHAPTER \d+[A-Z]?$'
     require_bold: true
   subchapter:
-    line: '^SUBCHAPTER \d+[A-Z]?$'
+    # The title is usually on the next lines; once it shares the line
+    # ("SUBCHAPTER 1 INTRODUCTION", Master-V2 p323).
+    line: '^SUBCHAPTER \d+(?:\.\d+)?[A-Z]?(?: [A-Z][A-Z ,&()-]+)?$'
     # Subchapter headings are set in regular weight (survey: Master-V1 p63).
     require_bold: false
 
 toc:
   start_line: '^(?:TABLE|Table)$'
-  entry: '^(?:\d+[A-Za-z]?(?:-[\d.]+[A-Za-z]?)+|SUBCHAPTER \d+[A-Z]?)(?:\s|$)'
+  entry: '^(?:\d+[A-Za-z]?(?:-[\d.]+[A-Za-z]?)+|SUBCHAPTER \d+(?:\.\d+)?[A-Z]?)(?:\s|$)'
 
 history:
   start_patterns:

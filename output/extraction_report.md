@@ -9,9 +9,9 @@ Table model step: off (--no-llm or no API key). Model setting: `claude-haiku-5-5
 | 2026-Positions-Ordinance-11.04.26 | 138 | 108 | 0 | 0 / 0 | 0 | 0 |
 | 2026-Salary-Ordinance-11.04.26 | 161 | 238 | 795 | 0 / 0 | 0 | 0 |
 | Master-Charter | 342 | 396 | 26 | 404 / 3 | 4 | 0 |
-| Master-V1 | 675 | 1065 | 55 | 45 / 44 | 30 | 0 |
-| Master-V2 | 624 | 453 | 87 | 0 / 28 | 80 | 0 |
-| Master-V3 | 364 | 397 | 33 | 0 / 30 | 18 | 0 |
+| Master-V1 | 675 | 1065 | 57 | 45 / 44 | 30 | 0 |
+| Master-V2 | 624 | 452 | 87 | 0 / 28 | 80 | 0 |
+| Master-V3 | 364 | 397 | 34 | 0 / 30 | 18 | 0 |
 
 Lost chars: alphanumeric characters in the PDF text layer (after removing running headers, footers and blank-page notes) that do not appear in the output. 0 means nothing was dropped.
 
@@ -38,17 +38,17 @@ Checked with pdftotext and lenient patterns, not the cleaner's own heading detec
   - Sections with no history note: 1-01, 3-02, 3-03, 3-04, 3-06, 3-16.5, 3-27, 3-30, 4-10, 4-12, 4-14, 4-15, 4-18, 4-19, 4-24, 4-27, 4-32, 5-09, 7-15, 7-31, 10-01, 11-06, 11-15, 11-19, 11-26, 11-27, 11-38, 12-01, 12-07, 12-09, 12-10, 12-12, 12-13, 12-14, 12-16, 12-19, 12-20, 12-22, 12-27, 13-09 (and 27 more; full list in the manifest)
 - **Master-V1**: 34 sections have their own history note; 1031 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 2 have neither.
   - Sections with no history note: 82-6, 82-12
-- **Master-V2**: 0 sections have their own history note; 439 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 14 have neither.
-  - Sections with no history note: 239-1, 239-2, 239-3, 239-4, 239-5, 239-6, 239-7, 78-6.5, 239-8, 239-9, 239-10, 239-11, 239-12, 239-13
+- **Master-V2**: 0 sections have their own history note; 439 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 13 have neither.
+  - Sections with no history note: 239-1, 239-2, 239-3, 239-4, 239-5, 239-6, 239-7, 239-8, 239-9, 239-10, 239-11, 239-12, 239-13
 - **Master-V3**: 0 sections have their own history note; 397 rely on chapter-level history (legislative history table or Municipal Research Library pointer); 0 have neither.
 
 ## Tables
 
 - **2026-Salary-Ordinance-11.04.26**: 795 tables (157 ruled, 638 text_rows); 0 span pages; 0 flagged by the quality check.
 - **Master-Charter**: 26 tables (3 legislative_history, 23 toc); 3 span pages; 0 flagged by the quality check.
-- **Master-V1**: 55 tables (11 legislative_history, 44 toc); 5 span pages; 0 flagged by the quality check.
+- **Master-V1**: 57 tables (11 legislative_history, 46 toc); 5 span pages; 0 flagged by the quality check.
 - **Master-V2**: 87 tables (13 legislative_history, 50 ruled, 24 toc); 15 span pages; 17 flagged by the quality check.
-- **Master-V3**: 33 tables (6 legislative_history, 27 toc); 4 span pages; 0 flagged by the quality check.
+- **Master-V3**: 34 tables (6 legislative_history, 28 toc); 4 span pages; 0 flagged by the quality check.
 
 ## Suspicious pages
 
@@ -121,16 +121,16 @@ Checked with pdftotext and lenient patterns, not the cleaner's own heading detec
 - s. 61-23 (p30): 65 words, 0 not found in page text: pass.
 - s. 90-19 (p309-310): 782 words, 0 not found in page text: pass.
 - s. 119-9 (p645): 340 words, 1 not found in page text: check. Not found: ['double-matt']
-- table `history-ch120` (p672,673,674,675, 119 rows): pass. all tokens match the text layer
-- table `toc-ch85` (p251, 37 rows): pass. all tokens match the text layer
-- table `toc-ch113` (p559, 24 rows): pass. all tokens match the text layer
+- table `toc-ch119` (p641, 16 rows): pass. all tokens match the text layer
+- table `toc-ch85` (p251, 34 rows): pass. all tokens match the text layer
+- table `toc-ch109` (p541, 15 rows): pass. all tokens match the text layer
 
 **Master-V2**
 
-- s. 295-1115 (p563): 87 words, 0 not found in page text: pass.
+- s. 295-1117 (p563-566): 2120 words, 1 not found in page text: check. Not found: ['by-laws']
 - s. 236-51 (p196): 43 words, 0 not found in page text: pass.
-- s. 295-404 (p390-394): 4317 words, 520 not found in page text: check. Not found: ['foster', 'homes', 'foster', 'small', 'foster']
-- s. 240-3 (p205): 136 words, 0 not found in page text: pass.
+- s. 295-405 (p399-413): 8250 words, 0 not found in page text: pass.
+- s. 240-21 (p205-206): 213 words, 0 not found in page text: pass.
 - s. 200-15 (p30-31): 144 words, 0 not found in page text: pass.
 - table `295-405-5-b` (p410, 5 rows): pass. all tokens match the text layer
 - table `295-503-1` (p429, 41 rows): pass. all tokens match the text layer
@@ -143,7 +143,7 @@ Checked with pdftotext and lenient patterns, not the cleaner's own heading detec
 - s. 320-23 (p170-172): 1529 words, 0 not found in page text: pass.
 - s. 303-23 (p24): 254 words, 0 not found in page text: pass.
 - s. 309-72 (p110): 242 words, 1 not found in page text: check. Not found: ['320-11']
-- table `toc-ch350` (p205,206, 81 rows): pass. all tokens match the text layer
-- table `toc-ch365` (p279, 8 rows): pass. all tokens match the text layer
+- table `toc-ch345` (p203, 3 rows): pass. all tokens match the text layer
+- table `toc-ch355` (p273, 9 rows): pass. all tokens match the text layer
 - table `history-ch302` (p13, 6 rows): pass. all tokens match the text layer
 

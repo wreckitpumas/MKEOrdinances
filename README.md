@@ -146,7 +146,7 @@ A table with no header row in the PDF gets an empty markdown header row (`|  |  
 6. **Hyphen repair** uses the document's own vocabulary:
    - `require-` + `ment` becomes `requirement` when that word occurs elsewhere in the document.
    - `non-` + `conforming` keeps its hyphen when `non-conforming` occurs elsewhere.
-   - When neither form occurs elsewhere (counted as `hyphen_uncertain` in the manifest), the hyphen is kept if both parts are words the document uses on their own (`fixed-` + `location`, `hair-` + `related`), if either part is itself hyphenated (`mother-` + `in-law`), or after a compound prefix such as `non` or `pre` when the rest is a word (`pre-` + `existing`). Otherwise the parts are joined (`pre-` + `sented`, `provi-` + `sions`).
+   - When neither form occurs elsewhere (counted as `hyphen_uncertain` in the manifest), the hyphen is kept if both parts are words the document uses on their own (`fixed-` + `location`, `hair-` + `related`), if either part is itself hyphenated (`mother-` + `in-law`), after a prefix that is a word itself (`first-` + `cousin`, `double-`, `half-`), or after `non`, `pre`, `re`, `ex` and similar prefixes when the rest is a word (`pre-` + `existing`). Otherwise the parts are joined (`pre-` + `sented`, `provi-` + `sions`).
    - `public-` + `and` is a suspended hyphen and stays `public- and`.
    - Table cells get the same repair, after the whole document has been read.
 7. **Headings** use bold text: a section heading is a bold section number followed by the bold title, ending at the title's period. Subchapter headings in the Code are regular weight, so their profile does not require bold.

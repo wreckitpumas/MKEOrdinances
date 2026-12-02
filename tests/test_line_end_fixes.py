@@ -46,6 +46,8 @@ def test_broken_word_is_joined_even_after_a_prefix():
     assert _join("ex-", "penditures", vocab) == "expenditures"
     # A prefix before a word the document uses keeps its hyphen.
     assert _join("pre-", "existing", vocab) == "pre-existing"
+    # A prefix that is a word itself always keeps it, even before a rare word.
+    assert _join("first-", "placeholderword", vocab) == "first-placeholderword"
 
 
 def test_suspended_hyphen_before_and_is_kept_apart():
@@ -187,3 +189,12 @@ def test_toc_with_bold_group_labels_and_mixed_case_title(tmp_path):
     assert "|  | PLACEHOLDER GROUP |" in toc
     assert "| 999-2 | Placeholder Entry Two |" in toc
     assert "|  | SECOND GROUP |" in toc
+
+
+def test_decimal_subchapter_numbers_match_milwaukee_profiles():
+    root = Path(__file__).resolve().parent.parent / "pdf_cleaner" / "profiles"
+    for name in ("code.yaml", "charter.yaml"):
+        raw = yaml.safe_load((root / name).read_text())
+        assert re.match(raw["headings"]["subchapter"]["line"], "SUBCHAPTER 9.5")
+        assert re.match(raw["toc"]["entry"], "SUBCHAPTER 9.5")
+        assert re.match(raw["toc"]["start_line"], "Table")

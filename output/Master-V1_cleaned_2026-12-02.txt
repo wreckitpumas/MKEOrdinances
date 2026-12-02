@@ -222,9 +222,9 @@ k. A resolution or ordinance related to changes to the zoning map or zoning text
 L. A resolution relating to certified survey maps and subdivision plats.
 m. A resolution or ordinance approving any action for which compliance with local, state or federal laws, including applicable purchasing or bidding requirements, precludes consideration of impact on minority communities.
 
-### 50-8. Repeal of the Milwaukee Code of
+### 50-8. Repeal of the Milwaukee Code of 1914.
 [SOURCE p. 4 | revised 6/20/2023]
-1914. The codified ordinances of the city of Milwaukee passed May 25, 1914, and entitled "Milwaukee Code of 1914" and every ordinance passed subsequent thereto up to and including those passed on January 13, 1941, as amendments to the Milwaukee Code of 1914 except those mentioned in s. 50-9, are repealed.
+The codified ordinances of the city of Milwaukee passed May 25, 1914, and entitled "Milwaukee Code of 1914" and every ordinance passed subsequent thereto up to and including those passed on January 13, 1941, as amendments to the Milwaukee Code of 1914 except those mentioned in s. 50-9, are repealed.
 
 ### 50-9. What Ordinances Not Repealed.
 [SOURCE p. 4 | revised 6/20/2023]
@@ -486,9 +486,8 @@ The Milwaukee health department shall charge a fee for certified copies of healt
 [HISTORY ch. 59] For the legislative history of chapter 59, contact the Municipal Research Library.
 
 # CHAPTER 60: HEALTH-RELATED FEES
-Table
 
-[TABLE toc-ch60: (untitled)]
+[TABLE toc-ch60: Table]
 |  |  |
 | --- | --- |
 | 60-1 | General Provisions |
@@ -1157,15 +1156,12 @@ The department shall enforce the provisions of this chapter where applicable.
 | 66-10 | Definitions |
 | 66-12 | Asbestos Hazard Control |
 | 66-19 | Penalty; Enforcement |
-| SUBCHAPTER 2 | LEAD POISONING PREVENTION |
-|  | AND CONTROL |
+| SUBCHAPTER 2 | LEAD POISONING PREVENTION AND CONTROL |
 | 66-20 | Purpose |
 | 66-21 | Definitions |
 | 66-22 | Lead Poisoning Prevention and Control Regulations |
 | 66-29 | Penalty |
-| SUBCHAPTER 3 | COAL TAR SEALANT AND OTHER HIGH PAH |
-|  | PAVEMENT SEALANT PRODUCTS |
-|  | USE AND SALE PROHIBITED |
+| SUBCHAPTER 3 | COAL TAR SEALANT AND OTHER HIGH PAH PAVEMENT SEALANT PRODUCTS USE AND SALE PROHIBITED |
 | 66-30 | Definitions |
 | 66-31 | Regulations |
 | 66-32 | Exemptions |
@@ -2861,9 +2857,8 @@ cr = created rc = repealed and recreated rp = repealed
 
 
 # CHAPTER 77: DRUGS AND POISONS
-Table
 
-[TABLE toc-ch77: (untitled)]
+[TABLE toc-ch77: Table]
 |  |  |
 | --- | --- |
 | 77-01 | Definitions |
@@ -3376,7 +3371,7 @@ e. The animal may be removed from the premises only as otherwise expressly autho
 6. DESTRUCTION. Any dog that has caused bodily harm to a person or persons on 2 separate occasions off the owner's or caretaker’s premises, without reasonable cause, may be destroyed as a result of judgment rendered by a court of competent jurisdiction, as specified under s. 174.02(3), Wis. Stats. The city attorney may petition an appropriate court to obtain a court order to destroy such a dog.
 7. ENFORCEMENT. The department and police department may make whatever inquiry is deemed necessary to ensure compliance with this section. Animals regulated under this section may be impounded in accordance with s. 78-21. Nothing in this section limits the authority of the department under s. 78-5-4 or other applicable law to confiscate, remove, house, handle, or humanely dispose of animals when authorized.
 8. PUBLIC NUISANCE. Any prohibited dangerous animal kept or harbored in violation of this section is declared to be a public nuisance.
-9. WAIVER. The commissioner may waive one or more procedural or confinementrelated requirements of this section for a law enforcement or military animal upon presentation by the animal's owner or handler of a satisfactory arrangement for safe keeping of the animal. No waiver may authorize the keeping of an animal in a manner that creates an unreasonable threat to public safety.
+9. WAIVER. The commissioner may waive one or more procedural or confinement-related requirements of this section for a law enforcement or military animal upon presentation by the animal's owner or handler of a satisfactory arrangement for safe keeping of the animal. No waiver may authorize the keeping of an animal in a manner that creates an unreasonable threat to public safety.
 
 ### 78-27. Control of Rabid Animals.
 [SOURCE p. 220g | revised 7/14/2026]
@@ -3420,7 +3415,7 @@ b. Removal of Animal. A member of the police department or fire department who o
 b. No dog under 6 months, or pregnant or nursing female dog, may be tethered.
 c. The tether shall be no less than 15 feet in length and allow unimpeded access to shelter, potable water, and food.
 d. The tether shall include a functioning swivel at both the anchor point and attachment point to prevent tangling.
-e. The tether shall attach to a properlyfitted, non-tightening collar or harness.
+e. The tether shall attach to a properly-fitted, non-tightening collar or harness.
 f. Choke, pinch, prong, weighted, or restrictive collars are prohibited while tethered.
 g. The tether shall not exceed one-eighth (1/8) of the dog’s body weight and shall be free of materials that can injure, bind, or abrade the dog.
 h. The tether may not allow the dog to cross onto neighboring property or any public walkway, sidewalk, right-of-way, or street.
@@ -3598,7 +3593,7 @@ The following definitions shall apply in the interpretation and enforcement of t
 8. NAUSEOUS OR OFFENSIVE MATERIALS are those which are unwholesome in nature or have an unpleasant smell or are otherwise nauseous or offensive, such as manure, filth, slops, carcasses, carrion, meat, fish, entrails, hides and hide scrapings, paint, kerosene, oily or greasy substances, and also objects that may cause injury to any person or animal, or damage to vehicle tires such as nails, tacks, pieces of metal, wire, briar thorns, broken glass, and other similar materials or substances.
 8.5. OIL ABSORBENT MATERIALS means materials that are used to absorb waste oil.
 8.7. OIL FILTER means a filter for motor vehicle engine oil.
-8.13. WASTE OIL means any petroleumderived or synthetic oil that has been used or spilled.
+8.13. WASTE OIL means any petroleum-derived or synthetic oil that has been used or spilled.
 9. PERSON includes any individual, corporation, limited liability company, partnership, association, local government unit, as defined in s. 66.0131(1)(a), Wis. Stats., or state agency or authority or federal agency.
 10. PREMISES shall mean a platted lot or part thereof or unplatted lot or parcel of land or plot of land, either occupied or unoccupied by any dwelling or nondwelling structure.
 11. RECYCLABLE MATERIAL has the meaning specified in s. 79-23-23.
@@ -3699,7 +3694,7 @@ g-2. If, upon review by the commissioner of public works, it is determined that 
 b. No person who is the owner, occupant, manager or other responsible agent of any property from which the operations division does not collect waste or recyclables shall permit a city-owned portable waste container or a city-owned portable recyclable material container to be brought onto or remain on the property.
 2. NONPORTABLE CONTAINERS. Owners, lessees or managing agents of multi-unit dwellings of 5 or more units in the same structure or condominium design shall provide, at their cost, containers of a type specified by the operations division where the use of portable waste containers is inappropriate. Nonportable containers shall be fully enclosed, rodent resistant and of substantial construction, and have a minimum capacity of one-half cubic yard per dwelling unit or of sufficient capacity to hold 2 weeks of waste accumulation. All owners, lessees or managing agents providing nonportable containers as described in this subsection shall be required as a condition of collection to sign a written declaration, formulated by the city attorney, to the effect that the city shall be held harmless as against any claim, demand or cause of such action which may arise as a result of such collection in favor of any person or entity.
 2.5 NONPORTABLE CONTAINERS; CLOSURE OF LIDS. The owner of a multi-family residential property shall ensure that the lids of waste containers are kept closed and that garbage remains inside the receptacle and does not overflow the containers. A property owner who permits a quantity of garbage on their property that exceeds the space available in their waste container or containers shall acquire additional receptacles or increase the frequency of garbage collection, or shall be subject to the penalties of s. 79-16.
-3. NONPORTABLE CONTAINERS; CONSTRUCTION. Nonportable, mechanical lift, tapered rear loading containers equipped with casters, wheels, or rollers shall be fully enclosed, rodent resistant, and of substantial construction. Containers shall be secured or modified in such a manner as to prevent accidental tipping or freerolling.
+3. NONPORTABLE CONTAINERS; CONSTRUCTION. Nonportable, mechanical lift, tapered rear loading containers equipped with casters, wheels, or rollers shall be fully enclosed, rodent resistant, and of substantial construction. Containers shall be secured or modified in such a manner as to prevent accidental tipping or free-rolling.
 4. CONDOMINIUMS. Where collection service is provided by the department to a condominium complex, the city shall provide containers of a type and quantity determined at the discretion of the operations division to the owners of such condominium units in the same structure or condominium design, regardless of the number of units in the complex.
 
 ### 79-5. Location of Containers.
@@ -3785,7 +3780,7 @@ d. Every private waste collector’s license may be suspended or revoked by the 
 1. AUTHORITY. The commissioner shall make rules to regulate load stability and the cleaning of vehicle tires, bodies and other parts when any vehicle proceeds from a premises onto any street, alley or public place.
 2. CONTRACTOR RESPONSIBLE. No person shall allow any vehicle to proceed from any construction site, whether operated by the contractor, his or her agent, employee or subcontractor, in such manner as to dump, drop, scatter, track or deposit any litter upon any street, alley or public place. The commissioner shall be and is empowered to order any contractor to take such precautions as he or she deems necessary to prevent littering, and to remove any such litter. In the event any contractor shall fail to comply with an order of the commissioner, said commissioner or any commanding officer of a police district may order such operations stopped.
 3. EXCEPTION. This section shall not apply to construction work within a barricaded area permitted in the street right-of-way pursuant to a city excavation permit, a city contract, or work by city employees.
-4. LOOSE LOADS. All vehicles carrying loose loads such as sand, gravel, demolition debris, or any other miscellaneous debris are required to cover said loads with a canvas, nettype, or other covering approved by the commissioner of public works.
+4. LOOSE LOADS. All vehicles carrying loose loads such as sand, gravel, demolition debris, or any other miscellaneous debris are required to cover said loads with a canvas, net-type, or other covering approved by the commissioner of public works.
 
 ### 79-11. Littering of Public Property.
 [SOURCE p. 228d | revised 11/4/2026]
@@ -4022,7 +4017,7 @@ e. Whenever a special charge is assessed under this subsection, a landlord may r
 | 80-3 | Private Visual Presentations in Commercial Establishments |
 | 80-6 | Offensive Odors from Factories or Shops |
 | 80-6.1 | Discharge of Offensive or Hazardous Substances |
-| 80-6.2 | Excessive Discharge of Air- Polluting Materials Prohibited |
+| 80-6.2 | Excessive Discharge of Air-Polluting Materials Prohibited |
 | 80-7 | Garage, Service Station, or Parking Lot Nuisances |
 | 80-8 | Notice to Abate Nuisance |
 | 80-10 | Chronic Nuisance Premises |
@@ -4686,9 +4681,8 @@ Any person violating the provisions of ss. 80-63 and 80-65 between the hours of 
 [HISTORY ch. 80] For the legislative history of chapter 80, contact the Municipal Research Library.
 
 # CHAPTER 81: LICENSE AND PERMIT FEES
-Table
 
-[TABLE toc-ch81: (untitled)]
+[TABLE toc-ch81: Table]
 |  |  |
 | --- | --- |
 | 81-01 | Definition |
@@ -5826,9 +5820,9 @@ c. For a late renewal license, there shall be an additional fee of $100.
 a. The fee for a body-piercing establishment license shall be $375.
 b. The fee for each renewal license shall be $250.
 c. For a late renewal license, there shall be an additional fee of $100.
-3. COMBINED TATTOO/BODYPIERCING LICENSE.
-a. The fee for a new combined tattoo/bodypiercing establishment license shall be $550.
-b. The fee for each combined tattoo/bodypiercing renewal license shall be $375.
+3. COMBINED TATTOO/BODY-PIERCING LICENSE.
+a. The fee for a new combined tattoo/body-piercing establishment license shall be $550.
+b. The fee for each combined tattoo/body-piercing renewal license shall be $375.
 c. For a late renewal license, there shall be an additional fee of $100.
 3.3. TEMPORARY EVENT LICENSE. The fee for a temporary event license shall be $250.
 3.5. LICENSE DURATION. Each license issued under this section shall expire on June 30, except that a license initially issued during the period beginning on April 1 and ending on June 30 expires on June 30 of the following year and a temporary event license shall expire at midnight on the last day of the temporary event.
@@ -6504,7 +6498,7 @@ b. Citations may be issued for any violation of this section with or without pri
 
 ### 84-49. Distribution of Printed Materials in City Hall Complex.
 [SOURCE p. 307 | revised 7/30/2024]
-The city clerk shall furnish periodical boxes for distribution of newspapers, newsletters, magazines, or other publications, which are published on a regular schedule. Any person, group, or organization distributing publications shall ensure that the periodical boxes are kept in a neat and orderly manner at all times and that publications are kept up-todate. The city clerk may issue guidelines for the enforcement of this section. Any publications not maintained in accordance with this section or the guidelines established by the city clerk may be removed by the city clerk.
+The city clerk shall furnish periodical boxes for distribution of newspapers, newsletters, magazines, or other publications, which are published on a regular schedule. Any person, group, or organization distributing publications shall ensure that the periodical boxes are kept in a neat and orderly manner at all times and that publications are kept up-to-date. The city clerk may issue guidelines for the enforcement of this section. Any publications not maintained in accordance with this section or the guidelines established by the city clerk may be removed by the city clerk.
 [HISTORY ch. 84] For the legislative history of chapter 84, contact the Municipal Research Library.
 
 # CHAPTER 85: LICENSE AND PERMIT PROCEDURES
@@ -6512,8 +6506,7 @@ The city clerk shall furnish periodical boxes for distribution of newspapers, ne
 [TABLE toc-ch85: TABLE]
 |  |  |
 | --- | --- |
-| SUBCHAPTER 1 | PROCEDURES FOR COMMITTEE HEARINGS |
-|  | AND COMMON COUNCIL REVIEW |
+| SUBCHAPTER 1 | PROCEDURES FOR COMMITTEE HEARINGS AND COMMON COUNCIL REVIEW |
 | 85-1 | Purpose and Scope |
 | 85-2 | Definitions |
 | 85-2.5 | Notice of Hearing Upon Council Member Request |
@@ -6521,9 +6514,7 @@ The city clerk shall furnish periodical boxes for distribution of newspapers, ne
 | 85-3 | Notice and Service |
 | 85-4 | Hearing Procedure; Non-Renewal Suspension or Revocation |
 | 85-5 | Council Action |
-| SUBCHAPTER 2 | ADMINISTRATIVE PROCEDURES |
-|  | APPLICABLE TO LICENSE AND |
-|  | PERMIT APPLICATIONS |
+| SUBCHAPTER 2 | ADMINISTRATIVE PROCEDURES APPLICABLE TO LICENSE AND PERMIT APPLICATIONS |
 | 85-11 | Purpose and Scope |
 | 85-12 | Contents of Application |
 | 85-12.5 | Issuance of License or Permit; Duplicate Required |
@@ -6965,9 +6956,8 @@ cr = created rc = repealed and recreated rp = repealed
 
 
 # CHAPTER 89: ESCORTS AND ESCORT SERVICES
-Table
 
-[TABLE toc-ch89: (untitled)]
+[TABLE toc-ch89: Table]
 |  |  |
 | --- | --- |
 | 89-1 | Definitions |
@@ -7118,14 +7108,14 @@ cr = created rc = repealed and recreated rp = repealed
 
 
 # CHAPTER 90: LIQUOR AND TAVERN REGULATIONS
-Table
-GENERAL
 
-[TABLE toc-ch90: (untitled)]
+[TABLE toc-ch90: Table]
 |  |  |
 | --- | --- |
+|  | GENERAL |
 | 90-1 | Definitions |
-| 90-2 | State Law Applicable LICENSING |
+| 90-2 | State Law Applicable |
+|  | LICENSING |
 | 90-3 | License Required |
 | 90-4 | Classification of Licenses |
 | 90-4.5 | Limitations on Other Business |
@@ -7141,7 +7131,8 @@ GENERAL
 | 90-11 | Renewal of License |
 | 90-12 | Revocation or Suspension of Licenses |
 | 90-13 | Alterations to Premises |
-| 90-14 | Restrictions as to Location of Premises REGULATIONS |
+| 90-14 | Restrictions as to Location of Premises |
+|  | REGULATIONS |
 | 90-15 | Hours of Operation |
 | 90-16 | Display of License |
 | 90-17 | Tavern Charges to be Posted |
@@ -7162,9 +7153,12 @@ GENERAL
 | 90-30 | Selling of Illegal Beverages Prohibited |
 | 90-30.5 | Single-Use, Plastic Straws Prohibited |
 | 90-31 | Refilling Bottles or Substitution of Brands Prohibited |
-| 90-32 | Fraud on Tavern Keepers Prohibited TAVERN AMUSEMENT LICENSES |
-| 90-37 | Centers for the Visual and Performing Arts MISCELLANEOUS REGULATIONS |
-| 90-39 | Alcoholic Beverages on School Premises Prohibited PENALTY |
+| 90-32 | Fraud on Tavern Keepers Prohibited |
+|  | TAVERN AMUSEMENT LICENSES |
+| 90-37 | Centers for the Visual and Performing Arts |
+|  | MISCELLANEOUS REGULATIONS |
+| 90-39 | Alcoholic Beverages on School Premises Prohibited |
+|  | PENALTY |
 | 90-40 | Penalty, General |
 [/TABLE]
 
@@ -7182,17 +7176,17 @@ GENERAL
 8. FERMENTED MALT BEVERAGE has the meaning given in s. 125.02(6), Wis. Stats., as amended.
 9. FULL-SERVICE RETAIL SALES shall mean retail sales of fermented malt beverages or intoxicating liquor, for on-premises or off-premises consumption, or the provision of taste samples of fermented malt beverages or intoxicating liquor, or any combination of these activities.
 10. FIXED FULL-SERVICE RETAIL OUTLET shall mean an off-site premises where a producer is allowed to make full-service retail sales. Upon notice to the division of alcohol beverages, a fixed full-service retail outlet may be transferred to a different location within the state once per calendar year. If it’s new location is within the city of Milwaukee, its transfer will be pursuant to s. 85-19-2.
-10.5. HAIR SALON shall mean a personal service establishment as defined in s. 295-201-451 whose primary business is hairrelated.
+10.5. HAIR SALON shall mean a personal service establishment as defined in s. 295-201-451 whose primary business is hair-related.
 11. GAMBLE shall mean to play or game, for money or other stake; hence to stake money or other thing of value on an uncertain event.
 12. GAMBLING HOUSE shall mean a building, place or room for use as a place to gamble, or to keep or exhibit for the purpose of gaming, any bank, table, alley, machine, wheel or device.
 13. HOTEL shall mean an establishment open to the public offering lodging and food for travelers that is owned, leased, or operated by a person holding a duly issued and valid license as an innkeeper.
 14. HOUSE OF PROSTITUTION shall mean a brothel; a building, place or room maintained for purposes of prostitution as defined in s. 944.30, Wis. Stats.
-15. IMMEDIATE FAMILY. In this chapter the term "immediate family" of the Class "B" or “Class B” licensee shall include only the spouse, son, daughter, father, mother, motherin-law, father-in-law, son-in-law or daughter-inlaw of the Class "B" or “Class B” licensee having the same abode and domicile.
+15. IMMEDIATE FAMILY. In this chapter the term "immediate family" of the Class "B" or “Class B” licensee shall include only the spouse, son, daughter, father, mother, mother-in-law, father-in-law, son-in-law or daughter-in-law of the Class "B" or “Class B” licensee having the same abode and domicile.
 16. INCOME shall mean the dollar amount of gross receipts from sales on a licensed premises in any calendar month during the license year.
 17. INTOXICATING LIQUOR has the meaning given in s. 125.02(8), Wis. Stats., as amended.
 18. LEGAL DRINKING AGE means 21 years of age.
 19. LICENSE shall mean the document embodying formal permission from the city to carry on a certain activity, the conduct of which would otherwise be illegal.
-20. NAIL SALON shall mean a personal service establishment as defined in s. 295-201-451 whose primary business is nailrelated.
+20. NAIL SALON shall mean a personal service establishment as defined in s. 295-201-451 whose primary business is nail-related.
 20.5. NO-SALE EVENT VENUE PERMIT means a permit issued by the Wisconsin department of revenue pursuant to s. 125.24, Wis. Stats., for a public place that authorizes the permittee to rent or lease real property for use as an event venue at which fermented malt beverages and wine may be consumed on no more than 6 days per calendar year and no more than one day per month. A no-sale event venue permit does not authorize the sale of alcohol beverages on the premises.
 21. OBJECTION shall mean any information that could form the basis of a license denial, non-renewal, suspension or revocation. An objection may result from probative information provided by any resident or from the written reports summarizing the arrest and convictions of an applicant filed by the chief of police pursuant to this chapter.
 22. OFFICER shall mean a person who is elected or appointed to serve in a position of trust, authority or command within an organization, business or social club.
@@ -7256,7 +7250,7 @@ Licenses to sell or offer for sale intoxicating liquor or fermented malt beverag
 a. On-premises Sale. A “Class B" tavern licensee shall sell or offer for sale intoxicating liquors to be consumed by the glass only on the licensed premises.
 b. Off-premises Sale. b-1. The licensee shall also be entitled to sell intoxicating liquor in original packages or containers, in quantities of not more than 4 liters at any one time, to be consumed off the licensed premises, except that wine may be sold in the original package or otherwise in any quantity to be consumed off the licensed premises.
 b-2. Any person who shall purchase any bottle or container of intoxicating liquor from any Class "B" tavern premises shall be prohibited from consuming its contents, either in part or in whole, on such premises. The provisions of this section shall not apply to hotels, restaurants, clubs and fraternal organizations which are the holders of a Class "B" license.
-b-3. See s. 90-15-3-b of the code for the closing hour requirement restricting offpremise sales.
+b-3. See s. 90-15-3-b of the code for the closing hour requirement restricting off-premise sales.
 c. License Restrictions. In order to preserve the distinction between businesses conducted under “Class A" retail intoxicating liquor license, and those conducted under the “Class B" tavern license, the following regulations shall govern the conduct of businesses operated in the city of Milwaukee under the “Class B" tavern license:
 c-1. The licensee shall not cause the delivery of intoxicating liquors or fermented malt beverages from the licensed premises by truck or any other means.
 c-2. No patron shall be suffered or permitted by any person licensed under this chapter to remove intoxicants or fermented malt beverages in open containers, whether in bottles, cans, or glasses, from the Class "B" licensed tavern, except in the case where the licensed tavern premises is contiguous to another licensed tavern premises, both licensed tavern premises are contiguous to a recognized festival being held and at least one of the licensed tavern premises has been granted a temporary change of plan permit.
@@ -8084,7 +8078,7 @@ e. Every pushcart shall be moved manually onto, about and off of public sidewalk
 b. No person shall impede the free use of sidewalks and streets by pedestrians and vehicles. Persons shall at all times afford any pedestrian a minimum 5-foot clearance. Where sales are made from vehicles, all traffic and parking regulations shall be observed.
 c. Except for a person who makes sales from a legally-parked motor vehicle, no person may occupy more than 7 linear feet of public space parallel to the curb in the operation of a business and, in addition, occupy more than 3.5 linear feet to be measured from the curb toward the property line.
 d. No pushcart, goods, signage or any other item related to the operation of a direct seller, transient merchant or solicitor may touch, lean against or be affixed permanently or temporarily to any building, structure or street landscape item, including, but not limited to, street lighting poles, parking meters, space markers, newspaper vending boxes, trash containers, traffic signal standards, fire hydrants, tree guards, benches or traffic barriers. Freestanding signage is prohibited.
-e. No pushcart or goods may be located against display windows of a fixedlocation business, nor shall they be within 20 feet of an entrance to any building, store, theater, movie house, sports arena or other place of public assembly.
+e. No pushcart or goods may be located against display windows of a fixed-location business, nor shall they be within 20 feet of an entrance to any building, store, theater, movie house, sports arena or other place of public assembly.
 f. No pushcart or goods may be located within 10 feet of a fire hydrant, in or within 10 feet of any bus stop no parking zone, or within 20 feet of any driveway or any cross walk at any intersection.
 g. No person shall make any loud noise or use any sound-amplifying device, horn, bell or other noisy device to attract attention to the business if the noise produced is capable of being plainly heard outside a 100-foot radius of the source.
 h. No person selling goods from a pushcart, stand, table, container or other stationary apparatus shall allow rubbish or litter to accumulate in or around the area in which the seller is conducting business, whether generated by the business or the public at large. A clean, plastic-lined trash container clearly marked for litter shall be kept and maintained in the area by the seller. The seller shall remove the container from the site for emptying on a daily basis or more frequently as conditions warrant.
@@ -8688,8 +8682,13 @@ c. A fleet owner that takes its vehicles to an outside tire vendor’s facility 
 [HISTORY ch. 93] For legislative history of chapter 93, contact the Municipal Research Library.
 
 # CHAPTER 95: HOME IMPROVEMENT CONTRACTORS AND SALESPERSONS
-Table
-95-14 Home Improvement Contractor and Salesperson Licenses
+
+[TABLE toc-ch95: Table]
+|  |  |
+| --- | --- |
+| 95-14 | Home Improvement Contractor and Salesperson Licenses |
+[/TABLE]
+
 
 ### 95-14. Home Improvement Contractor and Salesperson Licenses.
 [SOURCE pp. 429-434 | revised 3/3/2020, 2/28/2023, 10/15/2019]
@@ -8767,7 +8766,7 @@ d-6-c. The product is of a specific or well-known brand name or manufacture, or 
 d-6-d. The product meets or exceeds minimum municipal, state, federal or other applicable standards or requirements.
 d-6-e. The product is of a specific size, weight, grade or any other identifiable character.
 d-6-f. The product is approved or recommended by any government agency, or other applicable organizations, or that they are the users of said product.
-d-6-g. The product is or will be custombuilt or specially designed for the needs of the customer.
+d-6-g. The product is or will be custom-built or specially designed for the needs of the customer.
 d-6-h. The buyer need not obtain any permit, authorization or approval from any municipal, state or federal government agency to apply or install the product, or that the seller has or will obtain such permission or approval.
 d-6-i. The product will not be damaged by hail or other storm.
 d-7. Give any guarantee that is not specific, clear and definite or which shall misrepresent or lead the customer to believe that the manufacturer or anyone else is the guarantor of the product, or give any guarantee unless the same is given in writing.
@@ -9086,9 +9085,13 @@ c. Any other material information provided in the operations plan or annual repo
 [HISTORY ch. 98] For the legislative history of chapter 98, contact the Municipal Research Library.
 
 # CHAPTER 99: VIDEO SERVICES SYSTEMS
-Table
-99-11 PEG Access Managers; Public and Educational Access
-` Channels
+
+[TABLE toc-ch99: Table]
+|  |  |
+| --- | --- |
+| 99-11 | PEG Access Managers; Public and Educational Access ` Channels |
+[/TABLE]
+
 
 ### 99-11. PEG Access Managers; Public and Educational Access Channels.
 [SOURCE pp. 467-472 | revised 7/30/2008, 1/22/2014]
@@ -9329,7 +9332,7 @@ b-1. Operates on a pre-reserved basis only and has a passenger-carrying capacity
 b-2. Is a “low-speed vehicle,” as defined in 340.01(27h), Wis. Stats., and is titled and registered by the state as a low-speed vehicle.
 26. STANDS means street curb locations which are designated for a particular type of permitted vehicles.
 27. TAXICAB means a public passenger vehicle with 3 or more doors which operates without a fixed route or schedule and which is available for hire upon demand for service including by hail on the street, or upon telephonic or other electronic request.
-28. TAXICAB AFFILIATION means an association of taxicab permittees organized by incorporation, limited liability company, partnership, individual ownership or other legallybinding cooperative association.
+28. TAXICAB AFFILIATION means an association of taxicab permittees organized by incorporation, limited liability company, partnership, individual ownership or other legally-binding cooperative association.
 29 TAXIMETER means a device by which the charge for hire of a taxicab is calculated, either for distance traveled or for waiting time, or for both, and upon which such charge is indicated by means of numbers.
 
 ### 100-4. Licensing Committee.
@@ -9660,7 +9663,7 @@ b. Every driver of a vehicle shall have the right to demand payment of the legal
 8. MISREPRESENTATION AND FALSE VOUCHERS PROHIBITED. a. No owner or driver of a public passenger vehicle or agent of an owner or driver of a public passenger vehicle shall induce a person to ride in or hire the vehicle by falsely representing the vehicle as being in the employment of another person. No owner or driver of a public passenger vehicle shall deceive a person as to the value of a ticket or voucher or make a false statement concerning a voucher or ticket which may be shown to him or her.
 b. No driver or owner of a public passenger vehicle or agent of a driver or owner of a public passenger vehicle shall submit for payment a fare voucher for an amount in excess of the rates of fare established in this chapter as applicable to the trip for which the voucher was written.
 9. PROHIBITED ACTIVITIES. The following activities are prohibited:
-a. Permitting a nonpaying passenger or driver's pet in a vehicle when transporting a farepaying passenger, except for the purpose of driver training. The potential passenger shall be informed of this training and offered an alternative vehicle.
+a. Permitting a nonpaying passenger or driver's pet in a vehicle when transporting a fare-paying passenger, except for the purpose of driver training. The potential passenger shall be informed of this training and offered an alternative vehicle.
 b. The directing, taking or transportation, or offering to direct, take, or transport any person for immoral purposes, or assisting by any means whatsoever any person for such purposes, to seek or to find any prostitute or other person engaged in immoral practices, or any brothel, or bawdy house, or any other place of ill fame whatsoever, with knowledge or reasonable cause to know of the character of the person, house or place is prohibited.
 c. Knowingly receiving any person for purposes of lewdness, assignation or prostitution, into or upon any vehicle, conveyance, or other means of transportation, or permitting any person to remain for purposes of lewdness, assignation or prostitution, in or upon any vehicle, conveyance, or other means of transportation.
 d. Knowingly receiving and transporting any goods or substances which are contraband or illegal or otherwise restricted as to delivery or use.
@@ -9784,7 +9787,7 @@ b-2. Evidence of financial responsibility as required under s. 100-53, issued to
 | 101-12 | Designation of Locations Where Special Vehicular Traffic Movement is Required; U Turns; Lanes |
 | 101-13 | Designation and Marking of Speed Zones |
 | 101-14 | Temporary Signs and Signals |
-| 101-15 | Installation of Yield Right-of- way Signs |
+| 101-15 | Installation of Yield Right-of-way Signs |
 | 101-16 | Installation of Stop Signs and Through Highway Signs |
 | 101-17 | Service Road Stop Signs |
 | 101-18 | Heavy Traffic of 3 Tons and Over |
@@ -11332,7 +11335,7 @@ b-2-c. A permitted weapon in a courthouse or courtroom if a district attorney, o
 1.5. EXEMPTION. This section shall not apply to employees and agents of Milwaukee county while they are on property owned by Milwaukee county under the control of General Mitchell International Airport or Timmerman Field.
 2. DEFINITIONS. For purposes of this section:
 a. “Carry” means to go armed with.
-b. "Dangerous weapon" means any device designed as a weapon and capable of producing death or great bodily harm, any electric weapon as defined in s. 941.295(1c), Wis. Stats., and any similar electronic control device, or any other device or instrumentality which, in the manner it is used or intended to be used, is calculated or likely to produce death or great bodily harm. The following are dangerous per se: blackjack, billy, standclub, sandbag, bludgeon, nunchaku sticks, throwing stars, sling shot, slung shot, any instrument which impels a missile by compressed air, spring or other means, any weapon in which loaded or blank cartridges are used, crossknuckles, knuckles of any metal, barbed or blade type arrowhead, bowie knife, dirk knife, dirk, dagger, switch blade knife or any knife which has a blade that may be drawn without the necessity of contact with the blade itself or is automatically opened by pressure on the handle or some other part of the knife and is commonly known as a switch blade knife, straightedge razor or any other knife having a blade 3 inches or longer.
+b. "Dangerous weapon" means any device designed as a weapon and capable of producing death or great bodily harm, any electric weapon as defined in s. 941.295(1c), Wis. Stats., and any similar electronic control device, or any other device or instrumentality which, in the manner it is used or intended to be used, is calculated or likely to produce death or great bodily harm. The following are dangerous per se: blackjack, billy, standclub, sandbag, bludgeon, nunchaku sticks, throwing stars, sling shot, slung shot, any instrument which impels a missile by compressed air, spring or other means, any weapon in which loaded or blank cartridges are used, crossknuckles, knuckles of any metal, barbed or blade type arrowhead, bowie knife, dirk knife, dirk, dagger, switch blade knife or any knife which has a blade that may be drawn without the necessity of contact with the blade itself or is automatically opened by pressure on the handle or some other part of the knife and is commonly known as a switch blade knife, straight-edge razor or any other knife having a blade 3 inches or longer.
 c. “Handgun” means any weapon designed or redesigned, or made or remade, and intended to be fired while held in one hand and to use the energy of an explosive to expel a projectile through a smooth or rifled bore. "Handgun" does not include a machine gun, a short-barreled rifle or a shortbarreled shotgun, as defined in ss. 941.231 and 941.28, Wis. Stats.
 d. "Firearm" means a handgun, rifle or shotgun which acts by force of gunpowder or explosive to expel a projectile through a smooth or rifled bore, excluding air guns, ammunition, antique firearms or any device which is neither designed nor redesigned for use as a weapon including signaling, pyrotechnic, line throwing, safety or fastening devices.
 e. "Licensee" means an individual holding a valid license to carry a concealed weapon issued under s. 175.60, Wis. Stats.
@@ -11971,7 +11974,7 @@ c. Facial coverings limit the visibility of facial expressions, which are an ess
 d. When officers are not readily identifiable, the risk of impersonation of an officer increases. Unable to reliably distinguish actual law enforcement officers from impostors, persons may fear complying with the lawful authority of actual law enforcement officers, again increasing the risk of conflict. Further, the increased risk of impersonation of an officer increases the physical risk to persons who submit to the purported authority of an impostor.
 e. There have been reported incidents of individuals impersonating law enforcement officers to harass or unlawfully detain others, which undermines public trust in law enforcement, particularly among vulnerable individuals and communities, and poses a threat to public safety.
 f. While certain situations may require the use of face coverings or masks to provide protection against environmental hazards, facial coverings used by a law enforcement officer during an interaction with the public should not obscure their identity in a manner that impairs review of, and accountability for, official actions; nor should such coverings be used in a manner that enables or conceals discriminatory or unlawful conduct.
-g. Ensuring that law enforcement officers are clearly identifiable during public interactions promotes accountability and strengthens policecommunity relations.
+g. Ensuring that law enforcement officers are clearly identifiable during public interactions promotes accountability and strengthens police-community relations.
 2. PURPOSE. a. This section is enacted under the City’s legitimate police powers to promote public safety, prevent impersonation and fraud, and ensure transparency and accountability in law enforcement operations within its jurisdiction.
 b. Nothing in this section shall be interpreted to prohibit, restrict, or interfere with the proper exercise of state or federal law enforcement.
 3. DEFINITIONS. a. “Law enforcement officer” has the meaning specified in s. 165.85(2)(c), Wis. Stats., and includes any employee or agent of the United States government who has authority to carry firearms and make warrantless arrests and whose duties involve the enforcement of criminal, customs, or immigration laws of the United States.
@@ -12167,7 +12170,7 @@ e. "Minor" means any person under the age of 18 years.
 f. "Nudity" means: the showing of the human male or female genitals, pubic area or buttocks with less than a full opaque covering; the showing of the female breast with less than a full opaque covering of any portion thereof below the top of the nipple; or the depiction of covered male genitals in a discernibly turgid state.
 g. "Person" means any individual, partnership, association, corporation or other legal entity of any kind.
 h. "Sexual conduct" includes any of the following depicted sexual conduct:
-h-1. Any act of sexual intercourse, actual or simulated, including genital, anal-genital or oralgenital intercourse, whether between human beings or between a human being and an animal.
+h-1. Any act of sexual intercourse, actual or simulated, including genital, anal-genital or oral-genital intercourse, whether between human beings or between a human being and an animal.
 h-2. Sadomasochistic abuse meaning flagellation or torture by or upon a person who is nude or clad in undergarments or in a revealing costume or the condition of being fettered, bound or otherwise physically restricted on the part of one so clothed.
 h-3. Masturbation or lewd exhibitions of the genitals, including any explicit, close-up representation of a human genital organ.
 h-4. Physical contact or simulated physical contact with the clothed or unclothed pubic areas or buttocks of a human male or female or the breasts of the female, whether alone or between members of the same or opposite sex or between humans and animals in an act of apparent sexual stimulation or gratification.
@@ -12300,9 +12303,8 @@ e. A competent physician or licensed psychologist had diagnosed the juvenile bef
 f. The parent can provide specific evidence of on-going participation in or recent completion of parenting classes, family therapy, group counseling or AODA counseling which includes the parent or family.
 5. PENALTY. A person who is convicted of violating sub. 3 shall forfeit not less than $200 nor more than $400, and in default of payment thereof shall be imprisoned in the house of correction or the county jail not more than 16 days.
 
-### 106-30. Sale of Tobacco to Persons Under
+### 106-30. Sale of Tobacco to Persons Under 18.
 [SOURCE pp. 621-622 | revised 12/17/2024]
-18.
 1. DEFINITIONS. In this section:
 a. "Cigarette" means any roll of tobacco wrapped in paper or any substance other than tobacco.
 b. “Nicotine products” means a product that contains nicotine and is not any of the following:
@@ -12332,9 +12334,8 @@ b-3. Not less than 15 days nor more than 30 days if the person committed the vio
 c. Upon suspension of the license under par. b, the court shall promptly mail notice of the suspension to the Wisconsin department of revenue.
 d. Any person convicted of violating sub. 3-a shall forfeit not more than $25.
 
-### 106-30.2. Sale of Electronic Cigarettes to Persons Under
+### 106-30.2. Sale of Electronic Cigarettes to Persons Under 18.
 [SOURCE pp. 622, 622a | revised 12/17/2024, 11/4/2026]
-18.
 1. DEFINITIONS. In this section:
 a. “Electronic smoking device” means an electronic device that can be used to deliver an inhaled dose of nicotine or any other substance intended for human consumption that may be used by a person to simulate smoking through inhalation of vapor or aerosol from the product. It includes any such device whether manufactured, distributed, marketed, or sold as an electronic cigarette, commonly known as e-cigarettes; an electronic cigar; an electronic cigarillo; an electronic pipe; an electronic hookah; vape pen; or any other product name or descriptor.
 b. “Electronic smoking device paraphernalia” means a cartridge, cartomizer, eliquid, smoke juice, tip, atomizer, electronic smoking device battery, electronic smoking device charger, and any other item specifically designed for the preparation, charging, or use of electronic smoking devices. It does not include any cigarette, as defined in s. 139.30(1m) Wis. Stats., nicotine product, as defined in s. 134.66(1)(f), Wis. Stats., or tobacco products, as defined in s. 139.75(12), Wis. Stats.
@@ -12353,9 +12354,9 @@ a-1. Not more than $500 if the person has not committed a previous violation wit
 a-2. Not less than $200 nor more than $500 if the person has committed a previous violation within 12 months of the violation.
 b. Any person convicted of violating sub. 3-a shall forfeit not more than $25.
 
-### 106-30.5. Purchase and Possession of Cigarettes and Tobacco Products by Persons Under the Age of
+### 106-30.5. Purchase and Possession of Cigarettes and Tobacco Products by Persons Under the Age of 18.
 [SOURCE p. 622a | revised 11/4/2026]
-18. 1. FALSE REPRESENTATION ILLEGAL. No person under 18 years of age may falsely represent his or her age for the purpose of receiving any cigarette, nicotine product, or tobacco product.
+1. FALSE REPRESENTATION ILLEGAL. No person under 18 years of age may falsely represent his or her age for the purpose of receiving any cigarette, nicotine product, or tobacco product.
 2. EXCEPTION. No person under 18 years of age may purchase or possess cigarette, nicotine product, or tobacco product except as follows:
 a. A person under 18 years of age may purchase or possess cigarettes, nicotine products, or tobacco products for the sole purpose of resale in the course of employment during his or her working hours if employed by a retailer.
 b. A person under 18 years of age, but not under 15 years of age, may purchase, attempt to purchase or possess cigarettes, nicotine products, or tobacco products in the course of his or her participation in an investigation under s. 254.916, Wis. Stats., that is conducted in accordance with s. 254.916(3), Wis. Stats.
@@ -12582,7 +12583,7 @@ b. In accordance with s. 800.09, Wis. Stats., community service work may be impo
 
 ### 106-51. Residency Restrictions for Sex Offenders.
 [SOURCE pp. 628c, 628d | revised 7/14/2026]
-1. FINDINGS AND INTENT. The common council finds that sex offenders who prey on children are sex predators who present an extreme threat to the public safety. Many sex offenders commit numerous offenses, have many more victims than are ever reported, and are prosecuted for only a fraction of their crimes. This makes the cost of sex offender victimization to society, while incalculable, clearly exorbitant. The common council finds the risk of recidivism increases if the sex offender recently offended and if the sex offender does not have a strong social network, including community and familial ties. The common council is aware of many studies and reports concerning recidivism of sex offenders and the effectiveness of sex offender residency restrictions. The common council acknowledges that literature on the subject includes some studies that support the practice of sex offender residency restrictions and others that are critical of the practice. The common council is also aware that absent a domicile clause, the city would have open doors for non-resident sex offender residency when other communities have closed doors, inviting a substantial increase in child sex offender placements, with the related adverse impacts on the health, safety and welfare of the city and its residents. It is the intent of this section to enact a regulatory scheme that is civil and non-punitive in order to serve the city’s compelling interest to promote, protect, and improve the health, safety and welfare of the citizens of the city.
+1. FINDINGS AND INTENT. The common council finds that sex offenders who prey on children are sex predators who present an extreme threat to the public safety. Many sex offenders commit numerous offenses, have many more victims than are ever reported, and are prosecuted for only a fraction of their crimes. This makes the cost of sex offender victimization to society, while incalculable, clearly exorbitant. The common council finds the risk of recidivism increases if the sex offender recently offended and if the sex offender does not have a strong social network, including community and familial ties. The common council is aware of many studies and reports concerning recidivism of sex offenders and the effectiveness of sex offender residency restrictions. The common council acknowledges that literature on the subject includes some studies that support the practice of sex offender residency restrictions and others that are critical of the practice. The common council is also aware that absent a domicile clause, the city would have open doors for non-resident sex offender residency when other communities have closed doors, inviting a substantial increase in child sex offender placements, with the related adverse impacts on the health, safety and welfare of the city and its residents. It is the intent of this section to enact a regulatory scheme that is civil and nonpunitive in order to serve the city’s compelling interest to promote, protect, and improve the health, safety and welfare of the citizens of the city.
 2. DEFINITIONS. For the purposes of this section:
 a. “Child” means a person under the age of 16 years.
 b. “Designated offender” means any person who is required to register under s. 301.45, Wis. Stats., for any offense against a child. This definition does not include a person who is released under s. 980.08, Wis. Stats., so long as the person is subject to supervised release under ch. 980, Wis. Stats., the person is residing where he or she is ordered to reside under s. 980.08, Wis. Stats., and the individual is in compliance with all court orders issued under ch. 980, Wis. Stats.
@@ -12826,7 +12827,7 @@ The common council finds that public entertainment premises promote urban vitali
 [SOURCE pp. 637-638 | revised 11/25/2025]
 In this chapter:
 1. AXE THROWING FACILITY means an establishment that provides customers with a venue to engage in the activity of axe throwing and that either derives at least 51 percent of its revenue from fees associated with axe throwing or maintains at the venue at least 5 axe throwing lanes.
-1.5. BILLIARD TABLE means any table, coin operated or not, surrounded by a ledge or cushion with or without pockets upon which balls are impelled by a stick or cue and which includes all forms of games known as "carom, billiards, pocket billiards, 3-cushion billiards, English billiards" and all other games played on a billiard, pool or snooker table and which also includes the games known as "15-ball pool, 8-ball pool, bottle pool, pea pool" and all other games played on a so-called billiard table and also all games played on a so-called "pigeonhole table."
+1.5. BILLIARD TABLE means any table, coin operated or not, surrounded by a ledge or cushion with or without pockets upon which balls are impelled by a stick or cue and which includes all forms of games known as "carom, billiards, pocket billiards, 3-cushion billiards, English billiards" and all other games played on a billiard, pool or snooker table and which also includes the games known as "15-ball pool, 8-ball pool, bottle pool, pea pool" and all other games played on a so-called billiard table and also all games played on a so-called "pigeon-hole table."
 2. CARNIVAL means the temporary setting up, maintaining or operating of mechanical rides such as ferris wheels, merry-go-rounds, bumper cars, etc., for the use of which a fee is charged.
 2.5. FESTIVAL means a special event campground or program of cultural events, celebrations or entertainment conducted by any person, group, organization or association outdoors on private property within the city of Milwaukee.
 2.7. HOOKAH SERVICE means the rental or complimentary use of a hookah provided by an establishment. A hookah is any recreational water pipe used to inhale heated or vaporized substances, including, but not limited to, non-tobacco shisha.
@@ -14253,9 +14254,8 @@ Any person who shall violate any of the provisions of this chapter shall, upon c
 [HISTORY ch. 115] For the legislative history of Chapter 115, contact the Municipal Research Library.
 
 # CHAPTER 116: USE OF PUBLIC WAYS AND PLACES
-Table
 
-[TABLE toc-ch116: (untitled)]
+[TABLE toc-ch116: Table]
 |  |  |
 | --- | --- |
 | 116-2.5 | Installation of Signs, Signals, Markings |
@@ -14838,7 +14838,7 @@ h. Penalty. Any person found guilty of violating the provisions of this subsecti
 10. SAFETY REQUIREMENTS.
 a. Personal Flotation Devices for Children. In accordance with 33 CFR 175.15(c), any child under 13 years of age shall wear a U.S. coast guard-approved personal flotation device on any recreational vessel while underway in the navigable waters of the city unless the child is below deck or in an enclosed cabin.
 b. Sound-Signaling Appliances. All vessels operating in the navigable waters of the city shall be equipped with sound-signaling appliances as follows:
-b-1. Vessel less than 39.4 feet in length: Some means of making an efficient sound signal. Examples of means of making an efficient sound signal include, but are not limited to, a handheld air horn, and athletic whistle and a manufacturerinstalled horn. A human voice or sound is not an acceptable means of making an efficient sound signal.
+b-1. Vessel less than 39.4 feet in length: Some means of making an efficient sound signal. Examples of means of making an efficient sound signal include, but are not limited to, a handheld air horn, and athletic whistle and a manufacturer-installed horn. A human voice or sound is not an acceptable means of making an efficient sound signal.
 b-2. Vessel 39.4 feet or greater in length: A sound-signaling appliance capable of producing an efficient sound signal, audible for one-half mile with a duration of 4 to 6 seconds. In addition, the vessel shall carry on board a bell with a clapper. The bell shall measure not less than 7.9 inches in diameter at the mouth.
 c. Visual Distress Signals. Every vessel 16 feet or more in length, every vessel operating as an uninspected passenger vessel, regardless of size, and every vessel less than 16 feet in length operating between sunset and sunrise shall have on board, when operating in the navigable waters of the city, one or more of the following numbers and combinations of visual distress signals:
 c-1. One distress flag and one electric distress light.
@@ -14869,8 +14869,8 @@ It shall be the duty of the secretary to the harbor commission to make a survey 
 | 119-4 | Application |
 | 119-5 | Procedures |
 | 119-6 | Submission Requirements; Certified Survey Maps |
-| 119-7 | Technical Requirements; Certified Survey Maps and Final Sub- division Plats |
-| 119-8 | Submission and Technical Require- ments; Preliminary Sub- division Plats |
+| 119-7 | Technical Requirements; Certified Survey Maps and Final Subdivision Plats |
+| 119-8 | Submission and Technical Requirements; Preliminary Subdivision Plats |
 | 119-9 | Submission Requirements; Final Subdivision Plats |
 | 119-10 | Required Certificates, Consents and Agreements; Certified Survey Maps and Final Subdivision Plats |
 | 119-11 | Principles of Design |
@@ -15044,7 +15044,7 @@ c. Form No. 3:
 ENTITY OWNER'S CERTIFICATE
 _________________(Entity Name), a _____________________(identify type of entity) duly organized and existing under and by virtue of the laws of the State of ________, as owner, certifies that said entity caused the land described on this ____ *(certified survey map or final subdivision plat) to be surveyed, divided, mapped and dedicated as represented on this ___ (map or plat) in accordance with the requirements of Chapter 236 of the Wisconsin Statutes and Chapter 119 of the Milwaukee Code of Ordinances.
 In consideration of the approval of the ____ (map or plat) by the Milwaukee Common Council, the undersigned agrees:
-That all utility lines to provide electric power and telephone service and cable television or communications systems lines or cables to all lots in the ___(certified survey map or in the subdivision plat) (other than alreadyexisting lines and cables) shall be installed underground in easements provided therefore, where feasible.
+That all utility lines to provide electric power and telephone service and cable television or communications systems lines or cables to all lots in the ___(certified survey map or in the subdivision plat) (other than already-existing lines and cables) shall be installed underground in easements provided therefore, where feasible.
 Note: Additional agreements between the City and owner shall also be included, when applicable, for example, the removal of buildings or structures in public right-of-ways, and restrictions prohibiting direct vehicular access to major streets. Such applicable agreements shall be in the following forms:
 a. That the removal of buildings and structures and restoration of site within the dedicated public right-of-way in _______________ (street name) will be performed by the owner at no expense to the City of Milwaukee.
 b. That direct vehicular from Lot _____, Parcel _____, Block _______, to _________________ (street name) is prohibited as delineated in the attached map.
@@ -15243,9 +15243,8 @@ Type or Print Name:__________________
 [HISTORY ch. 119] For legislative history of chapter 119, contact the Municipal Research Library.
 
 # CHAPTER 120: STORM WATER MANAGEMENT REGULATIONS
-Table
 
-[TABLE toc-ch120: (untitled)]
+[TABLE toc-ch120: Table]
 |  |  |
 | --- | --- |
 | 120-1 | Purpose of Chapter |
@@ -15256,7 +15255,7 @@ Table
 | 120-9 | Storm Water Management Plan |
 | 120-11 | Off-Site Drainage Facilities |
 | 120-13 | Manual of Storm Water Management Practices |
-| 120-14 | Control of Storm Water Dis- charge for the Milwaukee River Greenway Site Plan Review Overlay Zone |
+| 120-14 | Control of Storm Water Discharge for the Milwaukee River Greenway Site Plan Review Overlay Zone |
 | 120-15 | Maintenance of Drainage Facilities |
 | 120-17 | Enforcement |
 | 120-19 | Appeals |
