@@ -1,6 +1,8 @@
 [NOTE] Each section heading is followed by a [SOURCE] line added by the cleaning tool. It gives the page number(s) printed on the source PDF pages that hold the section and, where the page shows one, the date that page was last revised (replaced). A revised date is not the effective date of the section; amendment history is in the [HISTORY] lines where the source has them.
 
-MILWAUKEE CODE OF ORDINANCES
+
+# MILWAUKEE CODE OF ORDINANCES
+[SOURCE pp. i, ii; PDF p. 1 | revised 4/22/2025]
 VOLUME 1
 Published by Authority of the
 COMMON COUNCIL
@@ -41,7 +43,9 @@ If there are questions regarding the numbering system, or the correct method of 
 Kathleen Williams, Manager
 Municipal Research Library
 April 2025
-MILWAUKEE CODE OF ORDINANCES
+
+# MILWAUKEE CODE OF ORDINANCES
+[SOURCE pp. iii, v | revised 9/23/2025]
 VOLUME 1
 Table of Contents
 Chapter Title Page 50 General Provisions .... 1

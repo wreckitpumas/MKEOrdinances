@@ -6,6 +6,7 @@ p5	footer	ok	-iii- 4/13/2010
 p6	footer	ok	4/13/2010 -iv-
 p7	footer	ok	-v-
 p8	footer	ok	-vi-
+p9	header	ok	Administration and Enforcement 200 - Table
 p9	footer	ok	-1- 9/22/2026
 p10	header	ok	200 - Table Administration and Enforcement
 p10	footer	ok	9/22/2026 -2-
@@ -662,6 +663,7 @@ p306	header	ok	289-5 Filling of Land
 p306	footer	ok	4/13/2004 -582-
 p307	header	ok	Filling of Land 289-7
 p307	footer	ok	-583- 4/13/2004
+p308	header	ok	289 Filling of Land (HISTORY)
 p308	footer	ok	4/13/2004 -584-
 p309	header	ok	Erosion Control 290-1
 p309	footer	ok	-589- 7/6/2016
@@ -1327,6 +1329,7 @@ p584	header	ok	295-1150 Zoning
 p584	footer	ok	11/4/2025 -978-
 p585	header	ok	Zoning 295-1151
 p585	footer	ok	-979- 11/4/2025
+p586	header	ok	295 Zoning
 p586	footer	ok	11/4/2025 -980-
 p586	placeholder	ok	[Pages 980-1000 are blank]
 p587	header	ok	Index

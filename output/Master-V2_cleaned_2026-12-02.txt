@@ -1,6 +1,8 @@
 [NOTE] Each section heading is followed by a [SOURCE] line added by the cleaning tool. It gives the page number(s) printed on the source PDF pages that hold the section and, where the page shows one, the date that page was last revised (replaced). A revised date is not the effective date of the section; amendment history is in the [HISTORY] lines where the source has them.
 
-MILWAUKEE CODE OF ORDINANCES
+
+# MILWAUKEE CODE OF ORDINANCES
+[SOURCE pp. i, ii, iii, v; PDF p. 1 | revised 4/7/2025, 4/13/2010]
 VOLUME 2
 Building and Zoning Code
 Published by Authority of the
@@ -75,7 +77,6 @@ Index .... 1001
 MEMO
 If all supplements have been properly inserted, this book contains all actions of the Common Council through November 4, 2026.
 Revised 11/4/2026 Suppl. #362
-Administration and Enforcement 200 - Table
 
 # CHAPTER 200: ADMINISTRATION AND ENFORCEMENT
 
@@ -6644,7 +6645,6 @@ Whenever the department finds that any person engaged in filling is failing to c
 1. PENALTY. Any person violating any of the provisions of this chapter shall be subject to the penalty provisions of s. 200-19.
 2. ENFORCEMENT-RELATED EXPENSES. Any person violating any provision of this chapter shall be liable for any expenses which the city may incur in enforcing any of the terms or provisions of this chapter with respect to the person’s filling activity.
 3. FIRE-RELATED EXPENSES. Any person violating any provision of this chapter shall be liable for any and all damages or expenses incurred by the city as a result of any fire occurring on any public or private property in the city and caused by the person performing filling activity or depositing materials referred to in this chapter.
-289 Filling of Land (HISTORY)
 
 [TABLE history-ch289: LEGISLATIVE HISTORY CHAPTER 289]
 Abbreviations:
@@ -13060,11 +13060,12 @@ c. If the boundary is incorrectly mapped, the board shall direct the commissione
 Any violation of the provisions of this subchapter by any person shall be unlawful and shall be referred to the city attorney, who shall expeditiously prosecute all such violators. A violator shall, upon conviction, forfeit to the city a penalty of not more than $50, together with a taxable cost of such action. Each day of continued violations shall constitute a separate offense. Every violation of this subchapter is a public nuisance, and the creation of such nuisance may be enjoined, and the maintenance of such nuisance may be abated by action at suit of the city, the state, or any citizen thereof pursuant to s. 87.30, Wis. Stats.
 
 ### 295-1153. Severability.
-[SOURCE pp. 979-980, 1001-1038 | revised 11/4/2025, 9/22/2026]
+[SOURCE p. 979 | revised 11/4/2025]
 Should any portion of this subchapter be declared unconstitutional or invalid by a court of competent jurisdiction, the remainder of the subchapter shall not be affected.
 [HISTORY ch. 295] For legislative history of chapter 295, contact the Municipal Research Library.
-295 Zoning
-MILWAUKEE CODE OF ORDINANCES
+
+# MILWAUKEE CODE OF ORDINANCES
+[SOURCE pp. 1001-1038 | revised 9/22/2026]
 VOLUME 2, BUILDING AND ZONING CODE
 - A - Section Abandonment
 Buildings, general provisions .... 218-7, 218-8 Driveways .... 218-6-10

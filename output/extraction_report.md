@@ -9,9 +9,9 @@ Table model step: off (--no-llm or no API key). Model setting: `claude-haiku-5-5
 | 2026-Positions-Ordinance-11.04.26 | 138 | 108 | 0 | 0 / 0 | 0 | 0 |
 | 2026-Salary-Ordinance-11.04.26 | 161 | 238 | 795 | 0 / 0 | 0 | 0 |
 | Master-Charter | 342 | 396 | 26 | 404 / 3 | 4 | 0 |
-| Master-V1 | 675 | 1065 | 55 | 45 / 44 | 29 | 0 |
-| Master-V2 | 624 | 453 | 87 | 0 / 28 | 82 | 0 |
-| Master-V3 | 364 | 397 | 33 | 0 / 30 | 19 | 0 |
+| Master-V1 | 675 | 1065 | 55 | 45 / 44 | 30 | 0 |
+| Master-V2 | 624 | 453 | 87 | 0 / 28 | 80 | 0 |
+| Master-V3 | 364 | 397 | 33 | 0 / 30 | 18 | 0 |
 
 Lost chars: alphanumeric characters in the PDF text layer (after removing running headers, footers and blank-page notes) that do not appear in the output. 0 means nothing was dropped.
 
@@ -25,8 +25,8 @@ Checked with pdftotext and lenient patterns, not the cleaner's own heading detec
 | 2026-Salary-Ordinance-11.04.26 | 245 | 0 | 0 / 0 / 0 | 0 | 0 | 480 (0) |
 | Master-Charter | 394 | 0 | 0 / 0 / 60 | 0 | 0 | 703 (0) |
 | Master-V1 | 1031 | 0 | 0 / 0 / 657 | 0 | 0 | 1426 (1) |
-| Master-V2 | 446 | 0 | 0 / 0 / 251 | 0 | 0 | 1405 (0) |
-| Master-V3 | 370 | 0 | 0 / 3 / 368 | 0 | 0 | 758 (0) |
+| Master-V2 | 446 | 0 | 0 / 0 / 251 | 0 | 0 | 1408 (0) |
+| Master-V3 | 370 | 0 | 0 / 3 / 368 | 0 | 0 | 759 (0) |
 
 - **Master-V1: 1 removed line(s) look like content**; see `Master-V1_removed_lines_2026-12-02.txt` (lines marked SUSPICIOUS).
 
@@ -79,8 +79,8 @@ Checked with pdftotext and lenient patterns, not the cleaner's own heading detec
 | 2026-Salary-Ordinance-11.04.26 | 218159 / 218159 | 25654 | 192505 | 0 | 0 |
 | Master-Charter | 1126825 / 1126600 | 12981 | 1113844 | 0 | 0 |
 | Master-V1 | 2015992 / 2015992 | 25304 | 1990688 | 0 | 0 |
-| Master-V2 | 1649309 / 1649298 | 22858 | 1626451 | 0 | 0 |
-| Master-V3 | 925270 / 925265 | 12376 | 912894 | 0 | 0 |
+| Master-V2 | 1649309 / 1649298 | 22926 | 1626383 | 0 | 0 |
+| Master-V3 | 925270 / 925265 | 12408 | 912862 | 0 | 0 |
 
 ### Spot checks (5 random sections and 3 random tables per PDF, compared with pdftotext page text)
 

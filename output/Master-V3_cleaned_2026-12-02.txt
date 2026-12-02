@@ -1,6 +1,8 @@
 [NOTE] Each section heading is followed by a [SOURCE] line added by the cleaning tool. It gives the page number(s) printed on the source PDF pages that hold the section and, where the page shows one, the date that page was last revised (replaced). A revised date is not the effective date of the section; amendment history is in the [HISTORY] lines where the source has them.
 
-MILWAUKEE CODE OF ORDINANCES
+
+# MILWAUKEE CODE OF ORDINANCES
+[SOURCE pp. i, ii; PDF p. 1 | revised 5/13/2025]
 VOLUME 3
 Published by Authority of the
 COMMON COUNCIL
@@ -41,7 +43,9 @@ If there are questions regarding the numbering system, or the correct method of 
 Kathleen Williams, Manager
 Municipal Research Library
 May 2025
-MILWAUKEE CODE OF ORDINANCES
+
+# MILWAUKEE CODE OF ORDINANCES
+[SOURCE pp. iii, v | revised 3/24/2026]
 VOLUME 3
 TABLE OF CONTENTS
 Chapter Title Page
@@ -2550,7 +2554,6 @@ p. “Zero-emission vehicle” means a vehicle that does not emit exhaust gas or
 3. SCOPE. This policy shall apply to all city-owned or leased vehicle acquisitions regardless of funding source. Powered equipment, such as push mowers, chain saws and other small engine equipment, falls outside the scope of this policy.
 4. EXCEPTIONS. Any proposed acquisition that does not comply with this policy shall require approval by the city purchasing director.
 5. LIGHT-DUTY VEHICLE PURCHASES. a. When purchasing a light-duty vehicle or off-road vehicle, the city shall select a low- or zero-emission vehicle such as an electric vehicle, a plug-in hybrid vehicle, or a hybrid vehicle.
-310–18.3 Department of Administration
 b. A light-duty vehicle powered by gasoline or diesel may only be purchased if one or more of the following is true:
 b-1. None of the preferred vehicle types in par. a are available for purchase within 12 months of when the purchase is intended to be made.
 b-2. The total lifecycle cost of a gasoline- or diesel-powered vehicle is less than 80% of the total lifecycle cost of a preferred vehicle type.
@@ -6151,10 +6154,12 @@ e. Prepare and issue an annual report on the department’s activities.
 The director of emergency communications may designate as a special deputy director of emergency communications a competent person within his or her office to act for and in his or her stead in specified matters without additional compensation. Such an appointment shall be in writing and copies filed in the city clerk’s office setting forth the specific acts the special deputy is authorized to perform in the name of the director of emergency communications. Such authority may be revoked and amended in the same manner. Within the scope of his or her specified authority, the special deputy may perform any and all acts required of the director of emergency communications. The director of emergency communications shall be responsible for all acts of any special deputy. The special deputy shall, before entering upon his or her duties, take the oath required of city officers.
 
 ### 390-11. Annual Report.
-[SOURCE pp. 1368, 1501-1568 | revised 1/17/2024, 11/4/2026]
+[SOURCE p. 1368 | revised 1/17/2024]
 The director of the department of emergency communications shall submit an annual written report of the department’s activities under this section to the fire and police commission, the common council and the mayor.
 [HISTORY ch. 390] For the legislative history of chapter 390, contact the Municipal Research Library.
-INDEX
+
+# INDEX
+[SOURCE pp. 1501-1568 | revised 11/4/2026]
 MILWAUKEE CITY CHARTER AND
 CODE OF ORDINANCES
 This is a combined index for the Milwaukee City Charter and Code of Ordinances. The first number in each section citation refers to the chapter in which the section is found. Ordinance chapters are numbered as follows:
