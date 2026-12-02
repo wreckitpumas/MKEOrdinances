@@ -106,6 +106,8 @@ history:
     - '\(\s?(?:File|Ch\. Ord\.) #[\w\-]+,[^()]*\d{4}\.\)\s*$'
     # "(Ord. 50, July 23, 1906.)" ending a paragraph (s. 73-12)
     - '\(Ord\. \d+, [^()]*\d{4}\.\)\s*$'
+    # "(1906 code, p. 178; see Ren. Ord. 154, Sept. 30, 1975.)" ending a paragraph (s. 73-1)
+    - '\(\d{4} code, p\. \d+;[^()]*\d{4}\.\)\s*$'
     # Subsection history at the end of a paragraph: "(Sub. 8 rc. File #900632, ... 1990.)"
     - '\(Subs?\. [\w.,&\- ]+ (?:am|rc|cr|rn|ra|rp|rec|ren)\.[^()]*\)\s*$'
     - '\((?:Cr|Sub\. \d+ rec)\. Ord\. '
