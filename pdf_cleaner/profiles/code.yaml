@@ -45,6 +45,17 @@ footer:
     - '^\d{1,2}/\d{1,2}/\d{2,4}$'
 
 # Editorial page placeholders. Removed and counted in the manifest.
+# [SOURCE ...] line under each section heading: the printed page number(s) and
+# the page revision date, both read from the removed footer ("-72- 11/21/2023").
+source_line:
+  enabled: true
+  page_label:
+    - '^-\s*([\divxlc]+[A-Za-z]?)\s*-'
+    - '\s-\s*([\divxlc]+[A-Za-z]?)\s*-?$'
+    - '^([ivxlc]+)$'
+  revised:
+    - '(\d{1,2}/+\d{1,2}/+\d{2,4})'
+
 drop_line_patterns:
   - '^\[(?:This page (?:is )?blank\.?|Pages? [\d\- to]+ (?:are|is) blank\.?)\]$'
   - '^Pages? \d+\s*(?:-|to)\s*\d+ are blank\.?$'

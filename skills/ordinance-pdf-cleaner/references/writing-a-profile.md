@@ -36,6 +36,22 @@ footer:
 - **Two-line headers:** match one line. The adjacent line in the zone goes with it, unless it looks like content.
 - **Test:** each header shape in the survey should match, and the first body line of a few pages should not.
 
+**Source lines.** The `source_line` block reads the printed page number and the page revision date from the footer lines the profile removes. The cleaner puts them in a `[SOURCE ...]` line under every section heading, so answers can cite a page. Each pattern's first group is the value; patterns are tried in order. Leave `revised` empty when the footer has no date, and set `enabled: false` for a document without printed page numbers.
+
+```yaml
+source_line:
+  enabled: true
+  page_label:                     # "-72- 11/21/2023", "11/21/2023 -73-", "iv"
+    - '^-\s*([\divxlc]+[A-Za-z]?)\s*-'
+    - '\s-\s*([\divxlc]+[A-Za-z]?)\s*-?$'
+    - '^([ivxlc]+)$'
+  revised:
+    - '(\d{1,2}/+\d{1,2}/+\d{2,4})'
+  search_headers: false           # true only if the page number is in the header
+```
+
+Check a few SOURCE lines against the PDF. A `PDF p. N` in a SOURCE line means that page's footer wasn't read.
+
 **Removing lines that aren't headers or footers.** Editorial placeholders such as "[This page is blank.]" go in `drop_line_patterns`. Removed lines are logged and counted.
 
 ## 2. columns

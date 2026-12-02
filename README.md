@@ -82,11 +82,25 @@ For each PDF, `output/<name>_cleaned_<date>.txt`, `output/<name>_manifest_<date>
 | Chapter | `# CHAPTER 59: HEALTH DEPARTMENT` (the tool adds `: ` between the number and the title lines) |
 | Subchapter | `## SUBCHAPTER 1: GENERAL PROVISIONS` |
 | Section | `### 999-999-9. Section Title.` (the bold section title from the PDF, verbatim) |
+| Section source line | Right under each section heading: `[SOURCE pp. 72-73 \| revised 1/1/2000]`. The page numbers printed on the PDF pages that hold the section, and each page's revision date from the footer (see below). |
 | Positions and Salary headings | `#`, `##`, `###` by profile rule (for example `## DEPARTMENT OF ...`, `### Pay Range ...`) |
 | Body text | One paragraph per line. Line breaks inside a paragraph are joined and line-end hyphens repaired. |
 | Section history note | Each paragraph of the note on its own line, right after the section text: `[HISTORY s. 999-999-9] (HISTORY: ...)` |
 | Chapter history pointer | `[HISTORY ch. 999] For the legislative history of chapter 999, contact ...` |
 | Table | A block, see below |
+
+**Source lines.** When the profile has a `source_line` block, the file starts with one `[NOTE] ...` line that explains the `[SOURCE ...]` lines, and every section heading is followed by one. They exist so a person or an LLM answering a question from the text can cite where it came from:
+
+```
+### 999-999-9. Placeholder Title.
+[SOURCE pp. 72-73 | revised 1/1/2000, 2/2/2002]
+Placeholder text of the section ...
+```
+
+- Page numbers are the numbers printed on the page (`72`, `38a`, `iv`), read from the removed footer, not PDF page numbers. Consecutive numbers become a range; a page with no printed number is shown as `PDF p. N`.
+- `revised` lists the dates printed in the footers of those pages, once each, in page order. It is the date the page was last replaced in the code book, not the date the section took effect. Amendment history stays in the `[HISTORY ...]` lines. A doubled slash in a footer date ("11/5//2010") is shown as a single slash.
+- Positions and Salary footers have page numbers only, so their source lines have no `revised` part.
+- The checks treat `[SOURCE` and `[NOTE]` lines as tool markup, like heading hashes.
 
 Tables stay inline at the position where they appear in the PDF:
 
@@ -111,8 +125,8 @@ A table with no header row in the PDF gets an empty markdown header row (`|  |  
 
 `<name>_manifest_<date>.json` holds:
 
-- `page_map`: character offset ranges in the cleaned text and the PDF page each came from.
-- `headings` and `sections`: every heading with its offset and page. Sections also carry their history note count and whether chapter-level history covers them.
+- `page_map`: character offset ranges in the cleaned text and the PDF page each came from, with the printed page number and revision date when the profile reads them (`printed_page`, `revised`).
+- `headings` and `sections`: every heading with its offset and page. Sections also carry their history note count, whether chapter-level history covers them, and with source lines on, `pdf_pages`, `printed_pages` and `revised`.
 - `tables`: ID, kind, title, column headers, page range, extraction method (`deterministic` or `llm`), fidelity result, quality issues and model status.
 - `history_notes`, `chapter_history`, `removed_running_text`, `warnings`, and the results of all checks.
 

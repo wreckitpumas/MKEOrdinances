@@ -22,6 +22,16 @@ footer:
     - '^(?:Page\s+)?\d+(?:\s+of\s+\d+)?$'
     - '^-\s*\d+\s*-$'
 
+# [SOURCE ...] line under each section heading: the printed page number, and a
+# revision date or supplement number if the footer prints one. Adjust both to
+# the survey's footer lines; leave `revised` empty when there is none.
+source_line:
+  enabled: true
+  page_label:
+    - '^(?:Page\s+)?(\d+)(?:\s+of\s+\d+)?$'
+    - '^-\s*(\d+)\s*-$'
+  revised: []
+
 drop_line_patterns: []
 
 columns:

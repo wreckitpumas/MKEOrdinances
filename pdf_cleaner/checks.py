@@ -23,6 +23,8 @@ _ALNUM = re.compile(r"[^\W_]", re.UNICODE)
 _MARKER_TABLE = re.compile(r"^\[TABLE [^\]:]*: ?(.*)\]$")
 _MARKER_HISTORY = re.compile(r"^\[HISTORY [^\]]*\] ")
 _HEADING = re.compile(r"^#{1,6} ")
+# Whole lines the tool adds: [SOURCE ...] under section headings, [NOTE] at the top.
+_MARKER_TOOL_LINE = re.compile(r"^\[(?:SOURCE [^\]]*\]|NOTE\] .*)$")
 
 
 def alnum_counter(text: str) -> Counter:
@@ -34,7 +36,7 @@ def content_of_output(text: str) -> str:
     heading hashes). What remains should be text-layer content only."""
     out = []
     for line in text.splitlines():
-        if line == "[/TABLE]":
+        if line == "[/TABLE]" or _MARKER_TOOL_LINE.match(line):
             continue
         m = _MARKER_TABLE.match(line)
         if m:

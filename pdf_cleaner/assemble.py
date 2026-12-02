@@ -606,7 +606,93 @@ _REF_SECTION = re.compile(r"\bSections?\s+(\d+[A-Za-z]?(?:-[\w.]+)+)")
 _REF_LEAD = re.compile(r"^\(?(?:HISTORY:\s*)?(\d+[A-Za-z]?(?:-[\w.]+)+)\s+(?:am|cr|rc|rn|rp|ra|rec)\b", re.I)
 
 
-def write_document(els: list[Element], tables: list[Table], warnings: list[str], stats: Stats) -> Document:
+SOURCE_NOTE = (
+    "[NOTE] Each section heading is followed by a [SOURCE] line added by the cleaning tool. "
+    "It gives the page number(s) printed on the source PDF pages that hold the section and, "
+    "where the page shows one, the date that page was last revised (replaced). "
+    "A revised date is not the effective date of the section; amendment history is in the "
+    "[HISTORY] lines where the source has them."
+)
+
+
+def _is_section_heading(e: Element) -> bool:
+    return e.kind == "heading" and (e.level == 3 or e.section is not None)
+
+
+def section_pages(els: list[Element]) -> dict[int, list[int]]:
+    """For each section heading (by element index), the PDF pages its heading,
+    text, history notes and tables fall on, up to the next heading of level 3 or
+    higher."""
+    out: dict[int, list[int]] = {}
+    cur: int | None = None
+    for i, e in enumerate(els):
+        if e.kind == "heading" and (e.level <= 3 or e.section is not None):
+            cur = i if _is_section_heading(e) else None
+            if cur is not None:
+                out[cur] = []
+        if cur is None:
+            continue
+        pages = list(e.pages or [e.page])
+        if e.table is not None and getattr(e.table, "pages", None):
+            pages += list(e.table.pages)
+        for pg in pages:
+            if pg not in out[cur]:
+                out[cur].append(pg)
+    return {k: sorted(v) for k, v in out.items()}
+
+
+def source_line(pages: list[int], info: dict[int, tuple[str | None, str | None]]) -> tuple[str, list[str], list[str]]:
+    """'[SOURCE pp. 72-73 | revised 11/21/2023]'. Printed labels in page order;
+    consecutive numeric labels on consecutive PDF pages become a range. A page
+    with no printed number is given as 'PDF p. N'. Returns the line, the labels
+    and the revision dates."""
+    labels: list[str] = []
+    items: list[str] = []
+    run: list[tuple[int, int]] = []  # (pdf page, numeric label) of the current range
+
+    def flush():
+        if run:
+            items.append(str(run[0][1]) if len(run) == 1 else f"{run[0][1]}-{run[-1][1]}")
+            run.clear()
+
+    for pg in pages:
+        label = (info.get(pg) or (None, None))[0]
+        shown = label if label else f"PDF p. {pg}"
+        if labels and labels[-1] == shown:
+            continue
+        labels.append(shown)
+        if label and label.isdigit():
+            n = int(label)
+            if run and run[-1][0] < pg and run[-1][1] + 1 == n:
+                run.append((pg, n))
+                continue
+            flush()
+            run.append((pg, n))
+            continue
+        flush()
+        items.append(shown)
+    flush()
+    dates: list[str] = []
+    for pg in pages:
+        d = (info.get(pg) or (None, None))[1]
+        if d and d not in dates:
+            dates.append(d)
+    single = len(items) == 1 and "-" not in items[0] and not items[0].startswith("PDF p.")
+    where = items[0] if len(items) == 1 and items[0].startswith("PDF p.") else ("p. " if single else "pp. ") + ", ".join(items)
+    line = f"[SOURCE {where}" + (f" | revised {', '.join(dates)}" if dates else "") + "]"
+    return line, labels, dates
+
+
+def write_document(
+    els: list[Element],
+    tables: list[Table],
+    warnings: list[str],
+    stats: Stats,
+    page_info: dict[int, tuple[str | None, str | None]] | None = None,
+) -> Document:
+    """page_info maps a PDF page to (printed page label, revision date). When it
+    is given, every section heading gets a [SOURCE] line and the file starts
+    with a [NOTE] explaining it."""
     out: list[str] = []
     pos = 0
     page_marks: list[tuple[int, int]] = []
@@ -630,10 +716,18 @@ def write_document(els: list[Element], tables: list[Table], warnings: list[str],
             pos += 1
         return start
 
-    for e in els:
+    spans = section_pages(els) if page_info is not None else {}
+    if page_info is not None and els:
+        emit(SOURCE_NOTE, els[0].page, blank_after=True)
+
+    for idx, e in enumerate(els):
         if e.kind == "heading":
             hashes = "#" * max(1, min(e.level, 6))
             off = emit(f"{hashes} {e.text}", e.page, blank_before=True)
+            src = None
+            if idx in spans:
+                src = source_line(spans[idx], page_info or {})
+                emit(src[0], e.page)
             h = {"level": e.level, "text": e.text, "offset": off, "page": e.page}
             headings.append(h)
             m = re.match(r"^CHAPTER (\d+[A-Z]?)", e.text)
@@ -650,6 +744,10 @@ def write_document(els: list[Element], tables: list[Table], warnings: list[str],
                     "chapter": cur_chapter,
                     "history_notes": 0,
                 }
+                if src is not None:
+                    cur_section["pdf_pages"] = spans[idx]
+                    cur_section["printed_pages"] = src[1]
+                    cur_section["revised"] = src[2]
                 sections.append(cur_section)
         elif e.kind == "text":
             emit(e.text, e.page)

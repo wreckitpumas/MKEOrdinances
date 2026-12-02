@@ -133,11 +133,12 @@ def compare(old_text: str, new_text: str, heading_regex: str = DEFAULT_HEADING, 
 
 
 _PREFIX = re.compile(r"^\[HISTORY [^\]]*\] ")
+_TOOL_LINE = re.compile(r"^\[(?:SOURCE [^\]]*\]|NOTE\] .*)$")
 
 
 def _body(section_text: str) -> str:
     lines = section_text.splitlines()[1:] if section_text else []
-    return "\n".join(_PREFIX.sub("", l) for l in lines)
+    return "\n".join(_PREFIX.sub("", l) for l in lines if not _TOOL_LINE.match(l))
 
 
 def main(argv: list[str] | None = None) -> int:

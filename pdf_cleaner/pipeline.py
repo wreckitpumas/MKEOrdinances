@@ -205,7 +205,13 @@ def process_pdf(pdf: Path, profile: Profile, structurer: TableStructurer, max_pa
     vocab = build_vocab([l for l in all_lines if l.table is None])
     paras = build_paragraphs(all_lines, profile, vocab, stats)
     els = classify(paras, profile, warnings, stats)
-    document = write_document(els, tables, warnings, stats)
+    page_info = None
+    if profile.section("source_line").get("enabled"):
+        page_info = {pr.page: (pr.printed_page, pr.revised) for pr in page_results}
+    document = write_document(els, tables, warnings, stats, page_info)
+    if page_info is not None:
+        for entry in document.page_map:
+            entry["printed_page"], entry["revised"] = page_info.get(entry["page"], (None, None))
 
     char_text = {pr.page: pr.char_text for pr in page_results}
     removed_records = (
@@ -252,6 +258,10 @@ def process_pdf(pdf: Path, profile: Profile, structurer: TableStructurer, max_pa
                 "covered_by_chapter_history": s.get("covered_by_chapter_history", False),
             }
         )
+        if "printed_pages" in s:
+            sections_out[-1].update(
+                {"pdf_pages": s["pdf_pages"], "printed_pages": s["printed_pages"], "revised": s["revised"]}
+            )
     manifest = {
         "source_pdf": pdf.name,
         "pdf_sha256": sha256_file(pdf),
@@ -259,6 +269,7 @@ def process_pdf(pdf: Path, profile: Profile, structurer: TableStructurer, max_pa
         "pages": len(page_results),
         "pages_without_text_layer": [pr.page for pr in page_results if not pr.has_text_layer],
         "multi_column_pages": sum(1 for pr in page_results if pr.columns > 1),
+        "source_lines": page_info is not None,
         "page_map": document.page_map,
         "headings": document.headings,
         "sections": sections_out,

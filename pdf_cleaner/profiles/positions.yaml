@@ -12,6 +12,12 @@ footer:
   patterns:
     - '^\d+\s+\d{4} Positions Ordinance$'
 
+# [SOURCE ...] line under each section heading: the printed page number from the
+# removed footer ("65 2026 Positions Ordinance"). The footer has no revision date.
+source_line:
+  enabled: true
+  page_label: ['^(\d+)\s+\d{4} Positions Ordinance$']
+
 drop_line_patterns: []
 
 columns:

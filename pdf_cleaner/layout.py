@@ -90,6 +90,32 @@ class PageResult:
     columns: int = 1
     char_text: str = ""  # all text-layer characters on the page, for checks
     has_text_layer: bool = True
+    printed_page: str | None = None  # page number printed in the footer or header
+    revised: str | None = None  # page replacement date printed in the footer
+
+
+def read_page_source(res: PageResult, profile: Profile) -> None:
+    """Read the printed page number and the page revision date from the running
+    footer this page removed, using the profile's `source_line` patterns. Each
+    pattern's first group is the value. Headers are searched too only with
+    `search_headers: true`, because running headers hold section numbers."""
+    cfg = profile.section("source_line")
+    if not cfg.get("enabled"):
+        return
+    texts = res.removed_footer + (res.removed_header if cfg.get("search_headers") else [])
+    for key, attr in (("page_label", "printed_page"), ("revised", "revised")):
+        pats = cfg.get(key) or []
+        if isinstance(pats, str):
+            pats = [pats]
+        for pat in pats:
+            rx = re.compile(pat)
+            hit = next((m for t in texts for m in [rx.search(t)] if m), None)
+            if hit:
+                val = hit.group(1).strip()
+                if attr == "revised":
+                    val = re.sub(r"/+", "/", val)  # footer typo "11/5//2010"
+                setattr(res, attr, val)
+                break
 
 
 # ---------------------------------------------------------------------------
@@ -790,6 +816,7 @@ def extract_page(page, pno: int, profile: Profile, prev_text_table: Table | None
     rotated = [c for c in chars if orientation(c) != "h"]
     rows = build_rows(horiz)
     rows = strip_running_text(rows, profile, res)
+    read_page_source(res, profile)
     rows, text_tables = find_text_tables(rows, profile, res, prev_text_table)
     res.tables = ruled + text_tables
 

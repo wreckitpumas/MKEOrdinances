@@ -16,18 +16,28 @@ FONT, BOLD, SIZE, LEADING = "Helvetica", "Helvetica-Bold", 10, 12
 class Doc:
     """A tiny layout helper. y is measured from the top of the page."""
 
-    def __init__(self, path: Path, header: str = "PLACEHOLDER CODE {page}", header_size: float = 9, header_bold: bool = False):
+    def __init__(
+        self,
+        path: Path,
+        header: str = "PLACEHOLDER CODE {page}",
+        header_size: float = 9,
+        header_bold: bool = False,
+        footer=None,
+    ):
         self.c = canvas.Canvas(str(path), pagesize=letter)
         self.page = 1
         self.y = 80
         self.header = header
         self.header_size = header_size
         self.header_bold = header_bold
+        # A format string with {page}, or a function of the page number.
+        self.footer = footer or "- {page} -"
 
     def header_footer(self):
         self.c.setFont(BOLD if self.header_bold else FONT, self.header_size)
         self.c.drawString(LEFT, PAGE_H - 40, self.header.format(page=self.page))
-        self.c.drawCentredString(PAGE_W / 2, 30, f"- {self.page} -")
+        foot = self.footer(self.page) if callable(self.footer) else self.footer.format(page=self.page)
+        self.c.drawCentredString(PAGE_W / 2, 30, foot)
 
     def new_page(self):
         self.header_footer()

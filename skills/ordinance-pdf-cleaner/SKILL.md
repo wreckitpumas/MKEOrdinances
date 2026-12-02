@@ -80,6 +80,7 @@ Read `out/extraction_report.md`, and the manifest's `completeness` and `checks` 
 | Pages below 98% word coverage | `completeness.low_coverage_pages` | none |
 | Removed lines marked SUSPICIOUS | `<name>_removed_lines_<date>.txt` | none, or explained |
 | Lost characters | `checks.completeness.lost_chars` | 0 |
+| Sections whose SOURCE line says `PDF p. N` | the `.txt` | none: a page whose footer the profile's `source_line.page_label` didn't read |
 | Header-zone or footer-zone text kept, unmatched | `warnings` | review: may be an unknown header format |
 
 For every miss, read `references/what-gets-missed.md`. It lists each failure pattern found so far, how to recognize it, and the profile setting that fixes it. The usual causes are:
@@ -137,6 +138,7 @@ If you wrote a new profile, say in one line that you can share it for reuse with
 
 Explain the format only if they ask; `references/output-format.md` has it:
 - headings: `#`, `##`, `###`
+- a `[SOURCE pp. 72-73 | revised 11/21/2023]` line under each section heading: printed pages and page revision dates, explained by the `[NOTE]` line at the top
 - history lines: `[HISTORY s. 12-34] ...`
 - tables: `[TABLE id: title] ... [/TABLE]`
 

@@ -14,6 +14,12 @@ footer:
     - '^Eligible residents receive a 4% Residency Incentive Allowance\. Visit milwaukee\.gov/wagerates to calculate the$'
     - '^Residency Incentive Allowance from the wage rate\.$'
 
+# [SOURCE ...] line under each section heading: the printed page number from the
+# removed footer ("2026 Salary Ordinance Page 65"). The footer has no revision date.
+source_line:
+  enabled: true
+  page_label: ['Page (\d+)$']
+
 drop_line_patterns: []
 
 columns:
