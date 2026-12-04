@@ -1,0 +1,3714 @@
+{
+ "source_pdf": "2026-Positions-Ordinance-11.04.26.pdf",
+ "pdf_sha256": "f3fe07f5e195a17a9310fda08aa9a8035fd7280e2b1233010af40ba45ec7d2b7",
+ "profile": "positions",
+ "pages": 138,
+ "pages_without_text_layer": [],
+ "multi_column_pages": 0,
+ "source_lines": true,
+ "page_map": [
+  {
+   "page": 1,
+   "start": 0,
+   "end": 1111,
+   "printed_page": null,
+   "revised": null
+  },
+  {
+   "page": 2,
+   "start": 1111,
+   "end": 2103,
+   "printed_page": "1",
+   "revised": null
+  },
+  {
+   "page": 3,
+   "start": 2103,
+   "end": 3120,
+   "printed_page": "2",
+   "revised": null
+  },
+  {
+   "page": 4,
+   "start": 3120,
+   "end": 4460,
+   "printed_page": "3",
+   "revised": null
+  },
+  {
+   "page": 5,
+   "start": 4460,
+   "end": 6194,
+   "printed_page": "4",
+   "revised": null
+  },
+  {
+   "page": 6,
+   "start": 6194,
+   "end": 8118,
+   "printed_page": "5",
+   "revised": null
+  },
+  {
+   "page": 7,
+   "start": 8118,
+   "end": 8384,
+   "printed_page": "6",
+   "revised": null
+  },
+  {
+   "page": 8,
+   "start": 8384,
+   "end": 9374,
+   "printed_page": "7",
+   "revised": null
+  },
+  {
+   "page": 9,
+   "start": 9374,
+   "end": 10294,
+   "printed_page": "8",
+   "revised": null
+  },
+  {
+   "page": 10,
+   "start": 10294,
+   "end": 11365,
+   "printed_page": "9",
+   "revised": null
+  },
+  {
+   "page": 11,
+   "start": 11365,
+   "end": 12703,
+   "printed_page": "10",
+   "revised": null
+  },
+  {
+   "page": 12,
+   "start": 12703,
+   "end": 13746,
+   "printed_page": "11",
+   "revised": null
+  },
+  {
+   "page": 13,
+   "start": 13746,
+   "end": 14342,
+   "printed_page": "12",
+   "revised": null
+  },
+  {
+   "page": 14,
+   "start": 14342,
+   "end": 15153,
+   "printed_page": "13",
+   "revised": null
+  },
+  {
+   "page": 15,
+   "start": 15153,
+   "end": 16140,
+   "printed_page": "14",
+   "revised": null
+  },
+  {
+   "page": 16,
+   "start": 16140,
+   "end": 17427,
+   "printed_page": "15",
+   "revised": null
+  },
+  {
+   "page": 17,
+   "start": 17427,
+   "end": 18546,
+   "printed_page": "16",
+   "revised": null
+  },
+  {
+   "page": 18,
+   "start": 18546,
+   "end": 19902,
+   "printed_page": "17",
+   "revised": null
+  },
+  {
+   "page": 19,
+   "start": 19902,
+   "end": 20394,
+   "printed_page": "18",
+   "revised": null
+  },
+  {
+   "page": 20,
+   "start": 20394,
+   "end": 20728,
+   "printed_page": "19",
+   "revised": null
+  },
+  {
+   "page": 21,
+   "start": 20728,
+   "end": 21759,
+   "printed_page": "20",
+   "revised": null
+  },
+  {
+   "page": 22,
+   "start": 21759,
+   "end": 22139,
+   "printed_page": "21",
+   "revised": null
+  },
+  {
+   "page": 23,
+   "start": 22139,
+   "end": 23236,
+   "printed_page": "22",
+   "revised": null
+  },
+  {
+   "page": 24,
+   "start": 23236,
+   "end": 24051,
+   "printed_page": "23",
+   "revised": null
+  },
+  {
+   "page": 25,
+   "start": 24051,
+   "end": 25258,
+   "printed_page": "24",
+   "revised": null
+  },
+  {
+   "page": 26,
+   "start": 25258,
+   "end": 25791,
+   "printed_page": "25",
+   "revised": null
+  },
+  {
+   "page": 27,
+   "start": 25791,
+   "end": 26893,
+   "printed_page": "26",
+   "revised": null
+  },
+  {
+   "page": 28,
+   "start": 26893,
+   "end": 28116,
+   "printed_page": "27",
+   "revised": null
+  },
+  {
+   "page": 29,
+   "start": 28116,
+   "end": 28949,
+   "printed_page": "28",
+   "revised": null
+  },
+  {
+   "page": 30,
+   "start": 28949,
+   "end": 29870,
+   "printed_page": "29",
+   "revised": null
+  },
+  {
+   "page": 31,
+   "start": 29870,
+   "end": 30589,
+   "printed_page": "30",
+   "revised": null
+  },
+  {
+   "page": 32,
+   "start": 30589,
+   "end": 30899,
+   "printed_page": "31",
+   "revised": null
+  },
+  {
+   "page": 33,
+   "start": 30899,
+   "end": 32398,
+   "printed_page": "32",
+   "revised": null
+  },
+  {
+   "page": 35,
+   "start": 32398,
+   "end": 33613,
+   "printed_page": "34",
+   "revised": null
+  },
+  {
+   "page": 36,
+   "start": 33613,
+   "end": 34693,
+   "printed_page": "35",
+   "revised": null
+  },
+  {
+   "page": 37,
+   "start": 34693,
+   "end": 36016,
+   "printed_page": "36",
+   "revised": null
+  },
+  {
+   "page": 38,
+   "start": 36016,
+   "end": 37061,
+   "printed_page": "37",
+   "revised": null
+  },
+  {
+   "page": 39,
+   "start": 37061,
+   "end": 37799,
+   "printed_page": "38",
+   "revised": null
+  },
+  {
+   "page": 40,
+   "start": 37799,
+   "end": 38791,
+   "printed_page": "39",
+   "revised": null
+  },
+  {
+   "page": 41,
+   "start": 38791,
+   "end": 39506,
+   "printed_page": "40",
+   "revised": null
+  },
+  {
+   "page": 42,
+   "start": 39506,
+   "end": 40554,
+   "printed_page": "41",
+   "revised": null
+  },
+  {
+   "page": 43,
+   "start": 40554,
+   "end": 41333,
+   "printed_page": "42",
+   "revised": null
+  },
+  {
+   "page": 44,
+   "start": 41333,
+   "end": 42262,
+   "printed_page": "43",
+   "revised": null
+  },
+  {
+   "page": 45,
+   "start": 42262,
+   "end": 43229,
+   "printed_page": "44",
+   "revised": null
+  },
+  {
+   "page": 46,
+   "start": 43229,
+   "end": 43893,
+   "printed_page": "45",
+   "revised": null
+  },
+  {
+   "page": 47,
+   "start": 43893,
+   "end": 44966,
+   "printed_page": "46",
+   "revised": null
+  },
+  {
+   "page": 48,
+   "start": 44966,
+   "end": 45458,
+   "printed_page": "47",
+   "revised": null
+  },
+  {
+   "page": 49,
+   "start": 45458,
+   "end": 46576,
+   "printed_page": "48",
+   "revised": null
+  },
+  {
+   "page": 50,
+   "start": 46576,
+   "end": 47995,
+   "printed_page": "49",
+   "revised": null
+  },
+  {
+   "page": 51,
+   "start": 47995,
+   "end": 49199,
+   "printed_page": "50",
+   "revised": null
+  },
+  {
+   "page": 52,
+   "start": 49199,
+   "end": 50148,
+   "printed_page": "51",
+   "revised": null
+  },
+  {
+   "page": 53,
+   "start": 50148,
+   "end": 51382,
+   "printed_page": "52",
+   "revised": null
+  },
+  {
+   "page": 54,
+   "start": 51382,
+   "end": 52767,
+   "printed_page": "53",
+   "revised": null
+  },
+  {
+   "page": 55,
+   "start": 52767,
+   "end": 53914,
+   "printed_page": "54",
+   "revised": null
+  },
+  {
+   "page": 56,
+   "start": 53914,
+   "end": 55034,
+   "printed_page": "55",
+   "revised": null
+  },
+  {
+   "page": 57,
+   "start": 55034,
+   "end": 56950,
+   "printed_page": "56",
+   "revised": null
+  },
+  {
+   "page": 58,
+   "start": 56950,
+   "end": 57219,
+   "printed_page": "57",
+   "revised": null
+  },
+  {
+   "page": 59,
+   "start": 57219,
+   "end": 58650,
+   "printed_page": "58",
+   "revised": null
+  },
+  {
+   "page": 60,
+   "start": 58650,
+   "end": 60312,
+   "printed_page": "59",
+   "revised": null
+  },
+  {
+   "page": 61,
+   "start": 60312,
+   "end": 61585,
+   "printed_page": "60",
+   "revised": null
+  },
+  {
+   "page": 62,
+   "start": 61585,
+   "end": 62508,
+   "printed_page": "61",
+   "revised": null
+  },
+  {
+   "page": 63,
+   "start": 62508,
+   "end": 63391,
+   "printed_page": "62",
+   "revised": null
+  },
+  {
+   "page": 64,
+   "start": 63391,
+   "end": 64522,
+   "printed_page": "63",
+   "revised": null
+  },
+  {
+   "page": 65,
+   "start": 64522,
+   "end": 65033,
+   "printed_page": "64",
+   "revised": null
+  },
+  {
+   "page": 66,
+   "start": 65033,
+   "end": 66166,
+   "printed_page": "65",
+   "revised": null
+  },
+  {
+   "page": 67,
+   "start": 66166,
+   "end": 67103,
+   "printed_page": "66",
+   "revised": null
+  },
+  {
+   "page": 68,
+   "start": 67103,
+   "end": 68211,
+   "printed_page": "67",
+   "revised": null
+  },
+  {
+   "page": 69,
+   "start": 68211,
+   "end": 68797,
+   "printed_page": "68",
+   "revised": null
+  },
+  {
+   "page": 70,
+   "start": 68797,
+   "end": 69581,
+   "printed_page": "69",
+   "revised": null
+  },
+  {
+   "page": 71,
+   "start": 69581,
+   "end": 70411,
+   "printed_page": "70",
+   "revised": null
+  },
+  {
+   "page": 72,
+   "start": 70411,
+   "end": 70636,
+   "printed_page": "71",
+   "revised": null
+  },
+  {
+   "page": 73,
+   "start": 70636,
+   "end": 71655,
+   "printed_page": "72",
+   "revised": null
+  },
+  {
+   "page": 74,
+   "start": 71655,
+   "end": 72628,
+   "printed_page": "73",
+   "revised": null
+  },
+  {
+   "page": 75,
+   "start": 72628,
+   "end": 73608,
+   "printed_page": "74",
+   "revised": null
+  },
+  {
+   "page": 76,
+   "start": 73608,
+   "end": 74624,
+   "printed_page": "75",
+   "revised": null
+  },
+  {
+   "page": 77,
+   "start": 74624,
+   "end": 76015,
+   "printed_page": "76",
+   "revised": null
+  },
+  {
+   "page": 78,
+   "start": 76015,
+   "end": 77372,
+   "printed_page": "77",
+   "revised": null
+  },
+  {
+   "page": 79,
+   "start": 77372,
+   "end": 78200,
+   "printed_page": "78",
+   "revised": null
+  },
+  {
+   "page": 80,
+   "start": 78200,
+   "end": 79008,
+   "printed_page": "79",
+   "revised": null
+  },
+  {
+   "page": 81,
+   "start": 79008,
+   "end": 79789,
+   "printed_page": "80",
+   "revised": null
+  },
+  {
+   "page": 82,
+   "start": 79789,
+   "end": 80551,
+   "printed_page": "81",
+   "revised": null
+  },
+  {
+   "page": 83,
+   "start": 80551,
+   "end": 81107,
+   "printed_page": "82",
+   "revised": null
+  },
+  {
+   "page": 84,
+   "start": 81107,
+   "end": 81741,
+   "printed_page": "83",
+   "revised": null
+  },
+  {
+   "page": 85,
+   "start": 81741,
+   "end": 82663,
+   "printed_page": "84",
+   "revised": null
+  },
+  {
+   "page": 86,
+   "start": 82663,
+   "end": 83438,
+   "printed_page": "85",
+   "revised": null
+  },
+  {
+   "page": 87,
+   "start": 83438,
+   "end": 84142,
+   "printed_page": "86",
+   "revised": null
+  },
+  {
+   "page": 88,
+   "start": 84142,
+   "end": 84911,
+   "printed_page": "87",
+   "revised": null
+  },
+  {
+   "page": 89,
+   "start": 84911,
+   "end": 85709,
+   "printed_page": "88",
+   "revised": null
+  },
+  {
+   "page": 90,
+   "start": 85709,
+   "end": 86434,
+   "printed_page": "89",
+   "revised": null
+  },
+  {
+   "page": 91,
+   "start": 86434,
+   "end": 87287,
+   "printed_page": "90",
+   "revised": null
+  },
+  {
+   "page": 92,
+   "start": 87287,
+   "end": 87309,
+   "printed_page": "91",
+   "revised": null
+  },
+  {
+   "page": 93,
+   "start": 87309,
+   "end": 89450,
+   "printed_page": "92",
+   "revised": null
+  },
+  {
+   "page": 94,
+   "start": 89450,
+   "end": 91586,
+   "printed_page": "93",
+   "revised": null
+  },
+  {
+   "page": 95,
+   "start": 91586,
+   "end": 92553,
+   "printed_page": "94",
+   "revised": null
+  },
+  {
+   "page": 96,
+   "start": 92553,
+   "end": 93385,
+   "printed_page": "95",
+   "revised": null
+  },
+  {
+   "page": 97,
+   "start": 93385,
+   "end": 94358,
+   "printed_page": "96",
+   "revised": null
+  },
+  {
+   "page": 98,
+   "start": 94358,
+   "end": 96182,
+   "printed_page": "97",
+   "revised": null
+  },
+  {
+   "page": 99,
+   "start": 96182,
+   "end": 96573,
+   "printed_page": "98",
+   "revised": null
+  },
+  {
+   "page": 100,
+   "start": 96573,
+   "end": 97847,
+   "printed_page": "99",
+   "revised": null
+  },
+  {
+   "page": 101,
+   "start": 97847,
+   "end": 98753,
+   "printed_page": "100",
+   "revised": null
+  },
+  {
+   "page": 102,
+   "start": 98753,
+   "end": 99661,
+   "printed_page": "101",
+   "revised": null
+  },
+  {
+   "page": 103,
+   "start": 99661,
+   "end": 100501,
+   "printed_page": "102",
+   "revised": null
+  },
+  {
+   "page": 104,
+   "start": 100501,
+   "end": 101471,
+   "printed_page": "103",
+   "revised": null
+  },
+  {
+   "page": 105,
+   "start": 101471,
+   "end": 102532,
+   "printed_page": "104",
+   "revised": null
+  },
+  {
+   "page": 106,
+   "start": 102532,
+   "end": 103344,
+   "printed_page": "105",
+   "revised": null
+  },
+  {
+   "page": 107,
+   "start": 103344,
+   "end": 104187,
+   "printed_page": "106",
+   "revised": null
+  },
+  {
+   "page": 108,
+   "start": 104187,
+   "end": 104734,
+   "printed_page": "107",
+   "revised": null
+  },
+  {
+   "page": 109,
+   "start": 104734,
+   "end": 105585,
+   "printed_page": "108",
+   "revised": null
+  },
+  {
+   "page": 110,
+   "start": 105585,
+   "end": 106314,
+   "printed_page": "109",
+   "revised": null
+  },
+  {
+   "page": 111,
+   "start": 106314,
+   "end": 107096,
+   "printed_page": "110",
+   "revised": null
+  },
+  {
+   "page": 112,
+   "start": 107096,
+   "end": 107369,
+   "printed_page": "111",
+   "revised": null
+  },
+  {
+   "page": 113,
+   "start": 107369,
+   "end": 108446,
+   "printed_page": "112",
+   "revised": null
+  },
+  {
+   "page": 114,
+   "start": 108446,
+   "end": 109436,
+   "printed_page": "113",
+   "revised": null
+  },
+  {
+   "page": 115,
+   "start": 109436,
+   "end": 110279,
+   "printed_page": "114",
+   "revised": null
+  },
+  {
+   "page": 116,
+   "start": 110279,
+   "end": 111167,
+   "printed_page": "115",
+   "revised": null
+  },
+  {
+   "page": 117,
+   "start": 111167,
+   "end": 111439,
+   "printed_page": "116",
+   "revised": null
+  },
+  {
+   "page": 118,
+   "start": 111439,
+   "end": 112396,
+   "printed_page": "117",
+   "revised": null
+  },
+  {
+   "page": 119,
+   "start": 112396,
+   "end": 113559,
+   "printed_page": "118",
+   "revised": null
+  },
+  {
+   "page": 120,
+   "start": 113559,
+   "end": 114583,
+   "printed_page": "119",
+   "revised": null
+  },
+  {
+   "page": 121,
+   "start": 114583,
+   "end": 115202,
+   "printed_page": "120",
+   "revised": null
+  },
+  {
+   "page": 122,
+   "start": 115202,
+   "end": 115450,
+   "printed_page": "121",
+   "revised": null
+  },
+  {
+   "page": 123,
+   "start": 115450,
+   "end": 116369,
+   "printed_page": "122",
+   "revised": null
+  },
+  {
+   "page": 124,
+   "start": 116369,
+   "end": 116505,
+   "printed_page": "123",
+   "revised": null
+  },
+  {
+   "page": 125,
+   "start": 116505,
+   "end": 117259,
+   "printed_page": "124",
+   "revised": null
+  },
+  {
+   "page": 126,
+   "start": 117259,
+   "end": 118303,
+   "printed_page": "125",
+   "revised": null
+  },
+  {
+   "page": 127,
+   "start": 118303,
+   "end": 119256,
+   "printed_page": "126",
+   "revised": null
+  },
+  {
+   "page": 128,
+   "start": 119256,
+   "end": 120042,
+   "printed_page": "127",
+   "revised": null
+  },
+  {
+   "page": 129,
+   "start": 120042,
+   "end": 121270,
+   "printed_page": "128",
+   "revised": null
+  },
+  {
+   "page": 130,
+   "start": 121270,
+   "end": 121406,
+   "printed_page": "129",
+   "revised": null
+  },
+  {
+   "page": 131,
+   "start": 121406,
+   "end": 122177,
+   "printed_page": "130",
+   "revised": null
+  },
+  {
+   "page": 132,
+   "start": 122177,
+   "end": 123214,
+   "printed_page": "131",
+   "revised": null
+  },
+  {
+   "page": 133,
+   "start": 123214,
+   "end": 123561,
+   "printed_page": "132",
+   "revised": null
+  },
+  {
+   "page": 134,
+   "start": 123561,
+   "end": 124304,
+   "printed_page": "133",
+   "revised": null
+  },
+  {
+   "page": 135,
+   "start": 124304,
+   "end": 125294,
+   "printed_page": "134",
+   "revised": null
+  },
+  {
+   "page": 136,
+   "start": 125294,
+   "end": 126136,
+   "printed_page": "135",
+   "revised": null
+  },
+  {
+   "page": 137,
+   "start": 126136,
+   "end": 128707,
+   "printed_page": "136",
+   "revised": null
+  },
+  {
+   "page": 138,
+   "start": 128707,
+   "end": 129231,
+   "printed_page": "137",
+   "revised": null
+  }
+ ],
+ "headings": [
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF ADMINISTRATION",
+   "offset": 1111,
+   "page": 2
+  },
+  {
+   "level": 2,
+   "text": "OFFICE OF THE DIRECTOR",
+   "offset": 1158,
+   "page": 2
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF ADMINISTRATION",
+   "offset": 3120,
+   "page": 4
+  },
+  {
+   "level": 2,
+   "text": "BUDGET AND MANAGEMENT DIVISION",
+   "offset": 3167,
+   "page": 4
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF ADMINISTRATION",
+   "offset": 4460,
+   "page": 5
+  },
+  {
+   "level": 2,
+   "text": "ENVIRONMENTAL COLLABORATION OFFICE",
+   "offset": 4507,
+   "page": 5
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF ADMINISTRATION",
+   "offset": 6194,
+   "page": 6
+  },
+  {
+   "level": 2,
+   "text": "COMMUNITY DEVELOPMENT GRANTS ADMINISTRATION DIVISION",
+   "offset": 6241,
+   "page": 6
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF ADMINISTRATION",
+   "offset": 8384,
+   "page": 8
+  },
+  {
+   "level": 2,
+   "text": "PURCHASING DIVISION",
+   "offset": 8431,
+   "page": 8
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF ADMINISTRATION",
+   "offset": 9374,
+   "page": 9
+  },
+  {
+   "level": 2,
+   "text": "INTERGOVERNMENTAL RELATIONS DIVISION",
+   "offset": 9421,
+   "page": 9
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF ADMINISTRATION",
+   "offset": 10294,
+   "page": 10
+  },
+  {
+   "level": 2,
+   "text": "INFORMATION AND TECHNOLOGY MANAGEMENT DIVISION",
+   "offset": 10341,
+   "page": 10
+  },
+  {
+   "level": 2,
+   "text": "ASSESSOR'S OFFICE",
+   "offset": 12818,
+   "page": 12
+  },
+  {
+   "level": 2,
+   "text": "CITY ATTORNEY",
+   "offset": 14342,
+   "page": 14
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF CITY DEVELOPMENT",
+   "offset": 16140,
+   "page": 16
+  },
+  {
+   "level": 2,
+   "text": "GENERAL MANAGEMENT AND POLICY DEVELOPMENT DECISION UNIT",
+   "offset": 16190,
+   "page": 16
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF CITY DEVELOPMENT",
+   "offset": 20394,
+   "page": 20
+  },
+  {
+   "level": 2,
+   "text": "PUBLIC HOUSING PROGRAMS DECISION UNIT",
+   "offset": 20444,
+   "page": 20
+  },
+  {
+   "level": 2,
+   "text": "CITY TREASURER",
+   "offset": 20728,
+   "page": 21
+  },
+  {
+   "level": 2,
+   "text": "COMMON COUNCIL-CITY CLERK",
+   "offset": 22139,
+   "page": 23
+  },
+  {
+   "level": 3,
+   "text": "CENTRAL ADMINISTRATION DIVISION",
+   "offset": 22271,
+   "page": 23
+  },
+  {
+   "level": 3,
+   "text": "MUNICIPAL RESEARCH CENTER",
+   "offset": 23342,
+   "page": 24
+  },
+  {
+   "level": 3,
+   "text": "PUBLIC INFORMATION DIVISION",
+   "offset": 23713,
+   "page": 24
+  },
+  {
+   "level": 3,
+   "text": "LICENSE DIVISION",
+   "offset": 24011,
+   "page": 24
+  },
+  {
+   "level": 3,
+   "text": "LEGISLATIVE REFERENCE BUREAU DIVISION",
+   "offset": 24405,
+   "page": 25
+  },
+  {
+   "level": 3,
+   "text": "AUXILIARY POSITIONS",
+   "offset": 24773,
+   "page": 25
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF COMMUNITY WELLNESS AND SAFETY",
+   "offset": 25791,
+   "page": 27
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF COMPLIANCE AND ENGAGEMENT",
+   "offset": 26893,
+   "page": 28
+  },
+  {
+   "level": 2,
+   "text": "COMPTROLLER",
+   "offset": 28116,
+   "page": 29
+  },
+  {
+   "level": 2,
+   "text": "DEFERRED COMPENSATION PLAN",
+   "offset": 30589,
+   "page": 32
+  },
+  {
+   "level": 2,
+   "text": "ELECTION COMMISSION",
+   "offset": 30899,
+   "page": 33
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF EMERGENCY COMMUNICATIONS",
+   "offset": 32398,
+   "page": 35
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF EMPLOYEE RELATIONS",
+   "offset": 33613,
+   "page": 36
+  },
+  {
+   "level": 2,
+   "text": "ADMINISTRATION DIVISION",
+   "offset": 33665,
+   "page": 36
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF EMPLOYEE RELATIONS",
+   "offset": 34693,
+   "page": 37
+  },
+  {
+   "level": 2,
+   "text": "EMPLOYEE BENEFITS DIVISION",
+   "offset": 34745,
+   "page": 37
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF EMPLOYEE RELATIONS",
+   "offset": 36016,
+   "page": 38
+  },
+  {
+   "level": 2,
+   "text": "OPERATIONS DIVISION",
+   "offset": 36068,
+   "page": 38
+  },
+  {
+   "level": 2,
+   "text": "EMPLOYES' RETIREMENT SYSTEM",
+   "offset": 37799,
+   "page": 40
+  },
+  {
+   "level": 2,
+   "text": "FIRE AND POLICE COMMISSION",
+   "offset": 39506,
+   "page": 42
+  },
+  {
+   "level": 2,
+   "text": "FIRE DEPARTMENT",
+   "offset": 41333,
+   "page": 44
+  },
+  {
+   "level": 2,
+   "text": "OPERATIONS BUREAU DECISION UNIT",
+   "offset": 41368,
+   "page": 44
+  },
+  {
+   "level": 2,
+   "text": "FIRE DEPARTMENT",
+   "offset": 42262,
+   "page": 45
+  },
+  {
+   "level": 2,
+   "text": "SUPPORT SERVICES BUREAU DECISION UNIT",
+   "offset": 42297,
+   "page": 45
+  },
+  {
+   "level": 2,
+   "text": "FIRE DEPARTMENT",
+   "offset": 43893,
+   "page": 47
+  },
+  {
+   "level": 2,
+   "text": "EMS/TRAINING/EDUCATION BUREAU DECISION UNIT",
+   "offset": 43928,
+   "page": 47
+  },
+  {
+   "level": 2,
+   "text": "HEALTH DEPARTMENT",
+   "offset": 45458,
+   "page": 49
+  },
+  {
+   "level": 2,
+   "text": "OFFICE OF THE COMMISSIONER AND HEALTH ADMINISTRATION",
+   "offset": 45495,
+   "page": 49
+  },
+  {
+   "level": 2,
+   "text": "HEALTH DEPARTMENT",
+   "offset": 47995,
+   "page": 51
+  },
+  {
+   "level": 2,
+   "text": "POLICY, INNOVATION & ENGAGEMENT DIVISION",
+   "offset": 48032,
+   "page": 51
+  },
+  {
+   "level": 2,
+   "text": "HEALTH DEPARTMENT",
+   "offset": 50148,
+   "page": 53
+  },
+  {
+   "level": 2,
+   "text": "FAMILY & COMMUNITY HEALTH DIVISION",
+   "offset": 50185,
+   "page": 53
+  },
+  {
+   "level": 2,
+   "text": "HEALTH DEPARTMENT",
+   "offset": 52767,
+   "page": 55
+  },
+  {
+   "level": 2,
+   "text": "CLINICAL SERVICES DIVISION",
+   "offset": 52804,
+   "page": 55
+  },
+  {
+   "level": 2,
+   "text": "HEALTH DEPARTMENT",
+   "offset": 57219,
+   "page": 59
+  },
+  {
+   "level": 2,
+   "text": "ENVIRONMENTAL HEALTH DIVISION",
+   "offset": 57256,
+   "page": 59
+  },
+  {
+   "level": 2,
+   "text": "LIBRARY",
+   "offset": 60312,
+   "page": 61
+  },
+  {
+   "level": 2,
+   "text": "ADMINISTRATIVE SERVICES DECISION UNIT",
+   "offset": 60339,
+   "page": 61
+  },
+  {
+   "level": 2,
+   "text": "LIBRARY",
+   "offset": 61585,
+   "page": 62
+  },
+  {
+   "level": 2,
+   "text": "OPERATIONS DECISION UNIT",
+   "offset": 61612,
+   "page": 62
+  },
+  {
+   "level": 2,
+   "text": "LIBRARY",
+   "offset": 63391,
+   "page": 64
+  },
+  {
+   "level": 2,
+   "text": "IT, TECHNICAL SERVICES, & COLLECTIONS DECISION UNIT",
+   "offset": 63418,
+   "page": 64
+  },
+  {
+   "level": 2,
+   "text": "LIBRARY",
+   "offset": 65033,
+   "page": 66
+  },
+  {
+   "level": 2,
+   "text": "PATRON EXPERIENCE & STRATEGY DECISION UNIT",
+   "offset": 65060,
+   "page": 66
+  },
+  {
+   "level": 2,
+   "text": "MAYOR",
+   "offset": 68797,
+   "page": 70
+  },
+  {
+   "level": 2,
+   "text": "MUNICIPAL COURT",
+   "offset": 69581,
+   "page": 71
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF NEIGHBORHOOD SERVICES",
+   "offset": 70636,
+   "page": 73
+  },
+  {
+   "level": 2,
+   "text": "POLICE DEPARTMENT",
+   "offset": 77372,
+   "page": 79
+  },
+  {
+   "level": 2,
+   "text": "PORT MILWAUKEE",
+   "offset": 91586,
+   "page": 95
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - ADMINISTRATIVE SERVICES DIVISION",
+   "offset": 93385,
+   "page": 97
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION",
+   "offset": 96573,
+   "page": 100
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION",
+   "offset": 97847,
+   "page": 101
+  },
+  {
+   "level": 2,
+   "text": "TRANSPORTATION INFRASTRUCTURE DECISION UNIT",
+   "offset": 97929,
+   "page": 101
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION",
+   "offset": 101471,
+   "page": 105
+  },
+  {
+   "level": 2,
+   "text": "TRANSPORTATION OPERATIONS DECISION UNIT",
+   "offset": 101553,
+   "page": 105
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION",
+   "offset": 104734,
+   "page": 109
+  },
+  {
+   "level": 2,
+   "text": "BRIDGES & BUILDINGS DECISION UNIT",
+   "offset": 104816,
+   "page": 109
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION",
+   "offset": 107369,
+   "page": 113
+  },
+  {
+   "level": 2,
+   "text": "ADMINISTRATION SECTION",
+   "offset": 107438,
+   "page": 113
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION",
+   "offset": 108446,
+   "page": 114
+  },
+  {
+   "level": 2,
+   "text": "FLEET SERVICES SECTION",
+   "offset": 108515,
+   "page": 114
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION",
+   "offset": 110279,
+   "page": 116
+  },
+  {
+   "level": 2,
+   "text": "SANITATION SECTION",
+   "offset": 110348,
+   "page": 116
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION",
+   "offset": 111439,
+   "page": 118
+  },
+  {
+   "level": 2,
+   "text": "FORESTRY SECTION",
+   "offset": 111508,
+   "page": 118
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - TRANSPORTATION FUND",
+   "offset": 113559,
+   "page": 120
+  },
+  {
+   "level": 2,
+   "text": "PARKING OPERATIONS AND MAINTENANCE DECISION UNIT",
+   "offset": 113628,
+   "page": 120
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - TRANSPORTATION FUND",
+   "offset": 115202,
+   "page": 122
+  },
+  {
+   "level": 2,
+   "text": "STREETCAR OPERATIONS DECISION UNIT",
+   "offset": 115271,
+   "page": 122
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - SEWER MAINTENANCE FUND",
+   "offset": 115450,
+   "page": 123
+  },
+  {
+   "level": 2,
+   "text": "ENVIRONMENTAL DECISION UNIT",
+   "offset": 115522,
+   "page": 123
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - SEWER MAINTENANCE FUND",
+   "offset": 116505,
+   "page": 125
+  },
+  {
+   "level": 2,
+   "text": "UNDERGROUND DECISION UNIT",
+   "offset": 116577,
+   "page": 125
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "offset": 117259,
+   "page": 126
+  },
+  {
+   "level": 2,
+   "text": "BUSINESS ORGANIZATION",
+   "offset": 117320,
+   "page": 126
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "offset": 120042,
+   "page": 129
+  },
+  {
+   "level": 2,
+   "text": "PLANTS - NORTH ORGANIZATION",
+   "offset": 120103,
+   "page": 129
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "offset": 121406,
+   "page": 131
+  },
+  {
+   "level": 2,
+   "text": "ENGINEERING ORGANIZATION",
+   "offset": 121467,
+   "page": 131
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "offset": 122177,
+   "page": 132
+  },
+  {
+   "level": 2,
+   "text": "DISTRIBUTION ORGANIZATION",
+   "offset": 122238,
+   "page": 132
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "offset": 123561,
+   "page": 134
+  },
+  {
+   "level": 2,
+   "text": "WATER QUALITY ORGANIZATION",
+   "offset": 123622,
+   "page": 134
+  },
+  {
+   "level": 2,
+   "text": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "offset": 124304,
+   "page": 135
+  },
+  {
+   "level": 2,
+   "text": "PLANTS - SOUTH ORGANIZATION",
+   "offset": 124365,
+   "page": 135
+  },
+  {
+   "level": 2,
+   "text": "SPECIAL PURPOSE ACCOUNT - BOARD OF ZONING APPEALS",
+   "offset": 125294,
+   "page": 136
+  }
+ ],
+ "sections": [
+  {
+   "id": "DEPARTMENT OF ADMINISTRATION",
+   "heading": "DEPARTMENT OF ADMINISTRATION",
+   "level": 2,
+   "offset": 1111,
+   "page": 2,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    2
+   ],
+   "printed_pages": [
+    "1"
+   ],
+   "revised": []
+  },
+  {
+   "id": "OFFICE OF THE DIRECTOR",
+   "heading": "OFFICE OF THE DIRECTOR",
+   "level": 2,
+   "offset": 1158,
+   "page": 2,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    2,
+    3
+   ],
+   "printed_pages": [
+    "1",
+    "2"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF ADMINISTRATION",
+   "heading": "DEPARTMENT OF ADMINISTRATION",
+   "level": 2,
+   "offset": 3120,
+   "page": 4,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    4
+   ],
+   "printed_pages": [
+    "3"
+   ],
+   "revised": []
+  },
+  {
+   "id": "BUDGET AND MANAGEMENT DIVISION",
+   "heading": "BUDGET AND MANAGEMENT DIVISION",
+   "level": 2,
+   "offset": 3167,
+   "page": 4,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    4
+   ],
+   "printed_pages": [
+    "3"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF ADMINISTRATION",
+   "heading": "DEPARTMENT OF ADMINISTRATION",
+   "level": 2,
+   "offset": 4460,
+   "page": 5,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    5
+   ],
+   "printed_pages": [
+    "4"
+   ],
+   "revised": []
+  },
+  {
+   "id": "ENVIRONMENTAL COLLABORATION OFFICE",
+   "heading": "ENVIRONMENTAL COLLABORATION OFFICE",
+   "level": 2,
+   "offset": 4507,
+   "page": 5,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    5
+   ],
+   "printed_pages": [
+    "4"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF ADMINISTRATION",
+   "heading": "DEPARTMENT OF ADMINISTRATION",
+   "level": 2,
+   "offset": 6194,
+   "page": 6,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    6
+   ],
+   "printed_pages": [
+    "5"
+   ],
+   "revised": []
+  },
+  {
+   "id": "COMMUNITY DEVELOPMENT GRANTS ADMINISTRATION DIVISION",
+   "heading": "COMMUNITY DEVELOPMENT GRANTS ADMINISTRATION DIVISION",
+   "level": 2,
+   "offset": 6241,
+   "page": 6,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    6,
+    7
+   ],
+   "printed_pages": [
+    "5",
+    "6"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF ADMINISTRATION",
+   "heading": "DEPARTMENT OF ADMINISTRATION",
+   "level": 2,
+   "offset": 8384,
+   "page": 8,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    8
+   ],
+   "printed_pages": [
+    "7"
+   ],
+   "revised": []
+  },
+  {
+   "id": "PURCHASING DIVISION",
+   "heading": "PURCHASING DIVISION",
+   "level": 2,
+   "offset": 8431,
+   "page": 8,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    8
+   ],
+   "printed_pages": [
+    "7"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF ADMINISTRATION",
+   "heading": "DEPARTMENT OF ADMINISTRATION",
+   "level": 2,
+   "offset": 9374,
+   "page": 9,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    9
+   ],
+   "printed_pages": [
+    "8"
+   ],
+   "revised": []
+  },
+  {
+   "id": "INTERGOVERNMENTAL RELATIONS DIVISION",
+   "heading": "INTERGOVERNMENTAL RELATIONS DIVISION",
+   "level": 2,
+   "offset": 9421,
+   "page": 9,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    9
+   ],
+   "printed_pages": [
+    "8"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF ADMINISTRATION",
+   "heading": "DEPARTMENT OF ADMINISTRATION",
+   "level": 2,
+   "offset": 10294,
+   "page": 10,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    10
+   ],
+   "printed_pages": [
+    "9"
+   ],
+   "revised": []
+  },
+  {
+   "id": "INFORMATION AND TECHNOLOGY MANAGEMENT DIVISION",
+   "heading": "INFORMATION AND TECHNOLOGY MANAGEMENT DIVISION",
+   "level": 2,
+   "offset": 10341,
+   "page": 10,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    10,
+    11,
+    12
+   ],
+   "printed_pages": [
+    "9",
+    "10",
+    "11"
+   ],
+   "revised": []
+  },
+  {
+   "id": "ASSESSOR'S OFFICE",
+   "heading": "ASSESSOR'S OFFICE",
+   "level": 2,
+   "offset": 12818,
+   "page": 12,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    12,
+    13
+   ],
+   "printed_pages": [
+    "11",
+    "12"
+   ],
+   "revised": []
+  },
+  {
+   "id": "CITY ATTORNEY",
+   "heading": "CITY ATTORNEY",
+   "level": 2,
+   "offset": 14342,
+   "page": 14,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    14,
+    15
+   ],
+   "printed_pages": [
+    "13",
+    "14"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF CITY DEVELOPMENT",
+   "heading": "DEPARTMENT OF CITY DEVELOPMENT",
+   "level": 2,
+   "offset": 16140,
+   "page": 16,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    16
+   ],
+   "printed_pages": [
+    "15"
+   ],
+   "revised": []
+  },
+  {
+   "id": "GENERAL MANAGEMENT AND POLICY DEVELOPMENT DECISION UNIT",
+   "heading": "GENERAL MANAGEMENT AND POLICY DEVELOPMENT DECISION UNIT",
+   "level": 2,
+   "offset": 16190,
+   "page": 16,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "printed_pages": [
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF CITY DEVELOPMENT",
+   "heading": "DEPARTMENT OF CITY DEVELOPMENT",
+   "level": 2,
+   "offset": 20394,
+   "page": 20,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    20
+   ],
+   "printed_pages": [
+    "19"
+   ],
+   "revised": []
+  },
+  {
+   "id": "PUBLIC HOUSING PROGRAMS DECISION UNIT",
+   "heading": "PUBLIC HOUSING PROGRAMS DECISION UNIT",
+   "level": 2,
+   "offset": 20444,
+   "page": 20,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    20
+   ],
+   "printed_pages": [
+    "19"
+   ],
+   "revised": []
+  },
+  {
+   "id": "CITY TREASURER",
+   "heading": "CITY TREASURER",
+   "level": 2,
+   "offset": 20728,
+   "page": 21,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    21,
+    22
+   ],
+   "printed_pages": [
+    "20",
+    "21"
+   ],
+   "revised": []
+  },
+  {
+   "id": "COMMON COUNCIL-CITY CLERK",
+   "heading": "COMMON COUNCIL-CITY CLERK",
+   "level": 2,
+   "offset": 22139,
+   "page": 23,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    23
+   ],
+   "printed_pages": [
+    "22"
+   ],
+   "revised": []
+  },
+  {
+   "id": "CENTRAL ADMINISTRATION DIVISION",
+   "heading": "CENTRAL ADMINISTRATION DIVISION",
+   "level": 3,
+   "offset": 22271,
+   "page": 23,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    23,
+    24
+   ],
+   "printed_pages": [
+    "22",
+    "23"
+   ],
+   "revised": []
+  },
+  {
+   "id": "MUNICIPAL RESEARCH CENTER",
+   "heading": "MUNICIPAL RESEARCH CENTER",
+   "level": 3,
+   "offset": 23342,
+   "page": 24,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    24
+   ],
+   "printed_pages": [
+    "23"
+   ],
+   "revised": []
+  },
+  {
+   "id": "PUBLIC INFORMATION DIVISION",
+   "heading": "PUBLIC INFORMATION DIVISION",
+   "level": 3,
+   "offset": 23713,
+   "page": 24,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    24
+   ],
+   "printed_pages": [
+    "23"
+   ],
+   "revised": []
+  },
+  {
+   "id": "LICENSE DIVISION",
+   "heading": "LICENSE DIVISION",
+   "level": 3,
+   "offset": 24011,
+   "page": 24,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    24,
+    25
+   ],
+   "printed_pages": [
+    "23",
+    "24"
+   ],
+   "revised": []
+  },
+  {
+   "id": "LEGISLATIVE REFERENCE BUREAU DIVISION",
+   "heading": "LEGISLATIVE REFERENCE BUREAU DIVISION",
+   "level": 3,
+   "offset": 24405,
+   "page": 25,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    25
+   ],
+   "printed_pages": [
+    "24"
+   ],
+   "revised": []
+  },
+  {
+   "id": "AUXILIARY POSITIONS",
+   "heading": "AUXILIARY POSITIONS",
+   "level": 3,
+   "offset": 24773,
+   "page": 25,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    25,
+    26
+   ],
+   "printed_pages": [
+    "24",
+    "25"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF COMMUNITY WELLNESS AND SAFETY",
+   "heading": "DEPARTMENT OF COMMUNITY WELLNESS AND SAFETY",
+   "level": 2,
+   "offset": 25791,
+   "page": 27,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    27
+   ],
+   "printed_pages": [
+    "26"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF COMPLIANCE AND ENGAGEMENT",
+   "heading": "DEPARTMENT OF COMPLIANCE AND ENGAGEMENT",
+   "level": 2,
+   "offset": 26893,
+   "page": 28,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    28
+   ],
+   "printed_pages": [
+    "27"
+   ],
+   "revised": []
+  },
+  {
+   "id": "COMPTROLLER",
+   "heading": "COMPTROLLER",
+   "level": 2,
+   "offset": 28116,
+   "page": 29,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    29,
+    30,
+    31
+   ],
+   "printed_pages": [
+    "28",
+    "29",
+    "30"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEFERRED COMPENSATION PLAN",
+   "heading": "DEFERRED COMPENSATION PLAN",
+   "level": 2,
+   "offset": 30589,
+   "page": 32,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    32
+   ],
+   "printed_pages": [
+    "31"
+   ],
+   "revised": []
+  },
+  {
+   "id": "ELECTION COMMISSION",
+   "heading": "ELECTION COMMISSION",
+   "level": 2,
+   "offset": 30899,
+   "page": 33,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    33
+   ],
+   "printed_pages": [
+    "32"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF EMERGENCY COMMUNICATIONS",
+   "heading": "DEPARTMENT OF EMERGENCY COMMUNICATIONS",
+   "level": 2,
+   "offset": 32398,
+   "page": 35,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    35
+   ],
+   "printed_pages": [
+    "34"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF EMPLOYEE RELATIONS",
+   "heading": "DEPARTMENT OF EMPLOYEE RELATIONS",
+   "level": 2,
+   "offset": 33613,
+   "page": 36,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    36
+   ],
+   "printed_pages": [
+    "35"
+   ],
+   "revised": []
+  },
+  {
+   "id": "ADMINISTRATION DIVISION",
+   "heading": "ADMINISTRATION DIVISION",
+   "level": 2,
+   "offset": 33665,
+   "page": 36,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    36
+   ],
+   "printed_pages": [
+    "35"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF EMPLOYEE RELATIONS",
+   "heading": "DEPARTMENT OF EMPLOYEE RELATIONS",
+   "level": 2,
+   "offset": 34693,
+   "page": 37,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    37
+   ],
+   "printed_pages": [
+    "36"
+   ],
+   "revised": []
+  },
+  {
+   "id": "EMPLOYEE BENEFITS DIVISION",
+   "heading": "EMPLOYEE BENEFITS DIVISION",
+   "level": 2,
+   "offset": 34745,
+   "page": 37,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    37
+   ],
+   "printed_pages": [
+    "36"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF EMPLOYEE RELATIONS",
+   "heading": "DEPARTMENT OF EMPLOYEE RELATIONS",
+   "level": 2,
+   "offset": 36016,
+   "page": 38,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    38
+   ],
+   "printed_pages": [
+    "37"
+   ],
+   "revised": []
+  },
+  {
+   "id": "OPERATIONS DIVISION",
+   "heading": "OPERATIONS DIVISION",
+   "level": 2,
+   "offset": 36068,
+   "page": 38,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    38,
+    39
+   ],
+   "printed_pages": [
+    "37",
+    "38"
+   ],
+   "revised": []
+  },
+  {
+   "id": "EMPLOYES' RETIREMENT SYSTEM",
+   "heading": "EMPLOYES' RETIREMENT SYSTEM",
+   "level": 2,
+   "offset": 37799,
+   "page": 40,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    40,
+    41
+   ],
+   "printed_pages": [
+    "39",
+    "40"
+   ],
+   "revised": []
+  },
+  {
+   "id": "FIRE AND POLICE COMMISSION",
+   "heading": "FIRE AND POLICE COMMISSION",
+   "level": 2,
+   "offset": 39506,
+   "page": 42,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    42,
+    43
+   ],
+   "printed_pages": [
+    "41",
+    "42"
+   ],
+   "revised": []
+  },
+  {
+   "id": "FIRE DEPARTMENT",
+   "heading": "FIRE DEPARTMENT",
+   "level": 2,
+   "offset": 41333,
+   "page": 44,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    44
+   ],
+   "printed_pages": [
+    "43"
+   ],
+   "revised": []
+  },
+  {
+   "id": "OPERATIONS BUREAU DECISION UNIT",
+   "heading": "OPERATIONS BUREAU DECISION UNIT",
+   "level": 2,
+   "offset": 41368,
+   "page": 44,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    44
+   ],
+   "printed_pages": [
+    "43"
+   ],
+   "revised": []
+  },
+  {
+   "id": "FIRE DEPARTMENT",
+   "heading": "FIRE DEPARTMENT",
+   "level": 2,
+   "offset": 42262,
+   "page": 45,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    45
+   ],
+   "printed_pages": [
+    "44"
+   ],
+   "revised": []
+  },
+  {
+   "id": "SUPPORT SERVICES BUREAU DECISION UNIT",
+   "heading": "SUPPORT SERVICES BUREAU DECISION UNIT",
+   "level": 2,
+   "offset": 42297,
+   "page": 45,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    45,
+    46
+   ],
+   "printed_pages": [
+    "44",
+    "45"
+   ],
+   "revised": []
+  },
+  {
+   "id": "FIRE DEPARTMENT",
+   "heading": "FIRE DEPARTMENT",
+   "level": 2,
+   "offset": 43893,
+   "page": 47,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    47
+   ],
+   "printed_pages": [
+    "46"
+   ],
+   "revised": []
+  },
+  {
+   "id": "EMS/TRAINING/EDUCATION BUREAU DECISION UNIT",
+   "heading": "EMS/TRAINING/EDUCATION BUREAU DECISION UNIT",
+   "level": 2,
+   "offset": 43928,
+   "page": 47,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    47,
+    48
+   ],
+   "printed_pages": [
+    "46",
+    "47"
+   ],
+   "revised": []
+  },
+  {
+   "id": "HEALTH DEPARTMENT",
+   "heading": "HEALTH DEPARTMENT",
+   "level": 2,
+   "offset": 45458,
+   "page": 49,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    49
+   ],
+   "printed_pages": [
+    "48"
+   ],
+   "revised": []
+  },
+  {
+   "id": "OFFICE OF THE COMMISSIONER AND HEALTH ADMINISTRATION",
+   "heading": "OFFICE OF THE COMMISSIONER AND HEALTH ADMINISTRATION",
+   "level": 2,
+   "offset": 45495,
+   "page": 49,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    49,
+    50
+   ],
+   "printed_pages": [
+    "48",
+    "49"
+   ],
+   "revised": []
+  },
+  {
+   "id": "HEALTH DEPARTMENT",
+   "heading": "HEALTH DEPARTMENT",
+   "level": 2,
+   "offset": 47995,
+   "page": 51,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    51
+   ],
+   "printed_pages": [
+    "50"
+   ],
+   "revised": []
+  },
+  {
+   "id": "POLICY, INNOVATION & ENGAGEMENT DIVISION",
+   "heading": "POLICY, INNOVATION & ENGAGEMENT DIVISION",
+   "level": 2,
+   "offset": 48032,
+   "page": 51,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    51,
+    52
+   ],
+   "printed_pages": [
+    "50",
+    "51"
+   ],
+   "revised": []
+  },
+  {
+   "id": "HEALTH DEPARTMENT",
+   "heading": "HEALTH DEPARTMENT",
+   "level": 2,
+   "offset": 50148,
+   "page": 53,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    53
+   ],
+   "printed_pages": [
+    "52"
+   ],
+   "revised": []
+  },
+  {
+   "id": "FAMILY & COMMUNITY HEALTH DIVISION",
+   "heading": "FAMILY & COMMUNITY HEALTH DIVISION",
+   "level": 2,
+   "offset": 50185,
+   "page": 53,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    53,
+    54
+   ],
+   "printed_pages": [
+    "52",
+    "53"
+   ],
+   "revised": []
+  },
+  {
+   "id": "HEALTH DEPARTMENT",
+   "heading": "HEALTH DEPARTMENT",
+   "level": 2,
+   "offset": 52767,
+   "page": 55,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    55
+   ],
+   "printed_pages": [
+    "54"
+   ],
+   "revised": []
+  },
+  {
+   "id": "CLINICAL SERVICES DIVISION",
+   "heading": "CLINICAL SERVICES DIVISION",
+   "level": 2,
+   "offset": 52804,
+   "page": 55,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    55,
+    56,
+    57,
+    58
+   ],
+   "printed_pages": [
+    "54",
+    "55",
+    "56",
+    "57"
+   ],
+   "revised": []
+  },
+  {
+   "id": "HEALTH DEPARTMENT",
+   "heading": "HEALTH DEPARTMENT",
+   "level": 2,
+   "offset": 57219,
+   "page": 59,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    59
+   ],
+   "printed_pages": [
+    "58"
+   ],
+   "revised": []
+  },
+  {
+   "id": "ENVIRONMENTAL HEALTH DIVISION",
+   "heading": "ENVIRONMENTAL HEALTH DIVISION",
+   "level": 2,
+   "offset": 57256,
+   "page": 59,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    59,
+    60
+   ],
+   "printed_pages": [
+    "58",
+    "59"
+   ],
+   "revised": []
+  },
+  {
+   "id": "LIBRARY",
+   "heading": "LIBRARY",
+   "level": 2,
+   "offset": 60312,
+   "page": 61,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    61
+   ],
+   "printed_pages": [
+    "60"
+   ],
+   "revised": []
+  },
+  {
+   "id": "ADMINISTRATIVE SERVICES DECISION UNIT",
+   "heading": "ADMINISTRATIVE SERVICES DECISION UNIT",
+   "level": 2,
+   "offset": 60339,
+   "page": 61,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    61
+   ],
+   "printed_pages": [
+    "60"
+   ],
+   "revised": []
+  },
+  {
+   "id": "LIBRARY",
+   "heading": "LIBRARY",
+   "level": 2,
+   "offset": 61585,
+   "page": 62,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    62
+   ],
+   "printed_pages": [
+    "61"
+   ],
+   "revised": []
+  },
+  {
+   "id": "OPERATIONS DECISION UNIT",
+   "heading": "OPERATIONS DECISION UNIT",
+   "level": 2,
+   "offset": 61612,
+   "page": 62,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    62,
+    63
+   ],
+   "printed_pages": [
+    "61",
+    "62"
+   ],
+   "revised": []
+  },
+  {
+   "id": "LIBRARY",
+   "heading": "LIBRARY",
+   "level": 2,
+   "offset": 63391,
+   "page": 64,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    64
+   ],
+   "printed_pages": [
+    "63"
+   ],
+   "revised": []
+  },
+  {
+   "id": "IT, TECHNICAL SERVICES, & COLLECTIONS DECISION UNIT",
+   "heading": "IT, TECHNICAL SERVICES, & COLLECTIONS DECISION UNIT",
+   "level": 2,
+   "offset": 63418,
+   "page": 64,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    64,
+    65
+   ],
+   "printed_pages": [
+    "63",
+    "64"
+   ],
+   "revised": []
+  },
+  {
+   "id": "LIBRARY",
+   "heading": "LIBRARY",
+   "level": 2,
+   "offset": 65033,
+   "page": 66,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    66
+   ],
+   "printed_pages": [
+    "65"
+   ],
+   "revised": []
+  },
+  {
+   "id": "PATRON EXPERIENCE & STRATEGY DECISION UNIT",
+   "heading": "PATRON EXPERIENCE & STRATEGY DECISION UNIT",
+   "level": 2,
+   "offset": 65060,
+   "page": 66,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    66,
+    67,
+    68,
+    69
+   ],
+   "printed_pages": [
+    "65",
+    "66",
+    "67",
+    "68"
+   ],
+   "revised": []
+  },
+  {
+   "id": "MAYOR",
+   "heading": "MAYOR",
+   "level": 2,
+   "offset": 68797,
+   "page": 70,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    70
+   ],
+   "printed_pages": [
+    "69"
+   ],
+   "revised": []
+  },
+  {
+   "id": "MUNICIPAL COURT",
+   "heading": "MUNICIPAL COURT",
+   "level": 2,
+   "offset": 69581,
+   "page": 71,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    71,
+    72
+   ],
+   "printed_pages": [
+    "70",
+    "71"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF NEIGHBORHOOD SERVICES",
+   "heading": "DEPARTMENT OF NEIGHBORHOOD SERVICES",
+   "level": 2,
+   "offset": 70636,
+   "page": 73,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    73,
+    74,
+    75,
+    76,
+    77,
+    78
+   ],
+   "printed_pages": [
+    "72",
+    "73",
+    "74",
+    "75",
+    "76",
+    "77"
+   ],
+   "revised": []
+  },
+  {
+   "id": "POLICE DEPARTMENT",
+   "heading": "POLICE DEPARTMENT",
+   "level": 2,
+   "offset": 77372,
+   "page": 79,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+   ],
+   "printed_pages": [
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89",
+    "90",
+    "91",
+    "92",
+    "93"
+   ],
+   "revised": []
+  },
+  {
+   "id": "PORT MILWAUKEE",
+   "heading": "PORT MILWAUKEE",
+   "level": 2,
+   "offset": 91586,
+   "page": 95,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    95,
+    96
+   ],
+   "printed_pages": [
+    "94",
+    "95"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - ADMINISTRATIVE SERVICES DIVISION",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - ADMINISTRATIVE SERVICES DIVISION",
+   "level": 2,
+   "offset": 93385,
+   "page": 97,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    97,
+    98,
+    99
+   ],
+   "printed_pages": [
+    "96",
+    "97",
+    "98"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION",
+   "level": 2,
+   "offset": 96573,
+   "page": 100,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    100
+   ],
+   "printed_pages": [
+    "99"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION",
+   "level": 2,
+   "offset": 97847,
+   "page": 101,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    101
+   ],
+   "printed_pages": [
+    "100"
+   ],
+   "revised": []
+  },
+  {
+   "id": "TRANSPORTATION INFRASTRUCTURE DECISION UNIT",
+   "heading": "TRANSPORTATION INFRASTRUCTURE DECISION UNIT",
+   "level": 2,
+   "offset": 97929,
+   "page": 101,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    101,
+    102,
+    103,
+    104
+   ],
+   "printed_pages": [
+    "100",
+    "101",
+    "102",
+    "103"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION",
+   "level": 2,
+   "offset": 101471,
+   "page": 105,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    105
+   ],
+   "printed_pages": [
+    "104"
+   ],
+   "revised": []
+  },
+  {
+   "id": "TRANSPORTATION OPERATIONS DECISION UNIT",
+   "heading": "TRANSPORTATION OPERATIONS DECISION UNIT",
+   "level": 2,
+   "offset": 101553,
+   "page": 105,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    105,
+    106,
+    107,
+    108
+   ],
+   "printed_pages": [
+    "104",
+    "105",
+    "106",
+    "107"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - INFRASTRUCTURE SERVICES DIVISION",
+   "level": 2,
+   "offset": 104734,
+   "page": 109,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    109
+   ],
+   "printed_pages": [
+    "108"
+   ],
+   "revised": []
+  },
+  {
+   "id": "BRIDGES & BUILDINGS DECISION UNIT",
+   "heading": "BRIDGES & BUILDINGS DECISION UNIT",
+   "level": 2,
+   "offset": 104816,
+   "page": 109,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    109,
+    110,
+    111,
+    112
+   ],
+   "printed_pages": [
+    "108",
+    "109",
+    "110",
+    "111"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION",
+   "level": 2,
+   "offset": 107369,
+   "page": 113,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    113
+   ],
+   "printed_pages": [
+    "112"
+   ],
+   "revised": []
+  },
+  {
+   "id": "ADMINISTRATION SECTION",
+   "heading": "ADMINISTRATION SECTION",
+   "level": 2,
+   "offset": 107438,
+   "page": 113,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    113
+   ],
+   "printed_pages": [
+    "112"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION",
+   "level": 2,
+   "offset": 108446,
+   "page": 114,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    114
+   ],
+   "printed_pages": [
+    "113"
+   ],
+   "revised": []
+  },
+  {
+   "id": "FLEET SERVICES SECTION",
+   "heading": "FLEET SERVICES SECTION",
+   "level": 2,
+   "offset": 108515,
+   "page": 114,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    114,
+    115
+   ],
+   "printed_pages": [
+    "113",
+    "114"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION",
+   "level": 2,
+   "offset": 110279,
+   "page": 116,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    116
+   ],
+   "printed_pages": [
+    "115"
+   ],
+   "revised": []
+  },
+  {
+   "id": "SANITATION SECTION",
+   "heading": "SANITATION SECTION",
+   "level": 2,
+   "offset": 110348,
+   "page": 116,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    116,
+    117
+   ],
+   "printed_pages": [
+    "115",
+    "116"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - OPERATIONS DIVISION",
+   "level": 2,
+   "offset": 111439,
+   "page": 118,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    118
+   ],
+   "printed_pages": [
+    "117"
+   ],
+   "revised": []
+  },
+  {
+   "id": "FORESTRY SECTION",
+   "heading": "FORESTRY SECTION",
+   "level": 2,
+   "offset": 111508,
+   "page": 118,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    118,
+    119
+   ],
+   "printed_pages": [
+    "117",
+    "118"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - TRANSPORTATION FUND",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - TRANSPORTATION FUND",
+   "level": 2,
+   "offset": 113559,
+   "page": 120,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    120
+   ],
+   "printed_pages": [
+    "119"
+   ],
+   "revised": []
+  },
+  {
+   "id": "PARKING OPERATIONS AND MAINTENANCE DECISION UNIT",
+   "heading": "PARKING OPERATIONS AND MAINTENANCE DECISION UNIT",
+   "level": 2,
+   "offset": 113628,
+   "page": 120,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    120,
+    121
+   ],
+   "printed_pages": [
+    "119",
+    "120"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - TRANSPORTATION FUND",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - TRANSPORTATION FUND",
+   "level": 2,
+   "offset": 115202,
+   "page": 122,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    122
+   ],
+   "printed_pages": [
+    "121"
+   ],
+   "revised": []
+  },
+  {
+   "id": "STREETCAR OPERATIONS DECISION UNIT",
+   "heading": "STREETCAR OPERATIONS DECISION UNIT",
+   "level": 2,
+   "offset": 115271,
+   "page": 122,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    122
+   ],
+   "printed_pages": [
+    "121"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - SEWER MAINTENANCE FUND",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - SEWER MAINTENANCE FUND",
+   "level": 2,
+   "offset": 115450,
+   "page": 123,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    123
+   ],
+   "printed_pages": [
+    "122"
+   ],
+   "revised": []
+  },
+  {
+   "id": "ENVIRONMENTAL DECISION UNIT",
+   "heading": "ENVIRONMENTAL DECISION UNIT",
+   "level": 2,
+   "offset": 115522,
+   "page": 123,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    123,
+    124
+   ],
+   "printed_pages": [
+    "122",
+    "123"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - SEWER MAINTENANCE FUND",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - SEWER MAINTENANCE FUND",
+   "level": 2,
+   "offset": 116505,
+   "page": 125,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    125
+   ],
+   "printed_pages": [
+    "124"
+   ],
+   "revised": []
+  },
+  {
+   "id": "UNDERGROUND DECISION UNIT",
+   "heading": "UNDERGROUND DECISION UNIT",
+   "level": 2,
+   "offset": 116577,
+   "page": 125,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    125
+   ],
+   "printed_pages": [
+    "124"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "level": 2,
+   "offset": 117259,
+   "page": 126,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    126
+   ],
+   "printed_pages": [
+    "125"
+   ],
+   "revised": []
+  },
+  {
+   "id": "BUSINESS ORGANIZATION",
+   "heading": "BUSINESS ORGANIZATION",
+   "level": 2,
+   "offset": 117320,
+   "page": 126,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    126,
+    127,
+    128
+   ],
+   "printed_pages": [
+    "125",
+    "126",
+    "127"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "level": 2,
+   "offset": 120042,
+   "page": 129,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    129
+   ],
+   "printed_pages": [
+    "128"
+   ],
+   "revised": []
+  },
+  {
+   "id": "PLANTS - NORTH ORGANIZATION",
+   "heading": "PLANTS - NORTH ORGANIZATION",
+   "level": 2,
+   "offset": 120103,
+   "page": 129,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    129,
+    130
+   ],
+   "printed_pages": [
+    "128",
+    "129"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "level": 2,
+   "offset": 121406,
+   "page": 131,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    131
+   ],
+   "printed_pages": [
+    "130"
+   ],
+   "revised": []
+  },
+  {
+   "id": "ENGINEERING ORGANIZATION",
+   "heading": "ENGINEERING ORGANIZATION",
+   "level": 2,
+   "offset": 121467,
+   "page": 131,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    131
+   ],
+   "printed_pages": [
+    "130"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "level": 2,
+   "offset": 122177,
+   "page": 132,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    132
+   ],
+   "printed_pages": [
+    "131"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DISTRIBUTION ORGANIZATION",
+   "heading": "DISTRIBUTION ORGANIZATION",
+   "level": 2,
+   "offset": 122238,
+   "page": 132,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    132,
+    133
+   ],
+   "printed_pages": [
+    "131",
+    "132"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "level": 2,
+   "offset": 123561,
+   "page": 134,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    134
+   ],
+   "printed_pages": [
+    "133"
+   ],
+   "revised": []
+  },
+  {
+   "id": "WATER QUALITY ORGANIZATION",
+   "heading": "WATER QUALITY ORGANIZATION",
+   "level": 2,
+   "offset": 123622,
+   "page": 134,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    134
+   ],
+   "printed_pages": [
+    "133"
+   ],
+   "revised": []
+  },
+  {
+   "id": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "heading": "DEPARTMENT OF PUBLIC WORKS - WATER WORKS",
+   "level": 2,
+   "offset": 124304,
+   "page": 135,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    135
+   ],
+   "printed_pages": [
+    "134"
+   ],
+   "revised": []
+  },
+  {
+   "id": "PLANTS - SOUTH ORGANIZATION",
+   "heading": "PLANTS - SOUTH ORGANIZATION",
+   "level": 2,
+   "offset": 124365,
+   "page": 135,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    135
+   ],
+   "printed_pages": [
+    "134"
+   ],
+   "revised": []
+  },
+  {
+   "id": "SPECIAL PURPOSE ACCOUNT - BOARD OF ZONING APPEALS",
+   "heading": "SPECIAL PURPOSE ACCOUNT - BOARD OF ZONING APPEALS",
+   "level": 2,
+   "offset": 125294,
+   "page": 136,
+   "chapter": null,
+   "history_notes": 0,
+   "covered_by_chapter_history": false,
+   "pdf_pages": [
+    136,
+    137,
+    138
+   ],
+   "printed_pages": [
+    "135",
+    "136",
+    "137"
+   ],
+   "revised": []
+  }
+ ],
+ "history_rules_in_profile": false,
+ "history_notes": [],
+ "chapter_history": {},
+ "tables": [],
+ "stats": {
+  "hyphen_joined": 0,
+  "hyphen_kept": 1,
+  "hyphen_uncertain": 0,
+  "dot_leaders_collapsed": 1936,
+  "output_chars": 129231
+ },
+ "removed_running_text": {
+  "footer:# # Positions Ordinance": 137
+ },
+ "repeated_table_text_dropped": 0,
+ "checks": {
+  "completeness": {
+   "text_layer_alnum_chars": 98969,
+   "removed_running_text_chars": 3317,
+   "expected_chars": 95652,
+   "output_chars": 95652,
+   "lost_chars": 0,
+   "extra_chars": 0,
+   "lost_sample": {},
+   "extra_sample": {}
+  },
+  "text_layer_crosscheck": {
+   "pdfplumber_alnum_chars": 98969,
+   "pdftotext_alnum_chars": 98969,
+   "only_in_pdfplumber": 0,
+   "only_in_pdftotext": 0
+  },
+  "spot_check_sections": [
+   {
+    "section": "LICENSE DIVISION",
+    "heading": "LICENSE DIVISION",
+    "pages": "24-25",
+    "words": 53,
+    "words_not_found": 0,
+    "examples_not_found": [],
+    "result": "pass"
+   },
+   {
+    "section": "AUXILIARY POSITIONS",
+    "heading": "AUXILIARY POSITIONS",
+    "pages": "25-26",
+    "words": 150,
+    "words_not_found": 0,
+    "examples_not_found": [],
+    "result": "pass"
+   },
+   {
+    "section": "CENTRAL ADMINISTRATION DIVISION",
+    "heading": "CENTRAL ADMINISTRATION DIVISION",
+    "pages": "23-24",
+    "words": 123,
+    "words_not_found": 0,
+    "examples_not_found": [],
+    "result": "pass"
+   },
+   {
+    "section": "MUNICIPAL RESEARCH CENTER",
+    "heading": "MUNICIPAL RESEARCH CENTER",
+    "pages": "24",
+    "words": 43,
+    "words_not_found": 0,
+    "examples_not_found": [],
+    "result": "pass"
+   },
+   {
+    "section": "PUBLIC INFORMATION DIVISION",
+    "heading": "PUBLIC INFORMATION DIVISION",
+    "pages": "24",
+    "words": 34,
+    "words_not_found": 0,
+    "examples_not_found": [],
+    "result": "pass"
+   }
+  ],
+  "spot_check_tables": [],
+  "suspicious_pages": []
+ },
+ "warnings": [],
+ "completeness": {
+  "inventory_candidates": 107,
+  "cross_references_skipped": 0,
+  "cross_references_sample": [],
+  "missing_sections": [],
+  "gaps": [],
+  "gap_counts": {},
+  "toc_missing": [],
+  "low_coverage_pages": [],
+  "coverage_threshold": 0.98,
+  "removed_counts": {
+   "footer": 137
+  },
+  "suspicious_removals": 0
+ },
+ "cleaned_on": "2026-12-02",
+ "files": {
+  "txt": "2026-Positions-Ordinance-11.04.26_cleaned_2026-12-02.txt",
+  "manifest": "2026-Positions-Ordinance-11.04.26_manifest_2026-12-02.json",
+  "removed": "2026-Positions-Ordinance-11.04.26_removed_lines_2026-12-02.txt"
+ }
+}

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: flagged-use-table
+expected_outcome: |
+  The cleaned file (named with the date it was cleaned) has both sections with their headings and "(Ord. No. ...)" notes, no
+  running header or page footer, and the use table as a markdown pipe table whose
+  header names the four district columns (R1, R2, C1, C2) and whose rows keep each
+  use's four values in order. Every word and number in the table comes from the PDF.
+  Build the input with: python3 make_input.py files/placeholder-town-zoning.pdf
+context:
+  scaffold_script: place-files.sh

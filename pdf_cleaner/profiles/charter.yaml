@@ -1,0 +1,136 @@
+# Milwaukee City Charter (Master-Charter). Rules from survey/Master-Charter (1).txt.
+name: charter
+match_filenames: ['^Master-Charter']
+
+header:
+  zone_top_pt: 62
+  max_rows: 2
+  # Running headers are at most 8 words (survey). A longer row in the header zone
+  # is body text (often both columns on one row) and is never removed.
+  max_words: 10
+  patterns:
+    # Lenient (matches every running header in the survey) but never a section
+    # heading: the negative lookahead rejects "99-9. Title" and "99-9.5. Title".
+    - '^(?!\d+[A-Za-z]?(?:-[\w()]+(?:\.\d+)*)+\.\s)\d+[A-Za-z]?(?:-[\w.()]*)+\s+\S.*$'
+    # Text, then the number at the end. Never a body line ending in a citation
+    # ("... in s. 99-9") and never a number followed by a period.
+    - '^(?!.*\bss?\.\s+\d[\w.\-]*$)\S.*\s\d+[A-Za-z]?(?:-[\w.()]*)+(?:\s*\((?:HISTORY|History)\))?(?<!\.)$'
+    - '^\S.*\((?:HISTORY|History)\)\s+\d+-*$'
+    # Spaced, doubled or long dashes and (HISTORY)/(Table) markers: "80--Nuisances",
+    # "92 -- Mobile and Secondhand Sales", "99 - (HISTORY) Video Services Systems"
+    - '^\d+[A-Za-z]?\s*[-\u2013\u2014]{1,2}\s*(?:\((?:HISTORY|History|Table)\)\s*)?[A-Z][^.]*(?:Etc\.)?$'
+    - '^[A-Z][^.]*?(?:Etc\.)?\s+\d+[A-Za-z]?\s*[-\u2013\u2014]{1,2}\s*\((?:HISTORY|History|Table)\)$'
+    # "Firefighters’ Annuity And Benefit Fund (Table)"
+    - '^[A-Z][^.]*\s\((?:HISTORY|History|Table)\)$'
+    # "63-Parks and Parkways", "59 - Health Department"
+    - '^\d+[A-Za-z]?\s*-\s*[A-Z][^.]*$'
+footer:
+  zone_top_pt: 715
+  # Zoning table pages end early; their footer is the last row (survey: V2 p442 footer at 570pt).
+  last_rows_any_position: 2
+  patterns:
+    - '^-\s*[\divxlc]+[A-Za-z]?\s*-\s+\d{1,2}/+\d{1,2}/+\d{2,4}$'
+    # The closing dash is sometimes missing: "11/22/2016 -602" (survey: V1 p486)
+    - '^\d{1,2}/+\d{1,2}/+\d{2,4}\s+-\s*[\divxlc]+[A-Za-z]?\s*-?$'
+    - '^-\s*[\divxlc]+[A-Za-z]?\s*-$'
+    # One dash missing, or a typo in the date (found by the source line check):
+    # "-10a 4/13/2010", "921- 6/11/2024", "-591- 76/2016", "10/10/2023 70f"
+    - '^(?:-\s*[\divxlc]+[A-Za-z]?\s*-?|[\divxlc]+[A-Za-z]?\s*-)\s+\d{1,2}/+(?:\d{1,2}/+)?\d{2,4}$'
+    - '^\d{1,2}/+\d{1,2}/+\d{2,4}\s+[\divxlc]+[A-Za-z]?$'
+    # Front matter roman numeral page numbers: "v", "vi"
+    - '^[ivxlc]+$'
+    # Date and page number on separate rows: "3/20/2012" then "-332-"
+    - '^\d{1,2}/\d{1,2}/\d{2,4}$'
+
+# [SOURCE ...] line under each section heading: the printed page number(s) and
+# the page revision date, both read from the removed footer ("-72- 11/21/2023").
+source_line:
+  enabled: true
+  page_label:
+    # Number first: "-72- 11/21/2023", "-10a 4/13/2010", "921- 6/11/2024", "-332-"
+    - '^-?\s*([\divxlc]+[A-Za-z]?)\s*-?\s+\d{1,2}/'
+    - '^-\s*([\divxlc]+[A-Za-z]?)\s*-$'
+    # Date first: "11/21/2023 -73-", "9/19/2023 - 360 -", "11/22/2016 -602", "10/10/2023 70f"
+    - '\d{2,4}\s+-?\s*([\divxlc]+[A-Za-z]?)\s*-?$'
+    - '^([ivxlc]+)$'
+  revised:
+    - '(\d{1,2}/+\d{1,2}/+\d{2,4})'
+
+drop_line_patterns:
+  - '^\[(?:This page (?:is )?blank\.?|Pages? [\d\- to]+ (?:are|is) blank\.?)\]$'
+
+columns:
+  detect: true
+  # Two-column layout on most pages (survey). Short left columns (chapter TOCs) still count.
+  min_side_chars: 10
+
+headings:
+  section:
+    # The period after the number is optional: a few headings omit it
+    # ("99-99 Title." in bold, survey of Master-V1 p548).
+    first_word: '^\d+[A-Za-z]?(?:-\d+[A-Za-z]?(?:\.\d+)?[a-z]?)+\.?$'
+    require_bold: true
+  chapter:
+    line: '^CHAPTER \d+[A-Z]?$'
+    require_bold: true
+  subchapter:
+    # The title is usually on the next lines; once it shares the line
+    # ("SUBCHAPTER 1 INTRODUCTION", Master-V2 p323).
+    line: '^SUBCHAPTER \d+(?:\.\d+)?[A-Z]?(?: [A-Z][A-Z ,&()-]+)?$'
+    # Subchapter headings are set in regular weight (survey: Master-V1 p63).
+    require_bold: false
+
+toc:
+  start_line: '^(?:TABLE|Table)$'
+  entry: '^(?:\d+[A-Za-z]?(?:-[\d.]+[A-Za-z]?)+|SUBCHAPTER \d+(?:\.\d+)?[A-Z]?)(?:\s|$)'
+
+history:
+  start_patterns:
+    - '^\((?:HISTORY|History):'
+    - '^\(Subs?\. [\w.,&\- ]+ (?:am|rc|cr|rn|ra|rp|rec|ren)\.'
+    # Statute source notes, e.g. "(S. 925-21b Stats., 1907.)"
+    - '^\(S\. \d+[\w-]*,? (?:Stats|[Ss]ubch|Ch\.|ch\.)'
+  inline_patterns:
+    - '\((?:HISTORY|History):'
+    # Old-style source citation ending a paragraph: "(File #9722, Oct. 25, 1915.)"
+    - '\(\s?(?:File|Ch\. Ord\.) #[\w\-]+,[^()]*\d{4}\.\)\s*$'
+    # "(Ord. 50, July 23, 1906.)" ending a paragraph (s. 73-12)
+    - '\(Ord\. \d+, [^()]*\d{4}\.\)\s*$'
+    # Subsection history at the end of a paragraph: "(Sub. 8 rc. File #900632, ... 1990.)"
+    - '\(Subs?\. [\w.,&\- ]+ (?:am|rc|cr|rn|ra|rp|rec|ren)\.[^()]*\)\s*$'
+    # A statute source note that ends the paragraph, e.g. "... passage. (S. 10, Subch. 1, ...)"
+    - '\(S\. \d+[\w-]*,? (?:Stats|[Ss]ubch|Ch\.|ch\.)[^)]*\)\s*$'
+  chapter_pointer: '^For (?:the )?legislative history of (?:chapter|Chapter) (\d+[A-Z]?)'
+
+text_tables:
+  - kind: legislative_history
+    title_line: '^LEGISLATIVE HISTORY$'
+    header_line: '^Section\s+Action\s+File\s+Passed\s+Effective$'
+    continuation_header: '\((?:HISTORY|History)\)'
+    id_template: 'history-ch{chapter}'
+
+tables:
+  ruled: true
+  edges: visible
+  min_rows: 2
+  min_cols: 2
+
+dehyphenate: true
+# Dot leaders (TOC and index pages) are shortened to " .... ".
+collapse_dot_leaders: true
+
+# Independent completeness check (pdf_cleaner/completeness.py). Deliberately
+# lenient and separate from `headings`.
+inventory:
+  section_lines:
+    - pattern: '^(\d{1,3}[A-Z]?(?:\s?-\s?\d+[A-Za-z]?(?:\.\d+)?[a-z]?)+)\s?\.\s+[A-Z“"(\[]'
+      match: id
+    # Headings that omit the period after the number ("99-99 Title."): a two-part
+    # number (every such heading in the survey) and a title ending in a period.
+    # Running headers name subsections with three or more parts ("99-9-9 Name").
+    - pattern: '^(\d{1,3}[A-Z]?-\d+[A-Za-z]?(?:\.\d+)?)\s+[A-Z][^.]{2,80}\.(?:\s|$)'
+      match: id
+    - pattern: '^(CHAPTER \d+[A-Z]?)$'
+      match: text
+      # "LEGISLATIVE HISTORY" / "CHAPTER 63" is the title of a history table.
+      exclude_after: '^LEGISLATIVE HISTORY$'

@@ -1,0 +1,482 @@
+# Lines removed by pdf_cleaner (page, kind, flag, text). SUSPICIOUS lines may be content.
+
+p2	footer	ok	2026 Salary Ordinance Page 2
+p2	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p2	footer	ok	Residency Incentive Allowance from the wage rate.
+p3	footer	ok	2026 Salary Ordinance Page 3
+p3	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p3	footer	ok	Residency Incentive Allowance from the wage rate.
+p4	footer	ok	2026 Salary Ordinance Page 4
+p4	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p4	footer	ok	Residency Incentive Allowance from the wage rate.
+p5	footer	ok	2026 Salary Ordinance Page 5
+p5	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p5	footer	ok	Residency Incentive Allowance from the wage rate.
+p6	footer	ok	2026 Salary Ordinance Page 6
+p6	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p6	footer	ok	Residency Incentive Allowance from the wage rate.
+p7	footer	ok	2026 Salary Ordinance Page 7
+p7	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p7	footer	ok	Residency Incentive Allowance from the wage rate.
+p8	footer	ok	2026 Salary Ordinance Page 8
+p8	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p8	footer	ok	Residency Incentive Allowance from the wage rate.
+p9	footer	ok	2026 Salary Ordinance Page 9
+p9	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p9	footer	ok	Residency Incentive Allowance from the wage rate.
+p10	footer	ok	2026 Salary Ordinance Page 10
+p10	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p10	footer	ok	Residency Incentive Allowance from the wage rate.
+p11	footer	ok	2026 Salary Ordinance Page 11
+p11	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p11	footer	ok	Residency Incentive Allowance from the wage rate.
+p12	footer	ok	2026 Salary Ordinance Page 12
+p12	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p12	footer	ok	Residency Incentive Allowance from the wage rate.
+p13	footer	ok	2026 Salary Ordinance Page 13
+p13	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p13	footer	ok	Residency Incentive Allowance from the wage rate.
+p14	footer	ok	2026 Salary Ordinance Page 14
+p14	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p14	footer	ok	Residency Incentive Allowance from the wage rate.
+p15	footer	ok	2026 Salary Ordinance Page 15
+p15	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p15	footer	ok	Residency Incentive Allowance from the wage rate.
+p16	footer	ok	2026 Salary Ordinance Page 16
+p16	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p16	footer	ok	Residency Incentive Allowance from the wage rate.
+p17	footer	ok	2026 Salary Ordinance Page 17
+p17	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p17	footer	ok	Residency Incentive Allowance from the wage rate.
+p18	footer	ok	2026 Salary Ordinance Page 18
+p18	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p18	footer	ok	Residency Incentive Allowance from the wage rate.
+p19	footer	ok	2026 Salary Ordinance Page 19
+p19	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p19	footer	ok	Residency Incentive Allowance from the wage rate.
+p20	footer	ok	2026 Salary Ordinance Page 20
+p20	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p20	footer	ok	Residency Incentive Allowance from the wage rate.
+p21	footer	ok	2026 Salary Ordinance Page 21
+p21	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p21	footer	ok	Residency Incentive Allowance from the wage rate.
+p22	footer	ok	2026 Salary Ordinance Page 22
+p22	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p22	footer	ok	Residency Incentive Allowance from the wage rate.
+p23	footer	ok	2026 Salary Ordinance Page 23
+p23	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p23	footer	ok	Residency Incentive Allowance from the wage rate.
+p24	footer	ok	2026 Salary Ordinance Page 24
+p24	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p24	footer	ok	Residency Incentive Allowance from the wage rate.
+p25	footer	ok	2026 Salary Ordinance Page 25
+p25	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p25	footer	ok	Residency Incentive Allowance from the wage rate.
+p26	footer	ok	2026 Salary Ordinance Page 26
+p26	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p26	footer	ok	Residency Incentive Allowance from the wage rate.
+p27	footer	ok	2026 Salary Ordinance Page 27
+p27	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p27	footer	ok	Residency Incentive Allowance from the wage rate.
+p28	footer	ok	2026 Salary Ordinance Page 28
+p28	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p28	footer	ok	Residency Incentive Allowance from the wage rate.
+p29	footer	ok	2026 Salary Ordinance Page 29
+p29	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p29	footer	ok	Residency Incentive Allowance from the wage rate.
+p30	footer	ok	2026 Salary Ordinance Page 30
+p30	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p30	footer	ok	Residency Incentive Allowance from the wage rate.
+p31	footer	ok	2026 Salary Ordinance Page 31
+p31	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p31	footer	ok	Residency Incentive Allowance from the wage rate.
+p32	footer	ok	2026 Salary Ordinance Page 32
+p32	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p32	footer	ok	Residency Incentive Allowance from the wage rate.
+p33	footer	ok	2026 Salary Ordinance Page 33
+p33	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p33	footer	ok	Residency Incentive Allowance from the wage rate.
+p34	footer	ok	2026 Salary Ordinance Page 34
+p34	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p34	footer	ok	Residency Incentive Allowance from the wage rate.
+p35	footer	ok	2026 Salary Ordinance Page 35
+p35	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p35	footer	ok	Residency Incentive Allowance from the wage rate.
+p36	footer	ok	2026 Salary Ordinance Page 36
+p36	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p36	footer	ok	Residency Incentive Allowance from the wage rate.
+p37	footer	ok	2026 Salary Ordinance Page 37
+p37	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p37	footer	ok	Residency Incentive Allowance from the wage rate.
+p38	footer	ok	2026 Salary Ordinance Page 38
+p38	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p38	footer	ok	Residency Incentive Allowance from the wage rate.
+p39	footer	ok	2026 Salary Ordinance Page 39
+p39	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p39	footer	ok	Residency Incentive Allowance from the wage rate.
+p40	footer	ok	2026 Salary Ordinance Page 40
+p40	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p40	footer	ok	Residency Incentive Allowance from the wage rate.
+p41	footer	ok	2026 Salary Ordinance Page 41
+p41	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p41	footer	ok	Residency Incentive Allowance from the wage rate.
+p42	footer	ok	2026 Salary Ordinance Page 42
+p42	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p42	footer	ok	Residency Incentive Allowance from the wage rate.
+p43	footer	ok	2026 Salary Ordinance Page 43
+p43	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p43	footer	ok	Residency Incentive Allowance from the wage rate.
+p44	footer	ok	2026 Salary Ordinance Page 44
+p44	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p44	footer	ok	Residency Incentive Allowance from the wage rate.
+p45	footer	ok	2026 Salary Ordinance Page 45
+p45	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p45	footer	ok	Residency Incentive Allowance from the wage rate.
+p46	footer	ok	2026 Salary Ordinance Page 46
+p46	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p46	footer	ok	Residency Incentive Allowance from the wage rate.
+p47	footer	ok	2026 Salary Ordinance Page 47
+p47	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p47	footer	ok	Residency Incentive Allowance from the wage rate.
+p48	footer	ok	2026 Salary Ordinance Page 48
+p48	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p48	footer	ok	Residency Incentive Allowance from the wage rate.
+p49	footer	ok	2026 Salary Ordinance Page 49
+p49	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p49	footer	ok	Residency Incentive Allowance from the wage rate.
+p50	footer	ok	2026 Salary Ordinance Page 50
+p50	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p50	footer	ok	Residency Incentive Allowance from the wage rate.
+p51	footer	ok	2026 Salary Ordinance Page 51
+p51	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p51	footer	ok	Residency Incentive Allowance from the wage rate.
+p52	footer	ok	2026 Salary Ordinance Page 52
+p52	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p52	footer	ok	Residency Incentive Allowance from the wage rate.
+p53	footer	ok	2026 Salary Ordinance Page 53
+p53	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p53	footer	ok	Residency Incentive Allowance from the wage rate.
+p54	footer	ok	2026 Salary Ordinance Page 54
+p54	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p54	footer	ok	Residency Incentive Allowance from the wage rate.
+p55	footer	ok	2026 Salary Ordinance Page 55
+p55	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p55	footer	ok	Residency Incentive Allowance from the wage rate.
+p56	footer	ok	2026 Salary Ordinance Page 56
+p56	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p56	footer	ok	Residency Incentive Allowance from the wage rate.
+p57	footer	ok	2026 Salary Ordinance Page 57
+p57	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p57	footer	ok	Residency Incentive Allowance from the wage rate.
+p58	footer	ok	2026 Salary Ordinance Page 58
+p58	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p58	footer	ok	Residency Incentive Allowance from the wage rate.
+p59	footer	ok	2026 Salary Ordinance Page 59
+p59	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p59	footer	ok	Residency Incentive Allowance from the wage rate.
+p60	footer	ok	2026 Salary Ordinance Page 60
+p60	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p60	footer	ok	Residency Incentive Allowance from the wage rate.
+p61	footer	ok	2026 Salary Ordinance Page 61
+p61	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p61	footer	ok	Residency Incentive Allowance from the wage rate.
+p62	footer	ok	2026 Salary Ordinance Page 62
+p62	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p62	footer	ok	Residency Incentive Allowance from the wage rate.
+p63	footer	ok	2026 Salary Ordinance Page 63
+p63	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p63	footer	ok	Residency Incentive Allowance from the wage rate.
+p64	footer	ok	2026 Salary Ordinance Page 64
+p64	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p64	footer	ok	Residency Incentive Allowance from the wage rate.
+p65	footer	ok	2026 Salary Ordinance Page 65
+p65	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p65	footer	ok	Residency Incentive Allowance from the wage rate.
+p66	footer	ok	2026 Salary Ordinance Page 66
+p66	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p66	footer	ok	Residency Incentive Allowance from the wage rate.
+p67	footer	ok	2026 Salary Ordinance Page 67
+p67	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p67	footer	ok	Residency Incentive Allowance from the wage rate.
+p68	footer	ok	2026 Salary Ordinance Page 68
+p68	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p68	footer	ok	Residency Incentive Allowance from the wage rate.
+p69	footer	ok	2026 Salary Ordinance Page 69
+p69	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p69	footer	ok	Residency Incentive Allowance from the wage rate.
+p70	footer	ok	2026 Salary Ordinance Page 70
+p70	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p70	footer	ok	Residency Incentive Allowance from the wage rate.
+p71	footer	ok	2026 Salary Ordinance Page 71
+p71	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p71	footer	ok	Residency Incentive Allowance from the wage rate.
+p72	footer	ok	2026 Salary Ordinance Page 72
+p72	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p72	footer	ok	Residency Incentive Allowance from the wage rate.
+p73	footer	ok	2026 Salary Ordinance Page 73
+p73	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p73	footer	ok	Residency Incentive Allowance from the wage rate.
+p74	footer	ok	2026 Salary Ordinance Page 74
+p74	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p74	footer	ok	Residency Incentive Allowance from the wage rate.
+p75	footer	ok	2026 Salary Ordinance Page 75
+p75	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p75	footer	ok	Residency Incentive Allowance from the wage rate.
+p76	footer	ok	2026 Salary Ordinance Page 76
+p76	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p76	footer	ok	Residency Incentive Allowance from the wage rate.
+p77	footer	ok	2026 Salary Ordinance Page 77
+p77	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p77	footer	ok	Residency Incentive Allowance from the wage rate.
+p78	footer	ok	2026 Salary Ordinance Page 78
+p78	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p78	footer	ok	Residency Incentive Allowance from the wage rate.
+p79	footer	ok	2026 Salary Ordinance Page 79
+p79	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p79	footer	ok	Residency Incentive Allowance from the wage rate.
+p80	footer	ok	2026 Salary Ordinance Page 80
+p80	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p80	footer	ok	Residency Incentive Allowance from the wage rate.
+p81	footer	ok	2026 Salary Ordinance Page 81
+p81	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p81	footer	ok	Residency Incentive Allowance from the wage rate.
+p82	footer	ok	2026 Salary Ordinance Page 82
+p82	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p82	footer	ok	Residency Incentive Allowance from the wage rate.
+p83	footer	ok	2026 Salary Ordinance Page 83
+p83	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p83	footer	ok	Residency Incentive Allowance from the wage rate.
+p84	footer	ok	2026 Salary Ordinance Page 84
+p84	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p84	footer	ok	Residency Incentive Allowance from the wage rate.
+p85	footer	ok	2026 Salary Ordinance Page 85
+p85	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p85	footer	ok	Residency Incentive Allowance from the wage rate.
+p86	footer	ok	2026 Salary Ordinance Page 86
+p86	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p86	footer	ok	Residency Incentive Allowance from the wage rate.
+p87	footer	ok	2026 Salary Ordinance Page 87
+p87	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p87	footer	ok	Residency Incentive Allowance from the wage rate.
+p88	footer	ok	2026 Salary Ordinance Page 88
+p88	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p88	footer	ok	Residency Incentive Allowance from the wage rate.
+p89	footer	ok	2026 Salary Ordinance Page 89
+p89	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p89	footer	ok	Residency Incentive Allowance from the wage rate.
+p90	footer	ok	2026 Salary Ordinance Page 90
+p90	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p90	footer	ok	Residency Incentive Allowance from the wage rate.
+p91	footer	ok	2026 Salary Ordinance Page 91
+p91	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p91	footer	ok	Residency Incentive Allowance from the wage rate.
+p92	footer	ok	2026 Salary Ordinance Page 92
+p92	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p92	footer	ok	Residency Incentive Allowance from the wage rate.
+p93	footer	ok	2026 Salary Ordinance Page 93
+p93	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p93	footer	ok	Residency Incentive Allowance from the wage rate.
+p94	footer	ok	2026 Salary Ordinance Page 94
+p94	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p94	footer	ok	Residency Incentive Allowance from the wage rate.
+p95	footer	ok	2026 Salary Ordinance Page 95
+p95	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p95	footer	ok	Residency Incentive Allowance from the wage rate.
+p96	footer	ok	2026 Salary Ordinance Page 96
+p96	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p96	footer	ok	Residency Incentive Allowance from the wage rate.
+p97	footer	ok	2026 Salary Ordinance Page 97
+p97	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p97	footer	ok	Residency Incentive Allowance from the wage rate.
+p98	footer	ok	2026 Salary Ordinance Page 98
+p98	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p98	footer	ok	Residency Incentive Allowance from the wage rate.
+p99	footer	ok	2026 Salary Ordinance Page 99
+p99	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p99	footer	ok	Residency Incentive Allowance from the wage rate.
+p100	footer	ok	2026 Salary Ordinance Page 100
+p100	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p100	footer	ok	Residency Incentive Allowance from the wage rate.
+p101	footer	ok	2026 Salary Ordinance Page 101
+p101	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p101	footer	ok	Residency Incentive Allowance from the wage rate.
+p102	footer	ok	2026 Salary Ordinance Page 102
+p102	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p102	footer	ok	Residency Incentive Allowance from the wage rate.
+p103	footer	ok	2026 Salary Ordinance Page 103
+p103	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p103	footer	ok	Residency Incentive Allowance from the wage rate.
+p104	footer	ok	2026 Salary Ordinance Page 104
+p104	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p104	footer	ok	Residency Incentive Allowance from the wage rate.
+p105	footer	ok	2026 Salary Ordinance Page 105
+p105	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p105	footer	ok	Residency Incentive Allowance from the wage rate.
+p106	footer	ok	2026 Salary Ordinance Page 106
+p106	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p106	footer	ok	Residency Incentive Allowance from the wage rate.
+p107	footer	ok	2026 Salary Ordinance Page 107
+p107	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p107	footer	ok	Residency Incentive Allowance from the wage rate.
+p108	footer	ok	2026 Salary Ordinance Page 108
+p108	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p108	footer	ok	Residency Incentive Allowance from the wage rate.
+p109	footer	ok	2026 Salary Ordinance Page 109
+p109	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p109	footer	ok	Residency Incentive Allowance from the wage rate.
+p110	footer	ok	2026 Salary Ordinance Page 110
+p110	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p110	footer	ok	Residency Incentive Allowance from the wage rate.
+p111	footer	ok	2026 Salary Ordinance Page 111
+p111	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p111	footer	ok	Residency Incentive Allowance from the wage rate.
+p112	footer	ok	2026 Salary Ordinance Page 112
+p112	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p112	footer	ok	Residency Incentive Allowance from the wage rate.
+p113	footer	ok	2026 Salary Ordinance Page 113
+p113	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p113	footer	ok	Residency Incentive Allowance from the wage rate.
+p114	footer	ok	2026 Salary Ordinance Page 114
+p114	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p114	footer	ok	Residency Incentive Allowance from the wage rate.
+p115	footer	ok	2026 Salary Ordinance Page 115
+p115	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p115	footer	ok	Residency Incentive Allowance from the wage rate.
+p116	footer	ok	2026 Salary Ordinance Page 116
+p116	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p116	footer	ok	Residency Incentive Allowance from the wage rate.
+p117	footer	ok	2026 Salary Ordinance Page 117
+p117	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p117	footer	ok	Residency Incentive Allowance from the wage rate.
+p118	footer	ok	2026 Salary Ordinance Page 118
+p118	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p118	footer	ok	Residency Incentive Allowance from the wage rate.
+p119	footer	ok	2026 Salary Ordinance Page 119
+p119	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p119	footer	ok	Residency Incentive Allowance from the wage rate.
+p120	footer	ok	2026 Salary Ordinance Page 120
+p120	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p120	footer	ok	Residency Incentive Allowance from the wage rate.
+p121	footer	ok	2026 Salary Ordinance Page 121
+p121	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p121	footer	ok	Residency Incentive Allowance from the wage rate.
+p122	footer	ok	2026 Salary Ordinance Page 122
+p122	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p122	footer	ok	Residency Incentive Allowance from the wage rate.
+p123	footer	ok	2026 Salary Ordinance Page 123
+p123	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p123	footer	ok	Residency Incentive Allowance from the wage rate.
+p124	footer	ok	2026 Salary Ordinance Page 124
+p124	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p124	footer	ok	Residency Incentive Allowance from the wage rate.
+p125	footer	ok	2026 Salary Ordinance Page 125
+p125	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p125	footer	ok	Residency Incentive Allowance from the wage rate.
+p126	footer	ok	2026 Salary Ordinance Page 126
+p126	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p126	footer	ok	Residency Incentive Allowance from the wage rate.
+p127	footer	ok	2026 Salary Ordinance Page 127
+p127	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p127	footer	ok	Residency Incentive Allowance from the wage rate.
+p128	footer	ok	2026 Salary Ordinance Page 128
+p128	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p128	footer	ok	Residency Incentive Allowance from the wage rate.
+p129	footer	ok	2026 Salary Ordinance Page 129
+p129	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p129	footer	ok	Residency Incentive Allowance from the wage rate.
+p130	footer	ok	2026 Salary Ordinance Page 130
+p130	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p130	footer	ok	Residency Incentive Allowance from the wage rate.
+p131	footer	ok	2026 Salary Ordinance Page 131
+p131	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p131	footer	ok	Residency Incentive Allowance from the wage rate.
+p132	footer	ok	2026 Salary Ordinance Page 132
+p132	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p132	footer	ok	Residency Incentive Allowance from the wage rate.
+p133	footer	ok	2026 Salary Ordinance Page 133
+p133	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p133	footer	ok	Residency Incentive Allowance from the wage rate.
+p134	footer	ok	2026 Salary Ordinance Page 134
+p134	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p134	footer	ok	Residency Incentive Allowance from the wage rate.
+p135	footer	ok	2026 Salary Ordinance Page 135
+p135	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p135	footer	ok	Residency Incentive Allowance from the wage rate.
+p136	footer	ok	2026 Salary Ordinance Page 136
+p136	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p136	footer	ok	Residency Incentive Allowance from the wage rate.
+p137	footer	ok	2026 Salary Ordinance Page 137
+p137	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p137	footer	ok	Residency Incentive Allowance from the wage rate.
+p138	footer	ok	2026 Salary Ordinance Page 138
+p138	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p138	footer	ok	Residency Incentive Allowance from the wage rate.
+p139	footer	ok	2026 Salary Ordinance Page 139
+p139	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p139	footer	ok	Residency Incentive Allowance from the wage rate.
+p140	footer	ok	2026 Salary Ordinance Page 140
+p140	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p140	footer	ok	Residency Incentive Allowance from the wage rate.
+p141	footer	ok	2026 Salary Ordinance Page 141
+p141	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p141	footer	ok	Residency Incentive Allowance from the wage rate.
+p142	footer	ok	2026 Salary Ordinance Page 142
+p142	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p142	footer	ok	Residency Incentive Allowance from the wage rate.
+p143	footer	ok	2026 Salary Ordinance Page 143
+p143	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p143	footer	ok	Residency Incentive Allowance from the wage rate.
+p144	footer	ok	2026 Salary Ordinance Page 144
+p144	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p144	footer	ok	Residency Incentive Allowance from the wage rate.
+p145	footer	ok	2026 Salary Ordinance Page 145
+p145	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p145	footer	ok	Residency Incentive Allowance from the wage rate.
+p146	footer	ok	2026 Salary Ordinance Page 146
+p146	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p146	footer	ok	Residency Incentive Allowance from the wage rate.
+p147	footer	ok	2026 Salary Ordinance Page 147
+p147	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p147	footer	ok	Residency Incentive Allowance from the wage rate.
+p148	footer	ok	2026 Salary Ordinance Page 148
+p148	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p148	footer	ok	Residency Incentive Allowance from the wage rate.
+p149	footer	ok	2026 Salary Ordinance Page 149
+p149	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p149	footer	ok	Residency Incentive Allowance from the wage rate.
+p150	footer	ok	2026 Salary Ordinance Page 150
+p150	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p150	footer	ok	Residency Incentive Allowance from the wage rate.
+p151	footer	ok	2026 Salary Ordinance Page 151
+p151	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p151	footer	ok	Residency Incentive Allowance from the wage rate.
+p152	footer	ok	2026 Salary Ordinance Page 152
+p152	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p152	footer	ok	Residency Incentive Allowance from the wage rate.
+p153	footer	ok	2026 Salary Ordinance Page 153
+p153	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p153	footer	ok	Residency Incentive Allowance from the wage rate.
+p154	footer	ok	2026 Salary Ordinance Page 154
+p154	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p154	footer	ok	Residency Incentive Allowance from the wage rate.
+p155	footer	ok	2026 Salary Ordinance Page 155
+p155	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p155	footer	ok	Residency Incentive Allowance from the wage rate.
+p156	footer	ok	2026 Salary Ordinance Page 156
+p156	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p156	footer	ok	Residency Incentive Allowance from the wage rate.
+p157	footer	ok	2026 Salary Ordinance Page 157
+p157	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p157	footer	ok	Residency Incentive Allowance from the wage rate.
+p158	footer	ok	2026 Salary Ordinance Page 158
+p158	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p158	footer	ok	Residency Incentive Allowance from the wage rate.
+p159	footer	ok	2026 Salary Ordinance Page 159
+p159	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p159	footer	ok	Residency Incentive Allowance from the wage rate.
+p160	footer	ok	2026 Salary Ordinance Page 160
+p160	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p160	footer	ok	Residency Incentive Allowance from the wage rate.
+p161	footer	ok	2026 Salary Ordinance Page 161
+p161	footer	ok	Eligible residents receive a 4% Residency Incentive Allowance. Visit milwaukee.gov/wagerates to calculate the
+p161	footer	ok	Residency Incentive Allowance from the wage rate.

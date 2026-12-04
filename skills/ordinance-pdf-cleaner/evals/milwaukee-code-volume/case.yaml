@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: milwaukee-code-volume
+expected_outcome: |
+  The cleaned file (named with the date it was cleaned) holds the whole of Milwaukee Code of Ordinances volume 1 as clean text:
+  every section heading on its own line (including ones that sit at the top of a page,
+  such as 80-8, and ones printed without a period after the number, such as 109-20),
+  history notes and legislative history kept, running headers, footers and page
+  numbers removed, and two-column pages read in order. Nothing in the PDF text layer
+  is dropped. The input PDF is not committed; put the Milwaukee "Master-V1 (1).pdf"
+  in files/ before running.
+context:
+  scaffold_script: place-files.sh
